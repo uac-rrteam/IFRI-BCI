@@ -1,0 +1,11 @@
+# Fichiers temporaires et verrous KiCad
+*.kicad_prl
+*.lck
+*.bak
+*-bak
+_autosave-*
+*.tmp
+
+# Dossiers de sortie et caches
+fp-info-cache
+*.net
