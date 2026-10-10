@@ -4,5 +4,2521 @@
 	(generator_version "10.0")
 	(uuid "fe88e3df-719a-472b-a173-25c368c289f9")
 	(paper "A4")
-	(lib_symbols)
+	(lib_symbols
+		(symbol "ADS1299IPAG_IFRI-BCI:ADS1299IPAG"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "ADS1299IPAG"
+				(at -12.7 -26.67 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/ads1299"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ADS1299 : convertisseur 24 bits 8 canaux pour biopotentiels. Unites : A entrees, B alimentations, C reference, D BIAS, E numerique."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MP" "ADS1299IPAG"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ADS1299IPAG_1_1"
+				(rectangle
+					(start -12.7 24.13)
+					(end 12.7 -24.13)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 -19.05 0)
+					(length 5.08)
+					(name "IN8N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -16.51 0)
+					(length 5.08)
+					(name "IN8P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -13.97 0)
+					(length 5.08)
+					(name "IN7N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -11.43 0)
+					(length 5.08)
+					(name "IN7P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -8.89 0)
+					(length 5.08)
+					(name "IN6N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -6.35 0)
+					(length 5.08)
+					(name "IN6P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -3.81 0)
+					(length 5.08)
+					(name "IN5N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -1.27 0)
+					(length 5.08)
+					(name "IN5P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 1.27 0)
+					(length 5.08)
+					(name "IN4N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 3.81 0)
+					(length 5.08)
+					(name "IN4P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 6.35 0)
+					(length 5.08)
+					(name "IN3N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 8.89 0)
+					(length 5.08)
+					(name "IN3P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 11.43 0)
+					(length 5.08)
+					(name "IN2N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 13.97 0)
+					(length 5.08)
+					(name "IN2P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 16.51 0)
+					(length 5.08)
+					(name "IN1N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 19.05 0)
+					(length 5.08)
+					(name "IN1P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -12.7 180)
+					(length 5.08)
+					(name "SRB1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -15.24 180)
+					(length 5.08)
+					(name "SRB2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 0 0)
+					(length 5.08)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ADS1299IPAG_2_1"
+				(rectangle
+					(start -12.7 -15.24)
+					(end 12.7 15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -17.78 10.16 0)
+					(length 5.08)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "AVSS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "AVSS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "AVSS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(name "DGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "DVDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "DGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "DVDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "DGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "AVSS1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "AVDD1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "AVSS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "AVSS_CP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "AVDD_CP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ADS1299IPAG_3_1"
+				(rectangle
+					(start -12.7 -10.16)
+					(end 12.7 10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "VREFP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "VREFN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "VCAP4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "VCAP1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "VCAP2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "VCAP3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ADS1299IPAG_4_1"
+				(rectangle
+					(start -12.7 -7.62)
+					(end 12.7 10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "BIASREF"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "BIASINV"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "BIASIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "BIASOUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ADS1299IPAG_5_1"
+				(rectangle
+					(start -12.7 -15.24)
+					(end 12.7 17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 -10.16 0)
+					(length 5.08)
+					(name "RESV1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "~{PWDN}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "START"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 12.7 0)
+					(length 5.08)
+					(name "~{CS}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -17.78 10.16 0)
+					(length 5.08)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "DAISY_IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "GPIO1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "GPIO2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "GPIO3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "GPIO4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "~{DRDY}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "CLKSEL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 0 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESERVED"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "ADS1299IPAG_IFRI-BCI:ADS1299IPAG")
+		(at 99.06 68.58 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bbfa2eb6-2b4a-443d-b916-9c7fc74e559a")
+		(property "Reference" "U1"
+			(at 99.06 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADS1299IPAG"
+			(at 99.06 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+			(at 99.06 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/ads1299"
+			(at 99.06 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADS1299 : convertisseur 24 bits 8 canaux pour biopotentiels. Unites : A entrees, B alimentations, C reference, D BIAS, E numerique."
+			(at 99.06 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 99.06 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "ADS1299IPAG"
+			(at 99.06 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 99.06 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "467b99d8-71e6-44de-80f0-3eccf7f5da52")
+		)
+		(pin "6"
+			(uuid "2c7dd2c4-a683-4044-abe7-730df11cfc03")
+		)
+		(pin "32"
+			(uuid "d62b094f-4f93-4245-9777-ac85e26738de")
+		)
+		(pin "1"
+			(uuid "7d855816-128b-40a8-b287-7f2c28642ef6")
+		)
+		(pin "7"
+			(uuid "dcb65a21-7f98-4613-94c8-5be05249a156")
+		)
+		(pin "16"
+			(uuid "8cb4ccc8-cade-4b49-817f-29e9bfe63f2a")
+		)
+		(pin "10"
+			(uuid "8a1dcdd9-af9d-4862-ac86-c791e6e6b469")
+		)
+		(pin "18"
+			(uuid "d8ae0e48-f88c-461d-9629-833c8aefd887")
+		)
+		(pin "27"
+			(uuid "c0f3a9a1-dd51-47e2-858a-74e71389b474")
+		)
+		(pin "20"
+			(uuid "bfa7fae1-2392-46e5-b28f-b91b9bb45b92")
+		)
+		(pin "21"
+			(uuid "55b587e3-3fc4-4ed1-853e-846113aa3ef4")
+		)
+		(pin "3"
+			(uuid "1a0cd8ef-e7ed-4a8a-9d8f-5bc2a37babf5")
+		)
+		(pin "9"
+			(uuid "7018adc4-0b20-4503-955b-2c5aec4e8c94")
+		)
+		(pin "17"
+			(uuid "0b540cb7-7e3a-4bdb-9048-ef2694fe7e12")
+		)
+		(pin "22"
+			(uuid "95dd6d94-4fad-41b1-8c44-92a7ec06ce8a")
+		)
+		(pin "2"
+			(uuid "f42cc304-4d83-4342-9874-e6c66238e792")
+		)
+		(pin "11"
+			(uuid "f4f70f76-4650-4d7d-88b6-9d76dad2ab81")
+		)
+		(pin "19"
+			(uuid "b3d7d60c-3912-44af-9090-d173adca9820")
+		)
+		(pin "12"
+			(uuid "b2bb8c36-91a8-4838-8da4-f4c832a34098")
+		)
+		(pin "4"
+			(uuid "4c61d99a-5b57-4283-907b-2baa2d24035c")
+		)
+		(pin "5"
+			(uuid "265ea978-3b8f-4422-b123-472d0bc97198")
+		)
+		(pin "8"
+			(uuid "2dd2a42f-1f69-4045-aa05-6f01093a3f1e")
+		)
+		(pin "13"
+			(uuid "dbedcf47-0f7a-41a7-b592-478f3bf7998e")
+		)
+		(pin "15"
+			(uuid "5003cb96-27dc-4151-a3b5-ed30b8db9daa")
+		)
+		(pin "29"
+			(uuid "9c1e1290-6bb5-4a13-aa1e-7234827ac17b")
+		)
+		(pin "23"
+			(uuid "bc7d1e69-2a49-4179-89f4-04f8b0a5c7e3")
+		)
+		(pin "55"
+			(uuid "85ea8130-4808-4fda-bb67-e01434aa7f91")
+		)
+		(pin "54"
+			(uuid "aec90a7a-47a9-4c5a-b35a-f41ca2e84dde")
+		)
+		(pin "49"
+			(uuid "1b69057c-69a7-4b4b-97c8-5f90c495e9b6")
+		)
+		(pin "58"
+			(uuid "f7f0f7a0-f3cf-4b66-bbbb-265002a00425")
+		)
+		(pin "53"
+			(uuid "7a27a43b-82a2-4f44-b61f-48227495063b")
+		)
+		(pin "39"
+			(uuid "50709968-c399-48d1-888f-4cd883e4d23f")
+		)
+		(pin "41"
+			(uuid "db43358f-5369-42ab-af93-cff7bb2564d9")
+		)
+		(pin "51"
+			(uuid "220e4e45-ec9e-4e39-88da-3e7d3bbc1bf0")
+		)
+		(pin "60"
+			(uuid "d2d24e00-a967-4a2f-b8ce-a450ccecdd7b")
+		)
+		(pin "33"
+			(uuid "01978737-4b14-427d-9ac2-ffa7e7238645")
+		)
+		(pin "57"
+			(uuid "60fab9f8-4925-4b7e-9ac5-7782092b07f9")
+		)
+		(pin "59"
+			(uuid "27bbb871-899f-4d4d-949b-23193e956940")
+		)
+		(pin "56"
+			(uuid "5daa1150-3e7c-4726-b9f1-617e632e94ae")
+		)
+		(pin "26"
+			(uuid "f3822c32-2256-41c8-aecd-53ff2abca47d")
+		)
+		(pin "25"
+			(uuid "642892b9-d7c3-483b-ad43-9555898abecd")
+		)
+		(pin "61"
+			(uuid "c07b5391-bd8d-4f58-ad8e-42078792805e")
+		)
+		(pin "30"
+			(uuid "bdd81022-bfe6-4e2c-ac19-a6f03a80991d")
+		)
+		(pin "62"
+			(uuid "d4b006ee-4aaa-4533-b3db-62778459dadd")
+		)
+		(pin "35"
+			(uuid "387c4362-998a-472b-bbc2-9b36093ba762")
+		)
+		(pin "36"
+			(uuid "5da05588-2e0d-426f-a4a7-42c3b79059b8")
+		)
+		(pin "48"
+			(uuid "0a782d8d-1100-4d10-bbed-c7153dbdda5a")
+		)
+		(pin "50"
+			(uuid "c4056e8d-fc28-40b7-bb4e-bf5c74e5e8e6")
+		)
+		(pin "24"
+			(uuid "70f7c9b1-b426-49bb-a521-5c0bb2ee54ed")
+		)
+		(pin "28"
+			(uuid "be4671df-9bb6-4e58-bfd6-d5c2ef9b4dc6")
+		)
+		(pin "34"
+			(uuid "8a63376e-c10a-4360-81f3-0a08ab098b63")
+		)
+		(pin "63"
+			(uuid "da1ed599-c178-4368-8383-5741158b93d5")
+		)
+		(pin "37"
+			(uuid "2ce66285-d812-4c26-a844-efc8a96f4b9a")
+		)
+		(pin "31"
+			(uuid "d847a65e-4613-49dd-a569-3aacb700847f")
+		)
+		(pin "38"
+			(uuid "eb6d89cc-7d4a-44d2-98f2-9ee6f0398189")
+		)
+		(pin "40"
+			(uuid "9f029d59-0a3a-4006-b88e-ec3dfe1afe57")
+		)
+		(pin "43"
+			(uuid "9400d707-3f4d-416f-b440-225806c76289")
+		)
+		(pin "44"
+			(uuid "39e896b9-3bf1-42cc-8cc9-e70b6b379b5b")
+		)
+		(pin "42"
+			(uuid "a0d374ad-2ff3-4711-9342-a50aadfbf394")
+		)
+		(pin "45"
+			(uuid "7abcfa69-f632-4e26-91d5-f3b2df676809")
+		)
+		(pin "46"
+			(uuid "a8ed95e4-5e1b-4092-b118-9e8883e5ffd5")
+		)
+		(pin "47"
+			(uuid "bfa566d2-672a-4c03-b70f-2aa8ece30f24")
+		)
+		(pin "52"
+			(uuid "fd74b4ed-1de1-4697-8bf2-eea4ac46e2bf")
+		)
+		(pin "64"
+			(uuid "b075c1fc-597c-41b5-b6fc-8db660b12063")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/a5d8da40-6b44-44a3-bf09-3c53f71b46a5"
+					(reference "U1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ADS1299IPAG_IFRI-BCI:ADS1299IPAG")
+		(at 222.25 63.5 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c487c759-a75e-4d73-a7f5-2338415d8fad")
+		(property "Reference" "U1"
+			(at 222.25 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADS1299IPAG"
+			(at 222.25 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+			(at 222.25 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/ads1299"
+			(at 222.25 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADS1299 : convertisseur 24 bits 8 canaux pour biopotentiels. Unites : A entrees, B alimentations, C reference, D BIAS, E numerique."
+			(at 222.25 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 222.25 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "ADS1299IPAG"
+			(at 222.25 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 222.25 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "467b99d8-71e6-44de-80f0-3eccf7f5da53")
+		)
+		(pin "6"
+			(uuid "2c7dd2c4-a683-4044-abe7-730df11cfc04")
+		)
+		(pin "32"
+			(uuid "d62b094f-4f93-4245-9777-ac85e26738df")
+		)
+		(pin "1"
+			(uuid "7d855816-128b-40a8-b287-7f2c28642ef7")
+		)
+		(pin "7"
+			(uuid "dcb65a21-7f98-4613-94c8-5be05249a157")
+		)
+		(pin "16"
+			(uuid "8cb4ccc8-cade-4b49-817f-29e9bfe63f2b")
+		)
+		(pin "10"
+			(uuid "8a1dcdd9-af9d-4862-ac86-c791e6e6b46a")
+		)
+		(pin "18"
+			(uuid "d8ae0e48-f88c-461d-9629-833c8aefd888")
+		)
+		(pin "27"
+			(uuid "c0f3a9a1-dd51-47e2-858a-74e71389b475")
+		)
+		(pin "20"
+			(uuid "bfa7fae1-2392-46e5-b28f-b91b9bb45b93")
+		)
+		(pin "21"
+			(uuid "55b587e3-3fc4-4ed1-853e-846113aa3ef5")
+		)
+		(pin "3"
+			(uuid "1a0cd8ef-e7ed-4a8a-9d8f-5bc2a37babf6")
+		)
+		(pin "9"
+			(uuid "7018adc4-0b20-4503-955b-2c5aec4e8c95")
+		)
+		(pin "17"
+			(uuid "0b540cb7-7e3a-4bdb-9048-ef2694fe7e13")
+		)
+		(pin "22"
+			(uuid "95dd6d94-4fad-41b1-8c44-92a7ec06ce8b")
+		)
+		(pin "2"
+			(uuid "f42cc304-4d83-4342-9874-e6c66238e793")
+		)
+		(pin "11"
+			(uuid "f4f70f76-4650-4d7d-88b6-9d76dad2ab82")
+		)
+		(pin "19"
+			(uuid "b3d7d60c-3912-44af-9090-d173adca9821")
+		)
+		(pin "12"
+			(uuid "b2bb8c36-91a8-4838-8da4-f4c832a34099")
+		)
+		(pin "4"
+			(uuid "4c61d99a-5b57-4283-907b-2baa2d24035d")
+		)
+		(pin "5"
+			(uuid "265ea978-3b8f-4422-b123-472d0bc97199")
+		)
+		(pin "8"
+			(uuid "2dd2a42f-1f69-4045-aa05-6f01093a3f1f")
+		)
+		(pin "13"
+			(uuid "dbedcf47-0f7a-41a7-b592-478f3bf7998f")
+		)
+		(pin "15"
+			(uuid "5003cb96-27dc-4151-a3b5-ed30b8db9dab")
+		)
+		(pin "29"
+			(uuid "9c1e1290-6bb5-4a13-aa1e-7234827ac17c")
+		)
+		(pin "23"
+			(uuid "bc7d1e69-2a49-4179-89f4-04f8b0a5c7e4")
+		)
+		(pin "55"
+			(uuid "85ea8130-4808-4fda-bb67-e01434aa7f92")
+		)
+		(pin "54"
+			(uuid "aec90a7a-47a9-4c5a-b35a-f41ca2e84ddf")
+		)
+		(pin "49"
+			(uuid "1b69057c-69a7-4b4b-97c8-5f90c495e9b7")
+		)
+		(pin "58"
+			(uuid "f7f0f7a0-f3cf-4b66-bbbb-265002a00426")
+		)
+		(pin "53"
+			(uuid "7a27a43b-82a2-4f44-b61f-48227495063c")
+		)
+		(pin "39"
+			(uuid "50709968-c399-48d1-888f-4cd883e4d240")
+		)
+		(pin "41"
+			(uuid "db43358f-5369-42ab-af93-cff7bb2564da")
+		)
+		(pin "51"
+			(uuid "220e4e45-ec9e-4e39-88da-3e7d3bbc1bf1")
+		)
+		(pin "60"
+			(uuid "d2d24e00-a967-4a2f-b8ce-a450ccecdd7c")
+		)
+		(pin "33"
+			(uuid "01978737-4b14-427d-9ac2-ffa7e7238646")
+		)
+		(pin "57"
+			(uuid "60fab9f8-4925-4b7e-9ac5-7782092b07fa")
+		)
+		(pin "59"
+			(uuid "27bbb871-899f-4d4d-949b-23193e956941")
+		)
+		(pin "56"
+			(uuid "5daa1150-3e7c-4726-b9f1-617e632e94af")
+		)
+		(pin "26"
+			(uuid "f3822c32-2256-41c8-aecd-53ff2abca47e")
+		)
+		(pin "25"
+			(uuid "642892b9-d7c3-483b-ad43-9555898abece")
+		)
+		(pin "61"
+			(uuid "c07b5391-bd8d-4f58-ad8e-42078792805f")
+		)
+		(pin "30"
+			(uuid "bdd81022-bfe6-4e2c-ac19-a6f03a80991e")
+		)
+		(pin "62"
+			(uuid "d4b006ee-4aaa-4533-b3db-62778459dade")
+		)
+		(pin "35"
+			(uuid "387c4362-998a-472b-bbc2-9b36093ba763")
+		)
+		(pin "36"
+			(uuid "5da05588-2e0d-426f-a4a7-42c3b79059b9")
+		)
+		(pin "48"
+			(uuid "0a782d8d-1100-4d10-bbed-c7153dbdda5b")
+		)
+		(pin "50"
+			(uuid "c4056e8d-fc28-40b7-bb4e-bf5c74e5e8e7")
+		)
+		(pin "24"
+			(uuid "70f7c9b1-b426-49bb-a521-5c0bb2ee54ee")
+		)
+		(pin "28"
+			(uuid "be4671df-9bb6-4e58-bfd6-d5c2ef9b4dc7")
+		)
+		(pin "34"
+			(uuid "8a63376e-c10a-4360-81f3-0a08ab098b64")
+		)
+		(pin "63"
+			(uuid "da1ed599-c178-4368-8383-5741158b93d6")
+		)
+		(pin "37"
+			(uuid "2ce66285-d812-4c26-a844-efc8a96f4b9b")
+		)
+		(pin "31"
+			(uuid "d847a65e-4613-49dd-a569-3aacb7008480")
+		)
+		(pin "38"
+			(uuid "eb6d89cc-7d4a-44d2-98f2-9ee6f039818a")
+		)
+		(pin "40"
+			(uuid "9f029d59-0a3a-4006-b88e-ec3dfe1afe58")
+		)
+		(pin "43"
+			(uuid "9400d707-3f4d-416f-b440-225806c7628a")
+		)
+		(pin "44"
+			(uuid "39e896b9-3bf1-42cc-8cc9-e70b6b379b5c")
+		)
+		(pin "42"
+			(uuid "a0d374ad-2ff3-4711-9342-a50aadfbf395")
+		)
+		(pin "45"
+			(uuid "7abcfa69-f632-4e26-91d5-f3b2df67680a")
+		)
+		(pin "46"
+			(uuid "a8ed95e4-5e1b-4092-b118-9e8883e5ffd6")
+		)
+		(pin "47"
+			(uuid "bfa566d2-672a-4c03-b70f-2aa8ece30f25")
+		)
+		(pin "52"
+			(uuid "fd74b4ed-1de1-4697-8bf2-eea4ac46e2c0")
+		)
+		(pin "64"
+			(uuid "b075c1fc-597c-41b5-b6fc-8db660b12064")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/a5d8da40-6b44-44a3-bf09-3c53f71b46a5"
+					(reference "U1")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ADS1299IPAG_IFRI-BCI:ADS1299IPAG")
+		(at 226.06 127 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4142e7d-35ec-4bcd-909e-b2f224ac85dd")
+		(property "Reference" "U1"
+			(at 226.06 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADS1299IPAG"
+			(at 226.06 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/ads1299"
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADS1299 : convertisseur 24 bits 8 canaux pour biopotentiels. Unites : A entrees, B alimentations, C reference, D BIAS, E numerique."
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "ADS1299IPAG"
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 226.06 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "467b99d8-71e6-44de-80f0-3eccf7f5da54")
+		)
+		(pin "6"
+			(uuid "2c7dd2c4-a683-4044-abe7-730df11cfc05")
+		)
+		(pin "32"
+			(uuid "d62b094f-4f93-4245-9777-ac85e26738e0")
+		)
+		(pin "1"
+			(uuid "7d855816-128b-40a8-b287-7f2c28642ef8")
+		)
+		(pin "7"
+			(uuid "dcb65a21-7f98-4613-94c8-5be05249a158")
+		)
+		(pin "16"
+			(uuid "8cb4ccc8-cade-4b49-817f-29e9bfe63f2c")
+		)
+		(pin "10"
+			(uuid "8a1dcdd9-af9d-4862-ac86-c791e6e6b46b")
+		)
+		(pin "18"
+			(uuid "d8ae0e48-f88c-461d-9629-833c8aefd889")
+		)
+		(pin "27"
+			(uuid "c0f3a9a1-dd51-47e2-858a-74e71389b476")
+		)
+		(pin "20"
+			(uuid "bfa7fae1-2392-46e5-b28f-b91b9bb45b94")
+		)
+		(pin "21"
+			(uuid "55b587e3-3fc4-4ed1-853e-846113aa3ef6")
+		)
+		(pin "3"
+			(uuid "1a0cd8ef-e7ed-4a8a-9d8f-5bc2a37babf7")
+		)
+		(pin "9"
+			(uuid "7018adc4-0b20-4503-955b-2c5aec4e8c96")
+		)
+		(pin "17"
+			(uuid "0b540cb7-7e3a-4bdb-9048-ef2694fe7e14")
+		)
+		(pin "22"
+			(uuid "95dd6d94-4fad-41b1-8c44-92a7ec06ce8c")
+		)
+		(pin "2"
+			(uuid "f42cc304-4d83-4342-9874-e6c66238e794")
+		)
+		(pin "11"
+			(uuid "f4f70f76-4650-4d7d-88b6-9d76dad2ab83")
+		)
+		(pin "19"
+			(uuid "b3d7d60c-3912-44af-9090-d173adca9822")
+		)
+		(pin "12"
+			(uuid "b2bb8c36-91a8-4838-8da4-f4c832a3409a")
+		)
+		(pin "4"
+			(uuid "4c61d99a-5b57-4283-907b-2baa2d24035e")
+		)
+		(pin "5"
+			(uuid "265ea978-3b8f-4422-b123-472d0bc9719a")
+		)
+		(pin "8"
+			(uuid "2dd2a42f-1f69-4045-aa05-6f01093a3f20")
+		)
+		(pin "13"
+			(uuid "dbedcf47-0f7a-41a7-b592-478f3bf79990")
+		)
+		(pin "15"
+			(uuid "5003cb96-27dc-4151-a3b5-ed30b8db9dac")
+		)
+		(pin "29"
+			(uuid "9c1e1290-6bb5-4a13-aa1e-7234827ac17d")
+		)
+		(pin "23"
+			(uuid "bc7d1e69-2a49-4179-89f4-04f8b0a5c7e5")
+		)
+		(pin "55"
+			(uuid "85ea8130-4808-4fda-bb67-e01434aa7f93")
+		)
+		(pin "54"
+			(uuid "aec90a7a-47a9-4c5a-b35a-f41ca2e84de0")
+		)
+		(pin "49"
+			(uuid "1b69057c-69a7-4b4b-97c8-5f90c495e9b8")
+		)
+		(pin "58"
+			(uuid "f7f0f7a0-f3cf-4b66-bbbb-265002a00427")
+		)
+		(pin "53"
+			(uuid "7a27a43b-82a2-4f44-b61f-48227495063d")
+		)
+		(pin "39"
+			(uuid "50709968-c399-48d1-888f-4cd883e4d241")
+		)
+		(pin "41"
+			(uuid "db43358f-5369-42ab-af93-cff7bb2564db")
+		)
+		(pin "51"
+			(uuid "220e4e45-ec9e-4e39-88da-3e7d3bbc1bf2")
+		)
+		(pin "60"
+			(uuid "d2d24e00-a967-4a2f-b8ce-a450ccecdd7d")
+		)
+		(pin "33"
+			(uuid "01978737-4b14-427d-9ac2-ffa7e7238647")
+		)
+		(pin "57"
+			(uuid "60fab9f8-4925-4b7e-9ac5-7782092b07fb")
+		)
+		(pin "59"
+			(uuid "27bbb871-899f-4d4d-949b-23193e956942")
+		)
+		(pin "56"
+			(uuid "5daa1150-3e7c-4726-b9f1-617e632e94b0")
+		)
+		(pin "26"
+			(uuid "f3822c32-2256-41c8-aecd-53ff2abca47f")
+		)
+		(pin "25"
+			(uuid "642892b9-d7c3-483b-ad43-9555898abecf")
+		)
+		(pin "61"
+			(uuid "c07b5391-bd8d-4f58-ad8e-420787928060")
+		)
+		(pin "30"
+			(uuid "bdd81022-bfe6-4e2c-ac19-a6f03a80991f")
+		)
+		(pin "62"
+			(uuid "d4b006ee-4aaa-4533-b3db-62778459dadf")
+		)
+		(pin "35"
+			(uuid "387c4362-998a-472b-bbc2-9b36093ba764")
+		)
+		(pin "36"
+			(uuid "5da05588-2e0d-426f-a4a7-42c3b79059ba")
+		)
+		(pin "48"
+			(uuid "0a782d8d-1100-4d10-bbed-c7153dbdda5c")
+		)
+		(pin "50"
+			(uuid "c4056e8d-fc28-40b7-bb4e-bf5c74e5e8e8")
+		)
+		(pin "24"
+			(uuid "70f7c9b1-b426-49bb-a521-5c0bb2ee54ef")
+		)
+		(pin "28"
+			(uuid "be4671df-9bb6-4e58-bfd6-d5c2ef9b4dc8")
+		)
+		(pin "34"
+			(uuid "8a63376e-c10a-4360-81f3-0a08ab098b65")
+		)
+		(pin "63"
+			(uuid "da1ed599-c178-4368-8383-5741158b93d7")
+		)
+		(pin "37"
+			(uuid "2ce66285-d812-4c26-a844-efc8a96f4b9c")
+		)
+		(pin "31"
+			(uuid "d847a65e-4613-49dd-a569-3aacb7008481")
+		)
+		(pin "38"
+			(uuid "eb6d89cc-7d4a-44d2-98f2-9ee6f039818b")
+		)
+		(pin "40"
+			(uuid "9f029d59-0a3a-4006-b88e-ec3dfe1afe59")
+		)
+		(pin "43"
+			(uuid "9400d707-3f4d-416f-b440-225806c7628b")
+		)
+		(pin "44"
+			(uuid "39e896b9-3bf1-42cc-8cc9-e70b6b379b5d")
+		)
+		(pin "42"
+			(uuid "a0d374ad-2ff3-4711-9342-a50aadfbf396")
+		)
+		(pin "45"
+			(uuid "7abcfa69-f632-4e26-91d5-f3b2df67680b")
+		)
+		(pin "46"
+			(uuid "a8ed95e4-5e1b-4092-b118-9e8883e5ffd7")
+		)
+		(pin "47"
+			(uuid "bfa566d2-672a-4c03-b70f-2aa8ece30f26")
+		)
+		(pin "52"
+			(uuid "fd74b4ed-1de1-4697-8bf2-eea4ac46e2c1")
+		)
+		(pin "64"
+			(uuid "b075c1fc-597c-41b5-b6fc-8db660b12065")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/a5d8da40-6b44-44a3-bf09-3c53f71b46a5"
+					(reference "U1")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ADS1299IPAG_IFRI-BCI:ADS1299IPAG")
+		(at 101.6 139.7 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f43598a5-ece5-4258-bbc5-826c569972c7")
+		(property "Reference" "U1"
+			(at 101.6 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADS1299IPAG"
+			(at 101.6 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/ads1299"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADS1299 : convertisseur 24 bits 8 canaux pour biopotentiels. Unites : A entrees, B alimentations, C reference, D BIAS, E numerique."
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "ADS1299IPAG"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "467b99d8-71e6-44de-80f0-3eccf7f5da55")
+		)
+		(pin "6"
+			(uuid "2c7dd2c4-a683-4044-abe7-730df11cfc06")
+		)
+		(pin "32"
+			(uuid "d62b094f-4f93-4245-9777-ac85e26738e1")
+		)
+		(pin "1"
+			(uuid "7d855816-128b-40a8-b287-7f2c28642ef9")
+		)
+		(pin "7"
+			(uuid "dcb65a21-7f98-4613-94c8-5be05249a159")
+		)
+		(pin "16"
+			(uuid "8cb4ccc8-cade-4b49-817f-29e9bfe63f2d")
+		)
+		(pin "10"
+			(uuid "8a1dcdd9-af9d-4862-ac86-c791e6e6b46c")
+		)
+		(pin "18"
+			(uuid "d8ae0e48-f88c-461d-9629-833c8aefd88a")
+		)
+		(pin "27"
+			(uuid "c0f3a9a1-dd51-47e2-858a-74e71389b477")
+		)
+		(pin "20"
+			(uuid "bfa7fae1-2392-46e5-b28f-b91b9bb45b95")
+		)
+		(pin "21"
+			(uuid "55b587e3-3fc4-4ed1-853e-846113aa3ef7")
+		)
+		(pin "3"
+			(uuid "1a0cd8ef-e7ed-4a8a-9d8f-5bc2a37babf8")
+		)
+		(pin "9"
+			(uuid "7018adc4-0b20-4503-955b-2c5aec4e8c97")
+		)
+		(pin "17"
+			(uuid "0b540cb7-7e3a-4bdb-9048-ef2694fe7e15")
+		)
+		(pin "22"
+			(uuid "95dd6d94-4fad-41b1-8c44-92a7ec06ce8d")
+		)
+		(pin "2"
+			(uuid "f42cc304-4d83-4342-9874-e6c66238e795")
+		)
+		(pin "11"
+			(uuid "f4f70f76-4650-4d7d-88b6-9d76dad2ab84")
+		)
+		(pin "19"
+			(uuid "b3d7d60c-3912-44af-9090-d173adca9823")
+		)
+		(pin "12"
+			(uuid "b2bb8c36-91a8-4838-8da4-f4c832a3409b")
+		)
+		(pin "4"
+			(uuid "4c61d99a-5b57-4283-907b-2baa2d24035f")
+		)
+		(pin "5"
+			(uuid "265ea978-3b8f-4422-b123-472d0bc9719b")
+		)
+		(pin "8"
+			(uuid "2dd2a42f-1f69-4045-aa05-6f01093a3f21")
+		)
+		(pin "13"
+			(uuid "dbedcf47-0f7a-41a7-b592-478f3bf79991")
+		)
+		(pin "15"
+			(uuid "5003cb96-27dc-4151-a3b5-ed30b8db9dad")
+		)
+		(pin "29"
+			(uuid "9c1e1290-6bb5-4a13-aa1e-7234827ac17e")
+		)
+		(pin "23"
+			(uuid "bc7d1e69-2a49-4179-89f4-04f8b0a5c7e6")
+		)
+		(pin "55"
+			(uuid "85ea8130-4808-4fda-bb67-e01434aa7f94")
+		)
+		(pin "54"
+			(uuid "aec90a7a-47a9-4c5a-b35a-f41ca2e84de1")
+		)
+		(pin "49"
+			(uuid "1b69057c-69a7-4b4b-97c8-5f90c495e9b9")
+		)
+		(pin "58"
+			(uuid "f7f0f7a0-f3cf-4b66-bbbb-265002a00428")
+		)
+		(pin "53"
+			(uuid "7a27a43b-82a2-4f44-b61f-48227495063e")
+		)
+		(pin "39"
+			(uuid "50709968-c399-48d1-888f-4cd883e4d242")
+		)
+		(pin "41"
+			(uuid "db43358f-5369-42ab-af93-cff7bb2564dc")
+		)
+		(pin "51"
+			(uuid "220e4e45-ec9e-4e39-88da-3e7d3bbc1bf3")
+		)
+		(pin "60"
+			(uuid "d2d24e00-a967-4a2f-b8ce-a450ccecdd7e")
+		)
+		(pin "33"
+			(uuid "01978737-4b14-427d-9ac2-ffa7e7238648")
+		)
+		(pin "57"
+			(uuid "60fab9f8-4925-4b7e-9ac5-7782092b07fc")
+		)
+		(pin "59"
+			(uuid "27bbb871-899f-4d4d-949b-23193e956943")
+		)
+		(pin "56"
+			(uuid "5daa1150-3e7c-4726-b9f1-617e632e94b1")
+		)
+		(pin "26"
+			(uuid "f3822c32-2256-41c8-aecd-53ff2abca480")
+		)
+		(pin "25"
+			(uuid "642892b9-d7c3-483b-ad43-9555898abed0")
+		)
+		(pin "61"
+			(uuid "c07b5391-bd8d-4f58-ad8e-420787928061")
+		)
+		(pin "30"
+			(uuid "bdd81022-bfe6-4e2c-ac19-a6f03a809920")
+		)
+		(pin "62"
+			(uuid "d4b006ee-4aaa-4533-b3db-62778459dae0")
+		)
+		(pin "35"
+			(uuid "387c4362-998a-472b-bbc2-9b36093ba765")
+		)
+		(pin "36"
+			(uuid "5da05588-2e0d-426f-a4a7-42c3b79059bb")
+		)
+		(pin "48"
+			(uuid "0a782d8d-1100-4d10-bbed-c7153dbdda5d")
+		)
+		(pin "50"
+			(uuid "c4056e8d-fc28-40b7-bb4e-bf5c74e5e8e9")
+		)
+		(pin "24"
+			(uuid "70f7c9b1-b426-49bb-a521-5c0bb2ee54f0")
+		)
+		(pin "28"
+			(uuid "be4671df-9bb6-4e58-bfd6-d5c2ef9b4dc9")
+		)
+		(pin "34"
+			(uuid "8a63376e-c10a-4360-81f3-0a08ab098b66")
+		)
+		(pin "63"
+			(uuid "da1ed599-c178-4368-8383-5741158b93d8")
+		)
+		(pin "37"
+			(uuid "2ce66285-d812-4c26-a844-efc8a96f4b9d")
+		)
+		(pin "31"
+			(uuid "d847a65e-4613-49dd-a569-3aacb7008482")
+		)
+		(pin "38"
+			(uuid "eb6d89cc-7d4a-44d2-98f2-9ee6f039818c")
+		)
+		(pin "40"
+			(uuid "9f029d59-0a3a-4006-b88e-ec3dfe1afe5a")
+		)
+		(pin "43"
+			(uuid "9400d707-3f4d-416f-b440-225806c7628c")
+		)
+		(pin "44"
+			(uuid "39e896b9-3bf1-42cc-8cc9-e70b6b379b5e")
+		)
+		(pin "42"
+			(uuid "a0d374ad-2ff3-4711-9342-a50aadfbf397")
+		)
+		(pin "45"
+			(uuid "7abcfa69-f632-4e26-91d5-f3b2df67680c")
+		)
+		(pin "46"
+			(uuid "a8ed95e4-5e1b-4092-b118-9e8883e5ffd8")
+		)
+		(pin "47"
+			(uuid "bfa566d2-672a-4c03-b70f-2aa8ece30f27")
+		)
+		(pin "52"
+			(uuid "fd74b4ed-1de1-4697-8bf2-eea4ac46e2c2")
+		)
+		(pin "64"
+			(uuid "b075c1fc-597c-41b5-b6fc-8db660b12066")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/a5d8da40-6b44-44a3-bf09-3c53f71b46a5"
+					(reference "U1")
+					(unit 4)
+				)
+			)
+		)
+	)
 )
