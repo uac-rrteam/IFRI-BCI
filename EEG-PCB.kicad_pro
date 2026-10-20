@@ -522,7 +522,7 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
+      "method": 1,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
@@ -645,7 +645,7 @@
         "uuid": "7c73b86d-eff7-46fd-8c01-902fa8e45e3b"
       }
     ],
-    "used_designators": "R219-221,#PWR14,#PWR20-22,C222",
+    "used_designators": "C222-227,TP201-203,R222-225,JP204",
     "variants": []
   },
   "sheets": [

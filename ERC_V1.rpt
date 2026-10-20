@@ -1,0 +1,349 @@
+ERC report (2026-10-15T16:27:59, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2800 mils, 5100 mils): Vertical Wire, length 5 mils
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(2800 mils, 5100 mils): Vertical Wire, length 5 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8820 mils, 6190 mils): Horizontal Wire, length 1000 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8820 mils, 6190 mils): Vertical Wire, length 450 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 5590 mils): Symbol #PWR018 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 5690 mils): Vertical Wire, length 100 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8820 mils, 6640 mils): Horizontal Wire, length 150 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8820 mils, 6650 mils): Vertical Wire, length 10 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8500 mils, 6650 mils): Horizontal Wire, length 320 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 5890 mils): Vertical Wire, length 100 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 5890 mils): Symbol C220 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 5990 mils): Vertical Wire, length 350 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 5990 mils): Horizontal Wire, length 650 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 5790 mils): Vertical Wire, length 200 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9570 mils, 6540 mils): Horizontal Wire, length 250 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 6940 mils): Symbol U202 Pin 5 [V+, Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 6940 mils): Vertical Wire, length 250 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 5990 mils): Vertical Wire, length 400 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9570 mils, 6740 mils): Horizontal Wire, length 450 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9820 mils, 6540 mils): Vertical Wire, length 350 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 7190 mils): Vertical Wire, length 50 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 7240 mils): Symbol C221 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 6390 mils): Symbol R219 Pin 2 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 7440 mils): Vertical Wire, length 100 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 6590 mils): Vertical Wire, length 150 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9370 mils, 7540 mils): Symbol #PWR019 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 6740 mils): Vertical Wire, length 200 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 6940 mils): Symbol R220 Pin 2 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 7140 mils): Vertical Wire, length 50 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 7190 mils): Vertical Wire, length 100 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(10020 mils, 7190 mils): Horizontal Wire, length 650 mils
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'TPD4E1B06DCKR'
+    ; warning
+    @(14050 mils, 1450 mils): Symbol D201 [TPD4E1B06DCKR]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'TPD4E1B06DCKR'
+    ; warning
+    @(14050 mils, 2350 mils): Symbol D202 [TPD4E1B06DCKR]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'TPD4E1B06DCKR'
+    ; warning
+    @(14050 mils, 3300 mils): Symbol D203 [TPD4E1B06DCKR]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'TPD4E1B06DCKR'
+    ; warning
+    @(14050 mils, 4300 mils): Symbol D204 [TPD4E1B06DCKR]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'TPD4E1B06DCKR'
+    ; warning
+    @(14050 mils, 5250 mils): Symbol D205 [TPD4E1B06DCKR]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6650 mils, 4650 mils): Global Label 'ADS_PWDN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6850 mils, 4650 mils): Global Label 'ADS_RESET'
+
+***** Sheet /entree/
+[hier_label_mismatch]: Le label hiérarchique REF_ELEC n'a pas de pin de feuille correspondante dans la feuille parente
+    ; error
+    @(8200 mils, 2400 mils): Hierarchical Label 'REF_ELEC'
+[multiple_net_names]: AIN1P et AIN1PESD sont attachés aux mêmes éléments.  AIN1P a été choisi comme label  en netliste
+    ; warning
+    @(2900 mils, 7300 mils): Label 'AIN1P'
+    @(1800 mils, 950 mils): Label 'AIN1PESD'
+[multiple_net_names]: AIN1N et AIN1NESD sont attachés aux mêmes éléments.  AIN1N a été choisi comme label  en netliste
+    ; warning
+    @(1150 mils, 1250 mils): Label 'AIN1N'
+    @(1800 mils, 1150 mils): Label 'AIN1NESD'
+[multiple_net_names]: AIN2P et AIN2PESD sont attachés aux mêmes éléments.  AIN2P a été choisi comme label  en netliste
+    ; warning
+    @(2900 mils, 7400 mils): Label 'AIN2P'
+    @(1850 mils, 1700 mils): Label 'AIN2PESD'
+[multiple_net_names]: AIN2N et AIN2NESD sont attachés aux mêmes éléments.  AIN2N a été choisi comme label  en netliste
+    ; warning
+    @(4400 mils, 7400 mils): Label 'AIN2N'
+    @(1850 mils, 1900 mils): Label 'AIN2NESD'
+[multiple_net_names]: AIN3P et AIN3PESD sont attachés aux mêmes éléments.  AIN3P a été choisi comme label  en netliste
+    ; warning
+    @(2900 mils, 7500 mils): Label 'AIN3P'
+    @(1850 mils, 2450 mils): Label 'AIN3PESD'
+[multiple_net_names]: AIN4P et AIN4PESD sont attachés aux mêmes éléments.  AIN4P a été choisi comme label  en netliste
+    ; warning
+    @(1150 mils, 2950 mils): Label 'AIN4P'
+    @(1850 mils, 3100 mils): Label 'AIN4PESD'
+[multiple_net_names]: AIN4N et AIN4NESD sont attachés aux mêmes éléments.  AIN4N a été choisi comme label  en netliste
+    ; warning
+    @(4400 mils, 7600 mils): Label 'AIN4N'
+    @(1850 mils, 3350 mils): Label 'AIN4NESD'
+[multiple_net_names]: AIN5P et AIN5PESD sont attachés aux mêmes éléments.  AIN5P a été choisi comme label  en netliste
+    ; warning
+    @(1150 mils, 3650 mils): Label 'AIN5P'
+    @(1850 mils, 3800 mils): Label 'AIN5PESD'
+[multiple_net_names]: AIN8P et AIN8PESD sont attachés aux mêmes éléments.  AIN8P a été choisi comme label  en netliste
+    ; warning
+    @(1150 mils, 5800 mils): Label 'AIN8P'
+    @(1900 mils, 5950 mils): Label 'AIN8PESD'
+[multiple_net_names]: AIN8N et AIN8NESD sont attachés aux mêmes éléments.  AIN8N a été choisi comme label  en netliste
+    ; warning
+    @(1150 mils, 6300 mils): Label 'AIN8N'
+    @(1900 mils, 6200 mils): Label 'AIN8NESD'
+[multiple_net_names]: BIAS_INV et BIAS_INV_ESD sont attachés aux mêmes éléments.  BIAS_INV a été choisi comme label  en netliste
+    ; warning
+    @(2850 mils, 8200 mils): Global Label 'BIAS_INV'
+    @(2700 mils, 8400 mils): Label 'BIAS_INV_ESD'
+[multiple_net_names]: AIN3N et AIN3NESD sont attachés aux mêmes éléments.  AIN3N a été choisi comme label  en netliste
+    ; warning
+    @(4400 mils, 7500 mils): Label 'AIN3N'
+    @(13050 mils, 2250 mils): Label 'AIN3NESD'
+[multiple_net_names]: AIN5N et AIN5NESD sont attachés aux mêmes éléments.  AIN5N a été choisi comme label  en netliste
+    ; warning
+    @(1150 mils, 4150 mils): Label 'AIN5N'
+    @(13050 mils, 3200 mils): Label 'AIN5NESD'
+[multiple_net_names]: AIN6P et AIN6PESD sont attachés aux mêmes éléments.  AIN6P a été choisi comme label  en netliste
+    ; warning
+    @(1150 mils, 4350 mils): Label 'AIN6P'
+    @(13050 mils, 3300 mils): Label 'AIN6PESD'
+[multiple_net_names]: AIN6N et AIN6NESD sont attachés aux mêmes éléments.  AIN6N a été choisi comme label  en netliste
+    ; warning
+    @(4400 mils, 7800 mils): Label 'AIN6N'
+    @(13050 mils, 3400 mils): Label 'AIN6NESD'
+[multiple_net_names]: AIN7P et AIN7PESD sont attachés aux mêmes éléments.  AIN7P a été choisi comme label  en netliste
+    ; warning
+    @(2900 mils, 7900 mils): Label 'AIN7P'
+    @(13050 mils, 4100 mils): Label 'AIN7PESD'
+[multiple_net_names]: AIN7N et AIN7NESD sont attachés aux mêmes éléments.  AIN7N a été choisi comme label  en netliste
+    ; warning
+    @(4400 mils, 7900 mils): Label 'AIN7N'
+    @(13050 mils, 4200 mils): Label 'AIN7NESD'
+
+***** Sheet /ads1299/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(2300 mils, 1850 mils): Symbol U1 Pin 19 [AVDD, Power input, Ligne]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(2300 mils, 2450 mils): Symbol U1 Pin 48 [DVDD, Power input, Ligne]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(3700 mils, 1850 mils): Symbol U1 Pin 20 [AVSS, Power input, Ligne]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(8200 mils, 4900 mils): Symbol U1 Pin 36 [~{RESET}, Entrée, Ligne]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(8200 mils, 5000 mils): Symbol U1 Pin 35 [~{PWDN}, Entrée, Ligne]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(8200 mils, 5400 mils): Symbol U1 Pin 31 [RESV1, Entrée, Ligne]
+
+***** Sheet /alim/
+
+***** Sheet /esp32/
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 1800 mils): Symbol U2 Pin 3 [EN, Entrée, Ligne]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(2400 mils, 1800 mils): Symbol U2 Pin 3 [EN, Entrée, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 2000 mils): Symbol U2 Pin 4 [SENSOR_VP, Entrée, Ligne]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(2400 mils, 2000 mils): Symbol U2 Pin 4 [SENSOR_VP, Entrée, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 2100 mils): Symbol U2 Pin 5 [SENSOR_VN, Entrée, Ligne]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(2400 mils, 2100 mils): Symbol U2 Pin 5 [SENSOR_VN, Entrée, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3000 mils, 1600 mils): Symbol U2 Pin 2 [VDD, Power input, Ligne]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(3000 mils, 1600 mils): Symbol U2 Pin 2 [VDD, Power input, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 3000 mils): Symbol U2 Pin 21 [SDO/SD0, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 3100 mils): Symbol U2 Pin 22 [SDI/SD1, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 3200 mils): Symbol U2 Pin 17 [SHD/SD2, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 1800 mils): Symbol U2 Pin 25 [IO0, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 1900 mils): Symbol U2 Pin 35 [TXD0/IO1, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 3300 mils): Symbol U2 Pin 18 [SWP/SD3, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2000 mils): Symbol U2 Pin 24 [IO2, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 3400 mils): Symbol U2 Pin 20 [SCK/CLK, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2100 mils): Symbol U2 Pin 34 [RXD0/IO3, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2200 mils): Symbol U2 Pin 26 [IO4, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2400 mils, 3500 mils): Symbol U2 Pin 19 [SCS/CMD, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2300 mils): Symbol U2 Pin 29 [IO5, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2400 mils): Symbol U2 Pin 14 [IO12, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2500 mils): Symbol U2 Pin 16 [IO13, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2600 mils): Symbol U2 Pin 13 [IO14, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2700 mils): Symbol U2 Pin 23 [IO15, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2800 mils): Symbol U2 Pin 27 [IO16, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 2900 mils): Symbol U2 Pin 28 [IO17, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3000 mils): Symbol U2 Pin 30 [IO18, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3100 mils): Symbol U2 Pin 31 [IO19, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3200 mils): Symbol U2 Pin 33 [IO21, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3300 mils): Symbol U2 Pin 36 [IO22, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3400 mils): Symbol U2 Pin 37 [IO23, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3500 mils): Symbol U2 Pin 10 [IO25, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3600 mils): Symbol U2 Pin 11 [IO26, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3700 mils): Symbol U2 Pin 12 [IO27, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3800 mils): Symbol U2 Pin 8 [IO32, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 3900 mils): Symbol U2 Pin 9 [IO33, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3000 mils, 4400 mils): Symbol U2 Pin 1 [GND, Power input, Ligne]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(3000 mils, 4400 mils): Symbol U2 Pin 1 [GND, Power input, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 4000 mils): Symbol U2 Pin 6 [IO34, Entrée, Ligne]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(3600 mils, 4000 mils): Symbol U2 Pin 6 [IO34, Entrée, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3600 mils, 4100 mils): Symbol U2 Pin 7 [IO35, Entrée, Ligne]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(3600 mils, 4100 mils): Symbol U2 Pin 7 [IO35, Entrée, Ligne]
+
+ ** ERC messages: 104  Errors 49  Warnings 55
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
