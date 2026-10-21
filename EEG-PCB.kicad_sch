@@ -2,9 +2,158 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 7c73b86d-eff7-46fd-8c01-902fa8e45e3b)
-	(paper "A4")
+	(uuid "7c73b86d-eff7-46fd-8c01-902fa8e45e3b")
+	(paper "A3")
+	(title_block
+		(title "Carte d'Acquisition EEG 8 Voies IFRI-BCI")
+		(date "2026-10-19")
+		(rev "v2.6")
+		(company "LRSIA / IFRI")
+		(comment 1 "Auteurs : Livingstone GBOZO & Péniel AHOUANSOU")
+		(comment 2 "Feuille Racine du Projet Hiérarchique Multi-Feuilles")
+	)
 	(lib_symbols)
+	(sheet
+		(at 101.6 38.1)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "56410dc2-8bca-444e-914b-d4cc4551a4b6")
+		(property "Sheetname" "Microcontroleur_ESP32"
+			(at 101.6 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32.kicad_sch"
+			(at 101.6 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 38.1)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a3407cce-e79b-4f2f-8798-22f6444cce6c")
+		(property "Sheetname" "Entree_Analogique_ADS1299"
+			(at 177.8 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "entree.kicad_sch"
+			(at 177.8 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 38.1)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bf21cc76-996d-4246-9b4f-d6fd669cd2a9")
+		(property "Sheetname" "Alimentation"
+			(at 25.4 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "alim.kicad_sch"
+			(at 25.4 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

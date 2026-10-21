@@ -1,0 +1,11 @@
+(version 1)
+
+# Regles de conception specifiques IFRI-BCI.
+# Justification : utils/commons/regles_routage.md
+
+# Isolement de l'entree de declenchement : tout le cuivre du cote externe
+# de l'optocoupleur U402 (J402, R410, D401, broches 1 et 3 de U402) reste a
+# au moins 2,5 mm de tout autre cuivre de la carte.
+(rule "isolement_declencheur"
+	(constraint clearance (min 2.5mm))
+	(condition "A.NetClass == 'ISOLE_DECLENCHEUR' && B.NetClass != 'ISOLE_DECLENCHEUR'"))
