@@ -1,5 +1,6 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "ADS1299IPAG") (type "KiCad") (uri "C:/Users/Peniel AHOUANSOU/Documents/EEG-UAC/Footprint/ADS1299IPAG/ADS1299IPAG.kicad_sym") (options "") (descr ""))
-	(lib (name "ADS1299IPAG_IFRI-BCI") (type "KiCad") (uri "C:/Users/Peniel AHOUANSOU/Documents/EEG-UAC/Footprint/ADS1299IPAG/ADS1299IPAG_IFRI-BCI.kicad_sym") (options "") (descr ""))
+	(lib (name "ADS1299IPAG_IFRI-BCI") (type "KiCad") (uri "${KIPRJMOD}/lib/ADS1299IPAG_IFRI-BCI.kicad_sym") (options "") (descr "ADS1299 (symbole equipe IFRI-BCI)"))
+	(lib (name "ADS1299IPAG") (type "KiCad") (uri "${KIPRJMOD}/lib/ADS1299IPAG_IFRI-BCI.kicad_sym") (options "") (descr "Alias de compatibilite vers le meme fichier"))
+	(lib (name "TPD4E1B06DCKR") (type "KiCad") (uri "${KIPRJMOD}/lib/TPD4E1B06DCKR.kicad_sym") (options "") (descr "Protection ESD 4 voies TI"))
 )
