@@ -75,7 +75,7 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "a3407cce-e79b-4f2f-8798-22f6444cce6c")
+		(uuid "ce452689-da01-4aba-b737-5c99a8e698ad")
 		(property "Sheetname" "Entree_Analogique_ADS1299"
 			(at 177.8 36.83 0)
 			(show_name no)
@@ -150,6 +150,53 @@
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 38.1)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a5d8da40-6b44-44a3-bf09-3c53f71b46a5")
+		(property "Sheetname" "ADS1299"
+			(at 254 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ads1299.kicad_sch"
+			(at 254 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b"
+					(page "5")
 				)
 			)
 		)
