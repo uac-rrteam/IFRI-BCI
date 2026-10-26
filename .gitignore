@@ -1,7 +1,25 @@
-~*.lck
-*-backups/
+# Fichiers temporaires et verrous KiCad
 *.kicad_prl
-.history/
-fp-info-cache
-_autosave-*
+*.lck
+*.bak
 *-bak
+_autosave-*
+*.tmp
+
+# Dossiers de sortie et caches
+fp-info-cache
+*.net
+
+# Historique et sauvegardes automatiques KiCad (locaux a chaque poste)
+.history/
+*-backups/
+
+# Documentation de travail, exports et archives (hors depot)
+utils/
+
+# Sorties de compilation du firmware
+firmware/**/build/
+firmware/**/.pio/
+firmware/**/sdkconfig.old
+*-backups/
+.history/
