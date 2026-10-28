@@ -4,6 +4,16 @@
 	(generator_version "10.0")
 	(uuid "bf21cc76-996d-4246-9b4f-d6fd669cd2a9")
 	(paper "A2")
+	(title_block
+		(title "IFRI-BCI Power Subsystem (USB-C, LiPo charger, power path, regulators)")
+		(date "2026-10-28")
+		(rev "v11.1")
+		(company "LRSIA / IFRI")
+		(comment 1 "USB-C 5 V (Rd 5.1k, USBLC6, PTC 500 mA), MCP73831 charger 303 mA")
+		(comment 2 "Power path MBR0520 + AO3401A, MIC94093 soft-start, SW101 power switch")
+		(comment 3 "AP2112K +3V3_MCU, LP5907 DVDD, LM27762 AVDD +2.50 V / AVSS -2.50 V")
+		(comment 4 "Designed by Livingstone GBOZO & Peniel AHOUANSOU")
+	)
 	(lib_symbols
 		(symbol "Power_Management:MIC94093YC6"
 			(exclude_from_sim no)
@@ -5954,13 +5964,29 @@
 	)
 	(wire
 		(pts
-			(xy 417.83 91.44) (xy 417.83 87.63)
+			(xy 417.83 91.44) (xy 422.91 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1e4f8e84-5bfe-47f6-b151-82917b4e8724")
+	)
+	(wire
+		(pts
+			(xy 422.91 91.44) (xy 422.91 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f02de62-947d-43a5-831f-02d627dcf7d8")
+	)
+	(junction
+		(at 422.91 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85f5ce08-b46a-4a8d-9b7d-37faad6b2a67")
 	)
 	(wire
 		(pts

@@ -5,13 +5,13 @@
 	(uuid "56410dc2-8bca-444e-914b-d4cc4551a4b6")
 	(paper "A3")
 	(title_block
-		(title "IFRI-BCI Digital Processing Subsystem (ESP32-S3 + MicroSD + BCI Trigger + RGB LED)")
-		(date "2026-10-20")
-		(rev "v2.9")
+		(title "IFRI-BCI Digital Processing Subsystem (ESP32-S3 + MicroSD + Trigger + Status LED)")
+		(date "2026-10-28")
+		(rev "v3.0")
 		(company "LRSIA / IFRI")
 		(comment 1 "ESP32-S3-WROOM-1-N16R8 Dual-Core 240MHz 8MB PSRAM")
 		(comment 2 "Opto-isolated BCI Event Trigger (TLP2310, 3750 Vrms) for P300/ERP")
-		(comment 3 "MicroSD High-Speed SPI Storage with Dedicated Pull-Up Bank & FB401 decoupling")
+		(comment 3 "MicroSD SDMMC 1-bit (SPI fallback) with Pull-Up Bank & FB401 decoupling")
 		(comment 4 "Designed by Livingstone GBOZO & Peniel AHOUANSOU")
 	)
 	(lib_symbols
@@ -2085,277 +2085,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LED:WS2812B-2020"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 5.08 5.715 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right bottom)
-				)
-			)
-			(property "Value" "WS2812B-2020"
-				(at 1.27 -5.715 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-				(at 1.27 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-				(at 2.54 -9.525 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "WS2812B-2020_0_0"
-				(text "RGB"
-					(at 2.286 -4.191 0)
-					(effects
-						(font
-							(size 0.762 0.762)
-						)
-					)
-				)
-			)
-			(symbol "WS2812B-2020_0_1"
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 1.778 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -3.556) (xy 1.778 -3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.699 -3.556) (xy 2.667 -3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 5.08 5.08)
-					(end -5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "WS2812B-2020_1_1"
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "DOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "DIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "RF_Module:ESP32-S3-WROOM-1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3612,6 +3341,300 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED_Dual_AAKK"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED_Dual_AAKK"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.762 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0.762 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual LED, cathodes on pins 3 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode bicolor dual"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_Dual_AAKK_0_1"
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy 2.032 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy 2.032 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 -3.81) (xy 1.27 -2.54) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 4.572)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.81) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 5.08) (xy 3.556 6.604) (xy 2.794 6.604) (xy 3.556 6.604) (xy 3.556 5.842)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 4.064) (xy 4.826 5.588) (xy 4.064 5.588) (xy 4.826 5.588) (xy 4.826 4.826)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy 1.905 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -2.54) (xy 1.905 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_Dual_AAKK_1_1"
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 3.048)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 3.048)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "K1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "K2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 309.88 77.47)
@@ -3704,12 +3727,6 @@
 		(uuid "aeef9dd2-3fed-435b-b89c-2b05d6b0ed7a")
 	)
 	(junction
-		(at 270.51 195.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b2072140-a704-4d7f-a948-f1af9a80cb11")
-	)
-	(junction
 		(at 41.91 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3786,10 +3803,6 @@
 		(uuid "61b185dd-dc80-46a0-a406-c0a593225497")
 	)
 	(no_connect
-		(at 267.97 210.82)
-		(uuid "67cf984b-fb78-4fe7-a994-34b84023f386")
-	)
-	(no_connect
 		(at 203.2 124.46)
 		(uuid "69d4b38c-e33f-4f99-b11f-86535a2c18e2")
 	)
@@ -3804,10 +3817,6 @@
 	(no_connect
 		(at 203.2 144.78)
 		(uuid "b06dbba3-769d-4431-95ac-4dd046897f07")
-	)
-	(no_connect
-		(at 203.2 147.32)
-		(uuid "b15836d3-4301-4bdf-b2ea-2a613b681eb2")
 	)
 	(no_connect
 		(at 203.2 127)
@@ -3833,16 +3842,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 195.58) (xy 270.51 196.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02608a88-5002-421e-a01c-3defd0e3cb65")
-	)
-	(wire
-		(pts
 			(xy 300.99 38.1) (xy 320.04 38.1)
 		)
 		(stroke
@@ -3850,16 +3849,6 @@
 			(type default)
 		)
 		(uuid "03c46e68-7614-4a8f-b1c5-f2a304890aaf")
-	)
-	(wire
-		(pts
-			(xy 260.35 218.44) (xy 260.35 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "080af5c8-6ca1-4d86-b7e5-622d9e30bc6c")
 	)
 	(wire
 		(pts
@@ -3960,16 +3949,6 @@
 			(type default)
 		)
 		(uuid "133314d5-791e-48aa-b3fa-59e0e09e2c28")
-	)
-	(wire
-		(pts
-			(xy 270.51 201.93) (xy 270.51 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14e2b132-83a0-4da2-b9b2-acbcbc51d947")
 	)
 	(wire
 		(pts
@@ -4123,16 +4102,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 149.86) (xy 219.71 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37e0032d-8170-475f-b2b8-70df966d3663")
-	)
-	(wire
-		(pts
 			(xy 326.39 87.63) (xy 326.39 93.98)
 		)
 		(stroke
@@ -4233,16 +4202,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 210.82) (xy 252.73 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4eb292e8-10cf-4aff-a0ca-494fe0726485")
-	)
-	(wire
-		(pts
 			(xy 87.63 203.2) (xy 87.63 207.01)
 		)
 		(stroke
@@ -4250,16 +4209,6 @@
 			(type default)
 		)
 		(uuid "4fe357b5-6bbb-494d-83d7-78213a3c57aa")
-	)
-	(wire
-		(pts
-			(xy 224.79 149.86) (xy 227.33 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5006ac43-fe43-4e5c-bcbd-2894a0abc8a6")
 	)
 	(wire
 		(pts
@@ -4340,16 +4289,6 @@
 			(type default)
 		)
 		(uuid "59b7086e-896a-48da-b302-2e26fd625cde")
-	)
-	(wire
-		(pts
-			(xy 260.35 203.2) (xy 260.35 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a68134c-a021-4092-8e46-f7745c6bd6cb")
 	)
 	(wire
 		(pts
@@ -5243,16 +5182,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 195.58) (xy 270.51 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1fe68d3-6d27-4240-9aba-f97f0290d877")
-	)
-	(wire
-		(pts
 			(xy 355.6 49.53) (xy 355.6 52.07)
 		)
 		(stroke
@@ -5340,16 +5269,6 @@
 			(type default)
 		)
 		(uuid "f6b1f433-f312-4915-87b0-f1b9cfa0b902")
-	)
-	(wire
-		(pts
-			(xy 260.35 195.58) (xy 270.51 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8264370-c6ef-40a5-8b4c-515a6e8a08aa")
 	)
 	(wire
 		(pts
@@ -5501,16 +5420,6 @@
 		)
 		(uuid "3d6070d2-f139-4279-a832-bc23dee94e5d")
 	)
-	(label "LED_DIN"
-		(at 250.19 210.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "40ab8425-e1dd-4c14-b3af-8937cf8e7324")
-	)
 	(label "SD_DAT3"
 		(at 320.04 139.7 180)
 		(effects
@@ -5610,16 +5519,6 @@
 			(justify right bottom)
 		)
 		(uuid "76012125-f37d-4560-bb37-343d4c998bbd")
-	)
-	(label "LED_DIN"
-		(at 227.33 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "85694e99-31aa-4dfb-b713-416c65b28c01")
 	)
 	(label "SD_CMD"
 		(at 320.04 142.24 180)
@@ -6137,29 +6036,6 @@
 		(uuid "d7144102-953d-41a3-abe9-aaa56fa33d28")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 107.95 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+3V3_MCU"
-		(shape input)
-		(at 270.51 187.96 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ddee9520-86ce-419d-ba03-811cb0e48b21")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 270.51 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6947,113 +6823,6 @@
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
 					(reference "R402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 270.51 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2c27f713-ad6a-4695-b20a-89878a1d889a")
-		(property "Reference" "C408"
-			(at 274.32 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 274.32 200.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 270.51 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM155R71C104KA88D"
-			(at 270.51 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 270.51 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "359583a7-977c-45d6-8808-ab7d84b95a2f")
-		)
-		(pin "2"
-			(uuid "1f994e53-66e0-4c89-9a77-49d2ccbcc064")
-		)
-		(instances
-			(project "esp32"
-				(path "/56410dc2-8bca-444e-914b-d4cc4551a4b6"
-					(reference "C408")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
-					(reference "C408")
 					(unit 1)
 				)
 			)
@@ -9260,89 +9029,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 270.51 205.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "83756332-30b6-46fb-ac6b-f03e6f03cc56")
-		(property "Reference" "#PWR416"
-			(at 270.51 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 270.764 209.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 270.51 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2067a0d-be56-4865-9a3f-86df4a1d621c")
-		)
-		(instances
-			(project "esp32"
-				(path "/56410dc2-8bca-444e-914b-d4cc4551a4b6"
-					(reference "#PWR416")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
-					(reference "#PWR416")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 212.09 208.28 0)
 		(unit 1)
@@ -10104,7 +9790,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 222.25 149.86 90)
+		(at 240.03 213.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10114,7 +9800,7 @@
 		(dnp no)
 		(uuid "9ca5deea-52f8-4c40-9e43-f076b3bcd525")
 		(property "Reference" "R409"
-			(at 220.345 147.32 90)
+			(at 238.125 215.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10123,8 +9809,8 @@
 				)
 			)
 		)
-		(property "Value" "75"
-			(at 224.155 147.32 90)
+		(property "Value" "1k"
+			(at 241.935 215.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10134,7 +9820,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 222.25 149.86 0)
+			(at 240.03 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10145,7 +9831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 149.86 0)
+			(at 240.03 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10156,7 +9842,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 149.86 0)
+			(at 240.03 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10166,8 +9852,8 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0775RL"
-			(at 222.25 149.86 0)
+		(property "MPN" "RC0402FR-071KL"
+			(at 240.03 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10178,7 +9864,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 222.25 149.86 0)
+			(at 240.03 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +10086,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "Device:LED_Dual_AAKK")
 		(at 260.35 210.82 0)
 		(unit 1)
 		(body_style 1)
@@ -10411,7 +10097,7 @@
 		(dnp no)
 		(uuid "a80d5fd1-f561-4fca-8569-7c4360aaea04")
 		(property "Reference" "D402"
-			(at 272.034 213.614 0)
+			(at 260.35 205.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10420,8 +10106,8 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
-			(at 272.288 215.138 0)
+		(property "Value" "LTST-C195KGJRKT"
+			(at 260.35 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10430,7 +10116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "IFRI-BCI:LED_LiteOn_LTST-C195KGJRKT"
 			(at 260.35 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -10441,7 +10127,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C125104.html"
 			(at 260.35 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -10463,7 +10149,7 @@
 				)
 			)
 		)
-		(property "MPN" "WS2812B-2020"
+		(property "MPN" "LTST-C195KGJRKT"
 			(at 260.35 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -10474,7 +10160,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Worldsemi"
+		(property "Manufacturer" "Lite-On"
 			(at 260.35 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -11924,7 +11610,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 260.35 223.52 0)
+		(at 270.51 218.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11934,7 +11620,7 @@
 		(dnp no)
 		(uuid "ded3339b-46c2-4c0e-83ea-43242749aad5")
 		(property "Reference" "#PWR415"
-			(at 260.35 220.98 0)
+			(at 270.51 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11945,7 +11631,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 260.35 227.584 0)
+			(at 270.51 222.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11955,7 +11641,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 223.52 0)
+			(at 270.51 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11966,7 +11652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 223.52 0)
+			(at 270.51 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11977,7 +11663,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 223.52 0)
+			(at 270.51 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12768,6 +12454,259 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 240.03 208.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f666cba2-3498-47e1-b011-46639a3abf76")
+		(property "Reference" "R423"
+			(at 238.125 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 241.935 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 240.03 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 240.03 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 240.03 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d98d584-631b-4f78-bc1e-5a8fbe559269")
+		)
+		(pin "2"
+			(uuid "49f6750b-46ee-47cd-9b99-862ca64af45a")
+		)
+		(instances
+			(project "esp32"
+				(path "/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "R423")
+					(unit 1)
+				)
+			)
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "R423")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 203.2 147.32) (xy 214.63 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78d62a65-3ee6-47e7-9594-abacf1ded3d7")
+	)
+	(label "LED_G"
+		(at 214.63 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6f0e75f-6f98-4882-b085-3e6ca45898ad")
+	)
+	(wire
+		(pts
+			(xy 203.2 149.86) (xy 214.63 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a2f82e9-d9d9-41f3-9975-f8160f6d8912")
+	)
+	(label "LED_R"
+		(at 214.63 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "160ce8b4-8d38-412e-a2fb-710bc34ad9a9")
+	)
+	(label "LED_G"
+		(at 232.41 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3e29ba20-ef19-43a2-9011-2714f6fe3ff4")
+	)
+	(wire
+		(pts
+			(xy 232.41 208.28) (xy 237.49 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cb7fd8e-c7f0-4d44-9f06-64a421ec5beb")
+	)
+	(wire
+		(pts
+			(xy 242.57 208.28) (xy 252.73 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe3c0cef-e484-4edd-a752-12ed4cb24cfb")
+	)
+	(label "LED_R"
+		(at 232.41 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "98fda468-0dfc-4c50-9f34-4a1d851a93a6")
+	)
+	(wire
+		(pts
+			(xy 232.41 213.36) (xy 237.49 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd942b7c-55cf-4d0e-88ae-cb556f4f85b3")
+	)
+	(wire
+		(pts
+			(xy 242.57 213.36) (xy 252.73 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f8c1ddf-2ffa-4df6-a2a1-79300c4b9dbd")
+	)
+	(wire
+		(pts
+			(xy 267.97 208.28) (xy 270.51 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bacda00-665d-40ab-9f28-27e192632338")
+	)
+	(wire
+		(pts
+			(xy 270.51 208.28) (xy 270.51 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef7ceec4-af4a-4e12-ae72-80e498a6b254")
+	)
+	(wire
+		(pts
+			(xy 267.97 213.36) (xy 270.51 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "067ed675-fb08-43fd-8d92-be9632d7d1c9")
+	)
+	(wire
+		(pts
+			(xy 270.51 213.36) (xy 270.51 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c173a59-2c39-4768-b610-2eaeef7e824c")
+	)
+	(junction
+		(at 270.51 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7d8bef4-8eac-4465-8f20-afaca7db9267")
 	)
 	(sheet_instances
 		(path "/"
