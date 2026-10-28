@@ -25,7 +25,8 @@ Une trame = 3 octets de statut + 8 × 3 octets = 27 octets. Le statut commence p
 
 ## Règles de consommation
 
-- LED RGB limitée à `BOARD_LED_RGB_MAX_BRIGHTNESS`.
+- LED d'état bicolore (`BOARD_PIN_LED_RED`, `BOARD_PIN_LED_GREEN`), actives à l'état haut.
+- AVDD activé par `BOARD_PIN_AVDD_EN` seulement après la montée de AVSS (voir `ifri_bci_board.h`).
 - Sur USB : puissance d'émission Wi-Fi limitée à `BOARD_WIFI_MAX_TX_DBM_ON_USB` (budget de 500 mA du port).
 - Éviter de cumuler émission Wi-Fi à pleine puissance, écriture SD et LED au maximum.
 

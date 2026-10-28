@@ -7,12 +7,11 @@
 	(title_block
 		(title "IFRI-BCI Digital Processing Subsystem (ESP32-S3 + MicroSD + Trigger + Status LED)")
 		(date "2026-10-28")
-		(rev "v3.0")
+		(rev "v3.1")
 		(company "LRSIA / IFRI")
 		(comment 1 "ESP32-S3-WROOM-1-N16R8 Dual-Core 240MHz 8MB PSRAM")
 		(comment 2 "Opto-isolated BCI Event Trigger (TLP2310, 3750 Vrms) for P300/ERP")
 		(comment 3 "MicroSD SDMMC 1-bit (SPI fallback) with Pull-Up Bank & FB401 decoupling")
-		(comment 4 "Designed by Livingstone GBOZO & Peniel AHOUANSOU")
 	)
 	(lib_symbols
 		(symbol "Connector:Micro_SD_Card_Det2"
@@ -3799,20 +3798,12 @@
 		(uuid "1541111e-913c-479c-86a7-c9cf6bb916ad")
 	)
 	(no_connect
-		(at 203.2 111.76)
-		(uuid "61b185dd-dc80-46a0-a406-c0a593225497")
-	)
-	(no_connect
 		(at 203.2 124.46)
 		(uuid "69d4b38c-e33f-4f99-b11f-86535a2c18e2")
 	)
 	(no_connect
 		(at 172.72 127)
 		(uuid "6b5a612f-4470-4c04-bd08-5a41aac8b129")
-	)
-	(no_connect
-		(at 172.72 114.3)
-		(uuid "b005cefb-7e85-40c2-90d4-79197b53fddb")
 	)
 	(no_connect
 		(at 203.2 144.78)
@@ -12707,6 +12698,397 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7d8bef4-8eac-4465-8f20-afaca7db9267")
+	)
+	
+	(label "AVDD_EN_IO"
+		(at 232.41 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a4f80333-0f75-4e26-97c0-7f57857683fe")
+	)
+	(wire
+		(pts
+			(xy 232.41 175.26) (xy 237.49 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d00d6f5c-8b5a-4852-9655-bb8054e6306f")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 240.03 175.26 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f40837a-48d6-4a62-8640-51816edcbdd5")
+		(property "Reference" "R424"
+			(at 238.125 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 241.935 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 240.03 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 240.03 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 240.03 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5f9f09c-f64b-44e0-bf8d-9d2ae60a7fc0")
+		)
+		(pin "2"
+			(uuid "51d53fbe-089f-44ef-8c86-2693e7ed514c")
+		)
+		(instances
+			(project "esp32"
+				(path "/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "R424")
+					(unit 1)
+				)
+			)
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "R424")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 242.57 175.26) (xy 252.73 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5be36cc7-5f86-4482-9bf7-6e877143d7e9")
+	)
+	(junction
+		(at 247.65 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "912ac5ec-2dd6-4492-bf0f-87f67985725b")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 247.65 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8fe8669-b674-4bd2-be43-c9db0cac3df6")
+		(property "Reference" "R425"
+			(at 250.19 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 250.19 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 247.65 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 247.65 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07100KL"
+			(at 247.65 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 247.65 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80c9a8d6-c1eb-4eea-9118-6a886f027bdf")
+		)
+		(pin "2"
+			(uuid "d375bbd8-38a3-4f4c-9d35-c601bf57df8c")
+		)
+		(instances
+			(project "esp32"
+				(path "/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "R425")
+					(unit 1)
+				)
+			)
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "R425")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.65 180.34) (xy 247.65 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b1f17c0-890a-4e1d-8626-b003b36746ef")
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 247.65 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02df657b-587a-4bf3-a705-aa20d654acb5")
+		(property "Reference" "#PWR422"
+			(at 247.65 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 247.65 186.944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 247.65 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "003586da-ad1d-4d9a-b954-1922e826d7d3")
+		)
+		(instances
+			(project "esp32"
+				(path "/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "#PWR422")
+					(unit 1)
+				)
+			)
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
+					(reference "#PWR422")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "AVDD_EN"
+		(shape output)
+		(at 252.73 175.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a3d3036c-b9e4-406a-9be9-d13e7e03ecc9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.73 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 172.72 114.3) (xy 162.56 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b72e9f00-f4e8-4670-be3b-f3e57103493c")
+	)
+	(label "AVDD_EN_IO"
+		(at 162.56 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c2e6bdf-ecc8-41d3-adbd-0a677d0b4d21")
+	)
+	(no_connect
+		(at 203.2 111.76)
+		(uuid "122958b0-5024-4021-aa9d-0e14981b6bbe")
 	)
 	(sheet_instances
 		(path "/"

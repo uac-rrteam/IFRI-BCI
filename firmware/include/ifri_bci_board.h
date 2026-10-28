@@ -62,18 +62,26 @@
 #define BOARD_PIN_VBAT_SENSE         1   /* ADC1_CH0, attenuation 12 dB */
 #define BOARD_VBAT_DIVIDER_NUM       2   /* VBAT = Vadc * 2 (R406 = R407 = 100 k 1 %) */
 #define BOARD_VBAT_DIVIDER_DEN       1
+#define BOARD_VBAT_ALERT_MV       3600   /* alerte : sous ~3,55 V le 3V3 n'est plus garanti aux cretes radio (AP2112 DS39724, chute max) */
 #define BOARD_VBAT_SHUTDOWN_MV    3400   /* passage en sommeil profond */
 #define BOARD_VBAT_FULL_MV        4200
 /* VBAT est mesure apres l'interrupteur Q103 : 0 V interrupteur ouvert. */
 
 #define BOARD_PIN_VBUS_DET          42   /* 1 = USB branche : acquisition EEG interdite */
+
+/* Rail analogique positif : EN+ du LM27762 pilote par IO2 (R424 10 k, R425 100 k vers GNDA).
+ * AVSS (EN- sur V_SYS) s'etablit des la mise sous tension ; le firmware n'active AVDD qu'ensuite,
+ * pour que AVSS - DGND ne depasse jamais +0,2 V (SBAS499C, valeurs maximales). Sequence :
+ * lignes ADS basses -> attendre >= 10 ms apres le demarrage -> IO2 = 1 -> attendre tPOR -> RESET. */
+#define BOARD_PIN_AVDD_EN           2   /* 1 = AVDD actif ; IO2 sans tirage interne au reset (datasheet v2.2, tab. 2-1) */
+#define BOARD_AVDD_EN_DELAY_MS     10   /* marge apres demarrage : temps de montee de AVSS a mesurer */
 #define BOARD_VBUS_PRESENT_LEVEL     1
 
 /* ---------------------------------------------------------------------------
  * Interface utilisateur et mise au point
  * ------------------------------------------------------------------------- */
-#define BOARD_PIN_LED_RGB           48   /* WS2812B-2020, via R409 75 ohms, RMT */
-#define BOARD_LED_RGB_MAX_BRIGHTNESS 32  /* sur 255 : limite le courant sur +3V3_MCU */
+#define BOARD_PIN_LED_RED           48   /* D402 LTST-C195KGJRKT, rouge, R409 1 k, actif haut */
+#define BOARD_PIN_LED_GREEN         47   /* D402, vert, R423 1 k, actif haut (orange = les deux) */
 #define BOARD_PIN_BOOT               0   /* bouton SW402 */
 #define BOARD_PIN_I2C_SDA            8   /* J403, tirage 4,7 k */
 #define BOARD_PIN_I2C_SCL            9
@@ -86,10 +94,10 @@
  * Broches a ne jamais utiliser sur cette carte
  * IO35, IO36, IO37 : PSRAM octale du module N16R8.
  * IO3, IO45, IO46  : broches de configuration au demarrage, non cablees.
- * Libres pour extension : IO2, IO4, IO5, IO7, IO18, IO47.
+ * Libres pour extension : IO4, IO5, IO7, IO18.
  * ------------------------------------------------------------------------- */
 #define BOARD_PINS_RESERVED    { 3, 35, 36, 37, 45, 46 }
-#define BOARD_PINS_FREE        { 2, 4, 5, 7, 18, 47 }
+#define BOARD_PINS_FREE        { 4, 5, 7, 18 }
 
 /* ---------------------------------------------------------------------------
  * Regles d'usage issues du schema (voir conception_alim.md et
