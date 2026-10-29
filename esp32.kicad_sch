@@ -5023,6 +5023,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 139.7) (xy 214.63 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c326c64b-8b15-44e0-9bf1-6d73c48c573b")
+	)
+	(wire
+		(pts
 			(xy 35.56 52.07) (xy 35.56 55.88)
 		)
 		(stroke
@@ -5906,6 +5916,29 @@
 		(uuid "43cd6d93-3d99-4813-9ca2-3146e20acc60")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 107.95 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS_DET"
+		(shape input)
+		(at 214.63 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53534e18-edd6-4aac-bb8d-37e328af60cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12732,39 +12765,6 @@
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/56410dc2-8bca-444e-914b-d4cc4551a4b6"
 					(reference "R412")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 203.2 139.7) (xy 214.63 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c326c64b-8b15-44e0-9bf1-6d73c48c573b")
-	)
-	(global_label "VBUS_DET"
-		(shape input)
-		(at 214.63 139.7 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "53534e18-edd6-4aac-bb8d-37e328af60cc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 214.63 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)

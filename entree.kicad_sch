@@ -3187,17 +3187,16 @@
 		)
 	)
 	(rectangle
-		(start 225.298 159.766)
-		(end 248.158 177.546)
+		(start 266.7 207.01)
+		(end 266.7 207.01)
 		(stroke
 			(width 0)
-			(type solid)
-			(color 194 0 0 1)
+			(type default)
 		)
 		(fill
 			(type none)
 		)
-		(uuid "2cdc52e5-6ff1-44bc-9c88-11546ed9e5b5")
+		(uuid "2fe2173f-6b19-47b7-aca2-6829de1bf4dc")
 	)
 	(rectangle
 		(start 195.58 49.53)
@@ -3212,8 +3211,8 @@
 		(uuid "480f28f5-3f24-4c1e-bb72-e73f9a4832ba")
 	)
 	(rectangle
-		(start 192.278 129.286)
-		(end 274.828 206.756)
+		(start 192.278 142.24)
+		(end 238.76 189.23)
 		(stroke
 			(width 0)
 			(type default)
@@ -3250,7 +3249,7 @@
 	)
 	(text "Bias"
 		(exclude_from_sim no)
-		(at 233.68 204.47 0)
+		(at 215.646 186.436 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3335,64 +3334,34 @@
 		(uuid "b30843d9-5bbf-469e-ad43-0be7c3cb1e7b")
 	)
 	(junction
-		(at 40.64 123.19)
+		(at 73.66 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0b131427-eb1b-4e97-85af-bdf588a95213")
+		(uuid "136ae2b7-c504-4ecf-bb2d-292817b60259")
 	)
 	(junction
-		(at 71.12 129.54)
+		(at 73.66 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "163ea7b0-14e6-4884-9d4d-b819fe75aecd")
+		(uuid "1bfda76f-9940-4689-99bc-a2293c431ae7")
 	)
 	(junction
-		(at 40.64 50.8)
+		(at 69.85 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1f8cb47f-e39e-40b9-a071-598f08da0eeb")
+		(uuid "1f9b7a72-f76f-42ad-a9a7-d0269433303f")
 	)
 	(junction
-		(at 71.12 25.4)
+		(at 73.66 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "25fbceeb-c9e9-4857-a26e-83bc9c589bdd")
+		(uuid "21f45e1d-119f-4a79-a749-6993084ad715")
 	)
 	(junction
-		(at 71.12 153.67)
+		(at 90.17 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2c7c12a8-b19f-4630-a146-7b6bf67961a4")
-	)
-	(junction
-		(at 71.12 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2e7ee50f-e17d-44c0-a9e7-ec9facc4ba15")
-	)
-	(junction
-		(at 71.12 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31c50a93-5a04-468a-a0d3-ac29a3461f62")
-	)
-	(junction
-		(at 71.12 19.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31cf577b-5516-4956-804d-0a691cc1f156")
-	)
-	(junction
-		(at 40.64 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31f194bd-e637-4b5b-9b48-6c77096858bf")
-	)
-	(junction
-		(at 40.64 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3452a4d0-94d8-40b6-8b46-18a03ca99ba6")
+		(uuid "2281927f-84d5-4765-ba99-76e10edf77dc")
 	)
 	(junction
 		(at 233.68 97.79)
@@ -3401,10 +3370,10 @@
 		(uuid "34bfc39f-1f9a-4623-9e6b-90e0ef307363")
 	)
 	(junction
-		(at 40.64 129.54)
+		(at 90.17 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "351c3f45-3dce-4cc6-a2f1-5a855d6acafd")
+		(uuid "351021eb-6c2c-4641-8212-72ef2b0595b9")
 	)
 	(junction
 		(at 36.83 205.74)
@@ -3413,10 +3382,22 @@
 		(uuid "37d99003-a446-467d-8c18-4d50145524f5")
 	)
 	(junction
-		(at 71.12 81.28)
+		(at 74.93 19.05)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3a315a2c-0a9f-41f5-ba96-defec90f194f")
+		(uuid "399666f4-551d-4b63-b45c-0abff5ff2db3")
+	)
+	(junction
+		(at 69.85 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3adf0ced-0f56-4331-97cf-65ddaa897e79")
+	)
+	(junction
+		(at 73.66 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f1d4627-1e7b-41a0-b478-7d67beee46ed")
 	)
 	(junction
 		(at 40.64 74.93)
@@ -3425,64 +3406,100 @@
 		(uuid "3f3262d2-89d2-43f2-acf1-54cb8601eab7")
 	)
 	(junction
-		(at 71.12 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "425a8ba6-b355-43e4-998e-8f91892427f6")
-	)
-	(junction
 		(at 233.68 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "46865c51-6d02-4707-a89c-705e4f585552")
 	)
 	(junction
-		(at 71.12 99.06)
+		(at 73.66 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "54db61a0-8b12-4c12-926e-348e0583e12f")
+		(uuid "4aec2c22-3b40-44a0-a188-81ac9f3e74ad")
 	)
 	(junction
-		(at 40.64 147.32)
+		(at 40.64 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5b10ee51-405f-4901-a301-46455b27f25c")
+		(uuid "4b31f44c-939a-40e2-a0d5-2ce185a50113")
 	)
 	(junction
-		(at 71.12 31.75)
+		(at 40.64 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5f8a314b-f2d5-4780-9a17-2e20d3c7a53d")
+		(uuid "4d84f4e8-8250-4a57-a0c5-3ff350b523f0")
+	)
+	(junction
+		(at 90.17 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4de7bd67-2ea6-4009-956b-3a2d8492dbd5")
+	)
+	(junction
+		(at 69.85 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5068e615-bde1-48d4-b927-41740bc4f407")
+	)
+	(junction
+		(at 90.17 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "508bae5b-a856-429a-81df-f3c371eedd29")
+	)
+	(junction
+		(at 73.66 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5453704e-8605-48b6-9e17-b2dc53b5f0d6")
+	)
+	(junction
+		(at 69.85 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "548471c0-9468-4d15-b278-14e1bf411ec0")
+	)
+	(junction
+		(at 69.85 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5584e48c-8877-4809-bd7c-e4ccd92fdce2")
 	)
 	(junction
 		(at 40.64 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "60b7fb63-3f6e-4667-9ab0-c720e9a7d721")
+		(uuid "56fb7684-4112-483c-963b-fe24b5c073ac")
 	)
 	(junction
-		(at 71.12 142.24)
+		(at 40.64 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "67ade0b2-86c5-4d50-9e7e-1c6213afc1a6")
+		(uuid "5b958266-9d7f-482d-a641-165fc7f29b77")
 	)
 	(junction
-		(at 71.12 105.41)
+		(at 40.64 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6a68b332-af56-4e3b-9ffc-9d13738962ed")
+		(uuid "5ed769a7-d4cc-4b36-a006-7265c84614b0")
 	)
 	(junction
-		(at 71.12 116.84)
+		(at 73.66 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6b19b0f7-fbb9-4e5e-9ec6-d665004f924d")
+		(uuid "6043366a-f51f-4f8d-b1c1-f6e44dd6da29")
 	)
 	(junction
-		(at 71.12 69.85)
+		(at 40.64 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6ce0e8a0-9bb5-4db2-a38d-d20e3f3da2e9")
+		(uuid "6a28f34b-a16e-4a8e-97ae-a4da6213d7e6")
+	)
+	(junction
+		(at 90.17 19.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6df5286e-1d3d-4b15-a774-5c000a67cdc7")
 	)
 	(junction
 		(at 212.09 60.96)
@@ -3491,34 +3508,22 @@
 		(uuid "6e9778a2-b02e-48b8-8b2f-d2aa3e0786e2")
 	)
 	(junction
-		(at 71.12 74.93)
+		(at 90.17 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6ff7bf14-0f95-4f25-b5ab-6a2da3ae7993")
+		(uuid "6f20afa9-e393-4d93-ad2e-6842f40fd3ea")
 	)
 	(junction
-		(at 237.998 182.626)
+		(at 90.17 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "70530c0e-aee4-43ab-8202-51291aaf1204")
+		(uuid "70563dc2-7d4c-432c-947c-f96548d29b6b")
 	)
 	(junction
-		(at 224.028 168.656)
+		(at 90.17 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "75e1a577-19f9-45eb-b78b-f092c76dd601")
-	)
-	(junction
-		(at 40.64 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d29aa8c-8c7c-46c9-b66f-6f1ba55ebadc")
-	)
-	(junction
-		(at 71.12 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d48f824-9e5b-4cba-9d46-a44b410cacad")
+		(uuid "74185664-0419-4437-97c7-43679c5a774b")
 	)
 	(junction
 		(at 125.73 205.74)
@@ -3527,46 +3532,58 @@
 		(uuid "7fc4a084-8fd9-4f49-a8a9-1e241cb2a75f")
 	)
 	(junction
-		(at 40.64 105.41)
+		(at 40.64 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8cbf1f5d-90fb-4033-8715-ff4e06cd6692")
+		(uuid "98e131cb-6791-4ffd-a468-cd2a9e249416")
 	)
 	(junction
-		(at 71.12 87.63)
+		(at 40.64 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8db41516-459d-4ec4-ad42-876c939e2d5d")
+		(uuid "a1264d6b-055d-455c-9f5e-2dccf5481b5d")
 	)
 	(junction
-		(at 71.12 147.32)
+		(at 90.17 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "97caff2a-3663-4551-8180-00cd9ef234dc")
+		(uuid "a8e93e6c-5dfc-4191-9943-f1f993b5b931")
 	)
 	(junction
-		(at 71.12 57.15)
+		(at 69.85 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a04176a1-fb21-46dd-8e0b-5adafbdb06e6")
+		(uuid "a9d9405d-e2b0-4c86-85c0-223972a8cd1d")
 	)
 	(junction
-		(at 71.12 44.45)
+		(at 90.17 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a04a4c6e-d676-44cd-8f6e-f71aca5e375a")
+		(uuid "aaffde4a-1e69-4a8b-93d8-25facdda35da")
 	)
 	(junction
-		(at 254.508 152.146)
+		(at 69.85 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a6729d99-93c3-42d7-b96f-ef5bd560581c")
+		(uuid "af9fe59a-654c-4f33-b496-f580c9f81777")
 	)
 	(junction
-		(at 254.508 182.626)
+		(at 90.17 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a8a77788-6117-4bbb-8835-bf68d0fcd700")
+		(uuid "b1d09e7a-f9f2-4cb2-9313-1ab82fa6e7fc")
+	)
+	(junction
+		(at 40.64 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b55741aa-3e69-4552-8a2d-e6c31b5cece4")
+	)
+	(junction
+		(at 90.17 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bcf31826-eef0-40b8-8b0c-a7327a36f623")
 	)
 	(junction
 		(at 40.64 19.05)
@@ -3575,34 +3592,16 @@
 		(uuid "bd05146f-13d7-4537-9819-9e80010c628d")
 	)
 	(junction
-		(at 71.12 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c7684e18-583c-431c-a1f0-ee4c61ce53c9")
-	)
-	(junction
 		(at 59.69 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c824b7ea-6a3e-46b0-9546-e1caa0261418")
 	)
 	(junction
-		(at 74.93 208.28)
+		(at 90.17 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ccd21428-6720-48bf-a5da-90bb74bb9f9e")
-	)
-	(junction
-		(at 82.55 223.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf8d4122-b375-4a3b-9db5-98b53961e9d3")
-	)
-	(junction
-		(at 71.12 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0ba4412-f70b-4567-aab4-c9408864ed26")
+		(uuid "d271dcd0-6564-4000-b762-788ede0f0d7e")
 	)
 	(junction
 		(at 40.64 87.63)
@@ -3611,28 +3610,34 @@
 		(uuid "d3c94031-d85c-48ec-9174-84ac882013d2")
 	)
 	(junction
-		(at 40.64 69.85)
+		(at 90.17 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d4dc3526-f288-4625-bfac-2f30646c6208")
+		(uuid "db416fcd-ce0b-4d15-9f36-ce4c8b201a7b")
 	)
 	(junction
-		(at 254.508 171.196)
+		(at 40.64 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d81c6e06-392d-4b67-a012-89173db9c1d7")
+		(uuid "dd8dc0b4-f658-4057-a255-def934ab904f")
 	)
 	(junction
-		(at 71.12 63.5)
+		(at 90.17 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e28c54d9-a10c-44e1-9ea7-494cc0007b58")
+		(uuid "e4799c15-6f53-4cf9-824a-ded1e404670b")
 	)
 	(junction
-		(at 71.12 135.89)
+		(at 40.64 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e86495ed-5ed8-4761-bcfc-3a6c8b7d4cac")
+		(uuid "e4cb29ac-3cff-45c9-b1cf-dffdb2e5f882")
+	)
+	(junction
+		(at 69.85 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6597517-b129-4e31-8904-e9f18ec8363e")
 	)
 	(junction
 		(at 252.73 82.55)
@@ -3641,16 +3646,10 @@
 		(uuid "e882e1c8-ec6e-4213-ab52-6919c5caa987")
 	)
 	(junction
-		(at 237.998 152.146)
+		(at 40.64 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "efc87987-5f32-408e-909f-b96c7ae1b9d4")
-	)
-	(junction
-		(at 40.64 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f59cbf7c-abd3-4e97-b7d2-95b20be01ed4")
+		(uuid "f4122352-1217-462e-b3be-a323986cb5f9")
 	)
 	(junction
 		(at 40.64 31.75)
@@ -3659,20 +3658,18 @@
 		(uuid "f6e3f8ce-6ad7-47ae-b179-f853830a899a")
 	)
 	(junction
-		(at 40.64 142.24)
+		(at 90.17 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fa61251f-5987-4ee9-84c5-1f8366f09c96")
+		(uuid "fa9cd873-6fb6-4ee6-a75a-d4ae0bd88246")
 	)
-	(wire
-		(pts
-			(xy 66.04 57.15) (xy 71.12 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0029b9ba-dd3d-470f-8a91-37db52180905")
+	(no_connect
+		(at 331.47 133.35)
+		(uuid "2bf0d590-a165-47a0-b27e-a97e232949d2")
+	)
+	(no_connect
+		(at 331.47 135.89)
+		(uuid "a34233b5-0071-4dd0-9ae0-506f9af7385a")
 	)
 	(wire
 		(pts
@@ -3706,33 +3703,23 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 87.63) (xy 60.96 87.63)
+			(xy 66.04 110.49) (xy 73.66 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0565266b-87ae-4328-ae69-1d13e8e24667")
+		(uuid "0470f2de-cbe4-45ca-a079-a187cd6722f5")
 	)
 	(wire
 		(pts
-			(xy 74.93 81.28) (xy 71.12 81.28)
+			(xy 69.85 25.4) (xy 69.85 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0717a348-9062-4e73-8ff6-58b4f47d7574")
-	)
-	(wire
-		(pts
-			(xy 66.04 50.8) (xy 71.12 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0740e0a2-da79-4157-9055-d8ed54d0c83c")
+		(uuid "06cb9ba9-e162-4406-8176-65cd6d0a0ddc")
 	)
 	(wire
 		(pts
@@ -3746,6 +3733,36 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 147.32) (xy 60.96 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "078d094e-2d20-424a-b085-d15354bc1a4b")
+	)
+	(wire
+		(pts
+			(xy 81.28 60.96) (xy 80.01 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07bb7e30-fa23-4cf9-a9ce-a41fbae386d8")
+	)
+	(wire
+		(pts
+			(xy 90.17 129.54) (xy 90.17 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "085dce15-1cba-43f2-8333-5846dd7b46e0")
+	)
+	(wire
+		(pts
 			(xy 143.51 59.69) (xy 93.98 59.69)
 		)
 		(stroke
@@ -3753,6 +3770,16 @@
 			(type default)
 		)
 		(uuid "087c20b9-c84d-4733-8041-d350e5cf49b3")
+	)
+	(wire
+		(pts
+			(xy 66.04 57.15) (xy 73.66 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08df2f31-f644-43b6-ae7b-b267dfab8ee4")
 	)
 	(wire
 		(pts
@@ -3766,16 +3793,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.998 182.626) (xy 237.998 183.896)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b551337-ee23-417b-9d86-a6e4b8daf703")
-	)
-	(wire
-		(pts
 			(xy 36.83 213.36) (xy 36.83 215.9)
 		)
 		(stroke
@@ -3786,13 +3803,13 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 129.54) (xy 60.96 129.54)
+			(xy 90.17 92.71) (xy 114.3 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e3f41da-e8d5-44f9-b3b5-bf3a2ac1cb90")
+		(uuid "0e9d97eb-452d-45d5-a663-2151c0ce2ac5")
 	)
 	(wire
 		(pts
@@ -3806,6 +3823,26 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 19.05) (xy 74.93 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0efaee67-0a84-4749-880a-f7ad3503d1b3")
+	)
+	(wire
+		(pts
+			(xy 73.66 208.28) (xy 86.36 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f16f6bc-4102-4d0b-a622-c0eb728f964a")
+	)
+	(wire
+		(pts
 			(xy 27.94 205.74) (xy 36.83 205.74)
 		)
 		(stroke
@@ -3813,6 +3850,16 @@
 			(type default)
 		)
 		(uuid "0faf6ed4-985d-4f68-96c6-e779d70f4856")
+	)
+	(wire
+		(pts
+			(xy 69.85 153.67) (xy 69.85 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "103e9e94-83af-4201-bbe7-eddc5f9a2466")
 	)
 	(wire
 		(pts
@@ -3836,6 +3883,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 147.32) (xy 138.43 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "117df15e-5633-4010-b15b-c10b20ff2b40")
+	)
+	(wire
+		(pts
 			(xy 29.21 110.49) (xy 40.64 110.49)
 		)
 		(stroke
@@ -3843,26 +3900,6 @@
 			(type default)
 		)
 		(uuid "11cc5952-fdfb-42b4-8ed3-c4357301727b")
-	)
-	(wire
-		(pts
-			(xy 237.998 152.146) (xy 237.998 161.036)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12074c38-aff9-4d77-aaf3-835dbfc55eed")
-	)
-	(wire
-		(pts
-			(xy 254.508 152.146) (xy 254.508 162.306)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "121db189-1ab2-4115-a7ee-8a43ca98f4ff")
 	)
 	(wire
 		(pts
@@ -3896,6 +3933,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 105.41) (xy 60.96 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17086a3f-2f26-4f2e-b472-5bb37352ad55")
+	)
+	(wire
+		(pts
 			(xy 29.21 31.75) (xy 40.64 31.75)
 		)
 		(stroke
@@ -3906,13 +3953,23 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 110.49) (xy 125.73 110.49)
+			(xy 90.17 110.49) (xy 90.17 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19da3f07-b7d1-4ab1-aec2-eadf4c4a50f1")
+		(uuid "1a427733-7b59-4fdb-aa41-7a6fd7939e67")
+	)
+	(wire
+		(pts
+			(xy 40.64 87.63) (xy 60.96 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a64f232-f621-4a3c-8fa0-1c27c888be84")
 	)
 	(wire
 		(pts
@@ -3926,13 +3983,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 92.71) (xy 114.3 92.71)
+			(xy 90.17 160.02) (xy 143.51 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1c182f08-e340-434b-b278-e6175e17f6e8")
+		(uuid "1d341250-bbec-4d70-b9de-9a379da46c62")
 	)
 	(wire
 		(pts
@@ -3946,16 +4003,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 158.75) (xy 71.12 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d89dbf8-3d52-43b6-a6e2-6fa8bee549f5")
-	)
-	(wire
-		(pts
 			(xy 40.64 74.93) (xy 40.64 78.74)
 		)
 		(stroke
@@ -3963,16 +4010,6 @@
 			(type default)
 		)
 		(uuid "1e467fac-5fc4-4c8f-9812-e19b286d9f4c")
-	)
-	(wire
-		(pts
-			(xy 66.04 74.93) (xy 71.12 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e81029e-95ac-4c83-9dd3-9577512ac121")
 	)
 	(wire
 		(pts
@@ -3996,16 +4033,6 @@
 	)
 	(wire
 		(pts
-			(xy 254.508 147.066) (xy 254.508 152.146)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20f4e9e7-2626-440b-a101-5bc5a192c2d1")
-	)
-	(wire
-		(pts
 			(xy 369.57 106.68) (xy 372.11 106.68)
 		)
 		(stroke
@@ -4026,16 +4053,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 44.45) (xy 76.2 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23152e14-6ff5-43f9-aae1-2a5925151a33")
-	)
-	(wire
-		(pts
 			(xy 40.64 31.75) (xy 60.96 31.75)
 		)
 		(stroke
@@ -4043,6 +4060,16 @@
 			(type default)
 		)
 		(uuid "23aa70f1-adf8-4a82-97f2-5676d571faaf")
+	)
+	(wire
+		(pts
+			(xy 73.66 110.49) (xy 90.17 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2400ef1a-987f-41ae-9298-ce72471cc5ff")
 	)
 	(wire
 		(pts
@@ -4056,16 +4083,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 31.75) (xy 105.41 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24a47dcb-5b30-4f08-816e-cf76d59f2603")
-	)
-	(wire
-		(pts
 			(xy 46.99 85.09) (xy 40.64 85.09)
 		)
 		(stroke
@@ -4076,13 +4093,13 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 57.15) (xy 60.96 57.15)
+			(xy 69.85 116.84) (xy 69.85 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "265d8acc-e4be-4a9b-98f6-05c68d27b966")
+		(uuid "276e3625-040e-4106-92c7-fead0c8ed264")
 	)
 	(wire
 		(pts
@@ -4136,23 +4153,23 @@
 	)
 	(wire
 		(pts
-			(xy 224.028 168.656) (xy 227.838 168.656)
+			(xy 69.85 99.06) (xy 69.85 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2cdfd240-8fee-4ba8-b80a-b729b8af4cce")
+		(uuid "2c943eb4-a187-4468-8440-5524e001a5dd")
 	)
 	(wire
 		(pts
-			(xy 82.55 226.06) (xy 88.9 226.06)
+			(xy 66.04 160.02) (xy 69.85 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d2405e2-5c73-4ba4-95a6-6a821af5c17a")
+		(uuid "2cf0f6ec-545c-4ced-93aa-ad33ac31083e")
 	)
 	(wire
 		(pts
@@ -4176,37 +4193,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 129.54) (xy 71.12 129.4131)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e27b1c1-619b-45d2-9036-6c9b4a38b9d0")
-	)
-	(wire
-		(pts
-			(xy 143.51 160.02) (xy 71.12 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "300b757a-8794-4414-be78-f395dc309548")
-	)
-	(wire
-		(pts
-			(xy 71.12 93.98) (xy 71.12 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "314b1a6a-3758-43de-a604-c2e3c22d7be4")
-	)
-	(wire
-		(pts
-			(xy 110.49 46.99) (xy 110.49 19.05)
+			(xy 110.49 19.05) (xy 110.49 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4236,33 +4223,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 25.4) (xy 71.12 25.4)
+			(xy 90.17 74.93) (xy 101.6 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "353400e4-5722-41a1-a205-e07603fa9a18")
-	)
-	(wire
-		(pts
-			(xy 74.93 116.84) (xy 71.12 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36d82a12-e651-4053-bce3-ff86de8b4c70")
-	)
-	(wire
-		(pts
-			(xy 71.12 130.81) (xy 71.12 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36fd2362-19dd-4b2d-a934-44daf1c39bad")
+		(uuid "36f23367-ec95-450b-82a4-612875405fba")
 	)
 	(wire
 		(pts
@@ -4273,16 +4240,6 @@
 			(type default)
 		)
 		(uuid "378d4b57-5220-48f0-83f5-12cd2fea4857")
-	)
-	(wire
-		(pts
-			(xy 71.12 123.19) (xy 71.12 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "399c0d4b-1030-443b-9ceb-65e035d80094")
 	)
 	(wire
 		(pts
@@ -4326,13 +4283,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 123.19) (xy 71.12 123.19)
+			(xy 90.17 31.75) (xy 105.41 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3b8603ff-c072-48d8-a6ec-df85afd7f311")
+		(uuid "3af704dc-466c-41a4-ae1e-8a26074fd864")
 	)
 	(wire
 		(pts
@@ -4346,7 +4303,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 31.75) (xy 71.12 31.75)
+			(xy 66.04 31.75) (xy 69.85 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4396,16 +4353,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 129.54) (xy 71.12 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f9fb93d-b190-4316-8f76-6a64f44892de")
-	)
-	(wire
-		(pts
 			(xy 29.21 74.93) (xy 40.64 74.93)
 		)
 		(stroke
@@ -4413,6 +4360,26 @@
 			(type default)
 		)
 		(uuid "4010bc99-7e5b-4eee-8296-f879650dd163")
+	)
+	(wire
+		(pts
+			(xy 73.66 57.15) (xy 90.17 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "415a0d70-26e7-4209-99a3-c5f9cd28cc11")
+	)
+	(wire
+		(pts
+			(xy 66.04 142.24) (xy 69.85 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41604acf-b395-4624-9690-ca2ac551441b")
 	)
 	(wire
 		(pts
@@ -4436,13 +4403,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 148.59) (xy 71.12 147.32)
+			(xy 90.17 57.15) (xy 143.51 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "42388482-a126-4291-8e3d-85c5fc3a1d7b")
+		(uuid "4253946e-7b10-4c33-9a7f-b085a7f238b1")
 	)
 	(wire
 		(pts
@@ -4456,13 +4423,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 99.06) (xy 71.12 99.06)
+			(xy 40.64 142.24) (xy 60.96 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43093c2d-a4a1-4a65-8eb1-78c5421f8cbc")
+		(uuid "43b12104-03cb-43cd-a82a-58e67c821e88")
 	)
 	(wire
 		(pts
@@ -4473,26 +4440,6 @@
 			(type default)
 		)
 		(uuid "4479c568-b6e2-44a2-b500-201e9a0a529f")
-	)
-	(wire
-		(pts
-			(xy 71.12 74.93) (xy 71.12 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45803278-b10d-4f75-8ea8-2d596834f886")
-	)
-	(wire
-		(pts
-			(xy 66.04 87.63) (xy 71.12 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45e4c2ad-1c67-46e7-8f58-c7189a374a58")
 	)
 	(wire
 		(pts
@@ -4536,6 +4483,26 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 142.24) (xy 90.17 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bd0d2f3-ef5c-4433-9dde-c3f5e30c7503")
+	)
+	(wire
+		(pts
+			(xy 90.17 87.63) (xy 107.95 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c7b2058-5791-4209-b855-39a3cc216c70")
+	)
+	(wire
+		(pts
 			(xy 40.64 205.74) (xy 36.83 205.74)
 		)
 		(stroke
@@ -4543,6 +4510,16 @@
 			(type default)
 		)
 		(uuid "4e60d365-574c-4b71-bba7-f32c45788dc9")
+	)
+	(wire
+		(pts
+			(xy 69.85 63.5) (xy 69.85 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f068ac0-4ae1-4a5d-b987-74d1dbba4a21")
 	)
 	(wire
 		(pts
@@ -4556,6 +4533,26 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 31.75) (xy 90.17 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50078279-4a3c-44c3-9cd9-0276ba83aae7")
+	)
+	(wire
+		(pts
+			(xy 66.04 69.85) (xy 69.85 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5007a5e7-4138-458a-822a-84129cecf1ac")
+	)
+	(wire
+		(pts
 			(xy 99.06 193.04) (xy 111.76 193.04)
 		)
 		(stroke
@@ -4563,16 +4560,6 @@
 			(type default)
 		)
 		(uuid "5016a25d-e316-49d6-9931-db3ce4448c1a")
-	)
-	(wire
-		(pts
-			(xy 40.64 142.24) (xy 60.96 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5047f68d-e4c6-472f-b371-5c355e8446af")
 	)
 	(wire
 		(pts
@@ -4606,13 +4593,13 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 213.36) (xy 74.93 213.36)
+			(xy 74.93 19.05) (xy 90.17 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "53974bfd-b716-40e4-9018-58c57dc7064d")
+		(uuid "5352d378-69a9-4fdd-aff7-7c25a7447fc7")
 	)
 	(wire
 		(pts
@@ -4626,13 +4613,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 147.32) (xy 138.43 147.32)
+			(xy 90.17 50.8) (xy 95.25 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "55a70fd2-6e79-4b10-8be8-4d3eda631099")
+		(uuid "55554bd9-3edf-4711-b3fa-6633ed7b7f8f")
 	)
 	(wire
 		(pts
@@ -4643,16 +4630,6 @@
 			(type default)
 		)
 		(uuid "5742378b-3e7c-4597-8bab-67be62d7c627")
-	)
-	(wire
-		(pts
-			(xy 237.998 188.976) (xy 237.998 191.516)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57e0f2a0-f382-4bec-bb13-17e72f3f0e05")
 	)
 	(wire
 		(pts
@@ -4676,6 +4653,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 44.45) (xy 69.85 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b11638f-ac5a-4ce5-b8dc-b33bb21504e3")
+	)
+	(wire
+		(pts
 			(xy 331.47 135.89) (xy 344.17 135.89)
 		)
 		(stroke
@@ -4686,13 +4673,23 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 153.67) (xy 71.12 153.67)
+			(xy 90.17 160.02) (xy 90.17 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5bd56699-db7a-48e1-b0e9-aa12d51b1541")
+		(uuid "5beb7cd2-e875-4b86-8b8b-f50734eda2f8")
+	)
+	(wire
+		(pts
+			(xy 40.64 50.8) (xy 60.96 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6279f7-ff39-4888-a488-b78c8023c87d")
 	)
 	(wire
 		(pts
@@ -4713,6 +4710,16 @@
 			(type default)
 		)
 		(uuid "5e39ece5-5f47-4d00-a32a-5c46467c4fe5")
+	)
+	(wire
+		(pts
+			(xy 73.66 38.1) (xy 90.17 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f033497-7e1a-45aa-bee9-3b9ae3582755")
 	)
 	(wire
 		(pts
@@ -4746,6 +4753,26 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 87.63) (xy 90.17 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ecfeb0-f46b-4901-aa82-743ee1f72bd0")
+	)
+	(wire
+		(pts
+			(xy 40.64 160.02) (xy 60.96 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63a17578-f954-417c-8af1-44c1bae49454")
+	)
+	(wire
+		(pts
 			(xy 143.51 74.93) (xy 128.27 74.93)
 		)
 		(stroke
@@ -4753,6 +4780,26 @@
 			(type default)
 		)
 		(uuid "6467f5d8-e87f-4aa9-a70a-9e293200978d")
+	)
+	(wire
+		(pts
+			(xy 69.85 81.28) (xy 69.85 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6560b13d-4cdd-47e9-8425-1ad5ee3a2d05")
+	)
+	(wire
+		(pts
+			(xy 66.04 50.8) (xy 69.85 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65968b9d-b557-4206-8e02-9b7458bb6704")
 	)
 	(wire
 		(pts
@@ -4786,6 +4833,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 69.85) (xy 90.17 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "688abf6d-d526-4e5a-850f-d46e16a8b388")
+	)
+	(wire
+		(pts
 			(xy 40.64 129.54) (xy 40.64 133.35)
 		)
 		(stroke
@@ -4796,23 +4853,13 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 38.1) (xy 60.96 38.1)
+			(xy 74.93 60.96) (xy 73.66 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6b493c0d-8aed-48b7-a803-e0cb2a5f4e47")
-	)
-	(wire
-		(pts
-			(xy 60.96 123.19) (xy 40.64 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bbb1923-c3c6-4f01-8e4b-f6186e3694a6")
+		(uuid "6b699d68-1392-4ac8-b1e3-0e97a7c5a296")
 	)
 	(wire
 		(pts
@@ -4826,6 +4873,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 129.54) (xy 60.96 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6be36742-9fb6-418c-85e8-f81ceff0a308")
+	)
+	(wire
+		(pts
 			(xy 143.51 54.61) (xy 95.25 54.61)
 		)
 		(stroke
@@ -4833,6 +4890,16 @@
 			(type default)
 		)
 		(uuid "6d9733e6-7879-4409-83e9-ec7d426c472f")
+	)
+	(wire
+		(pts
+			(xy 90.17 38.1) (xy 100.33 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e6d2465-cd54-47f7-8c44-d1e44f6187ad")
 	)
 	(wire
 		(pts
@@ -4846,33 +4913,33 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 208.28) (xy 74.93 208.28)
+			(xy 73.66 74.93) (xy 90.17 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "719346a0-0ca9-4c17-b655-73588436cbb0")
+		(uuid "723df1ff-f780-4d6e-a406-0163baabaf49")
 	)
 	(wire
 		(pts
-			(xy 74.93 208.28) (xy 74.93 213.36)
+			(xy 90.17 19.05) (xy 110.49 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7283b8c6-b8e5-4a98-b751-0e60837b0b53")
+		(uuid "730cd904-4f63-422e-97e0-c3bcb24a90b6")
 	)
 	(wire
 		(pts
-			(xy 66.04 38.1) (xy 71.12 38.1)
+			(xy 73.66 60.96) (xy 73.66 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "72befcf3-3d71-4374-97d5-b2c38e917f76")
+		(uuid "7434c201-84c6-419c-a0d3-922a5483d71a")
 	)
 	(wire
 		(pts
@@ -4886,13 +4953,13 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 19.05) (xy 71.12 19.05)
+			(xy 90.17 87.63) (xy 90.17 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "76053395-4fcb-4320-b137-cf0bc202f758")
+		(uuid "7605425e-f298-41df-9a1d-2ef65cd1656c")
 	)
 	(wire
 		(pts
@@ -4906,33 +4973,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 50.8) (xy 95.25 50.8)
+			(xy 90.17 147.32) (xy 90.17 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7919a969-9e4a-43c0-8f0c-9bd86ec3a76b")
-	)
-	(wire
-		(pts
-			(xy 71.12 19.05) (xy 71.12 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79e6b32c-acde-4720-acf0-d4ffa7103145")
-	)
-	(wire
-		(pts
-			(xy 66.04 160.02) (xy 71.12 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a795956-2506-42a2-a5bb-ac5c0e8db570")
+		(uuid "7997faa9-53e9-4bf0-85c6-9e6a578cbdfc")
 	)
 	(wire
 		(pts
@@ -4946,13 +4993,13 @@
 	)
 	(wire
 		(pts
-			(xy 224.028 157.226) (xy 249.428 157.226)
+			(xy 40.64 69.85) (xy 60.96 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c15fbd0-a83a-4c05-a8d5-0c4407f45933")
+		(uuid "7c25320f-64f9-4b1c-a2c7-28dad330f7fe")
 	)
 	(wire
 		(pts
@@ -4966,23 +5013,23 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 38.1) (xy 71.12 39.37)
+			(xy 90.17 69.85) (xy 90.17 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7f60250f-8f3a-42e1-9586-c2582094f3fb")
+		(uuid "7ffdebe0-f31a-4c83-929d-9f6144be21d6")
 	)
 	(wire
 		(pts
-			(xy 243.078 166.116) (xy 249.428 166.116)
+			(xy 40.64 123.19) (xy 60.96 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8038fff0-2af1-46f4-b4ad-df106e8dcada")
+		(uuid "80af5d67-1f23-4e9e-bc60-57282ad161fe")
 	)
 	(wire
 		(pts
@@ -4996,6 +5043,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 110.49) (xy 60.96 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8153a72d-6933-4428-81a8-dfe751c43edb")
+	)
+	(wire
+		(pts
 			(xy 40.64 157.48) (xy 40.64 160.02)
 		)
 		(stroke
@@ -5003,16 +5060,6 @@
 			(type default)
 		)
 		(uuid "82dc2d08-7cf2-46ca-9852-8a54dc1eae1c")
-	)
-	(wire
-		(pts
-			(xy 71.12 142.24) (xy 134.62 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82e4ce3d-b26d-4995-bfe9-478114ac269d")
 	)
 	(wire
 		(pts
@@ -5026,16 +5073,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 69.85) (xy 71.12 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "844edc00-f8dd-4c5a-b0a5-8da1ed4357ac")
-	)
-	(wire
-		(pts
 			(xy 29.21 57.15) (xy 40.64 57.15)
 		)
 		(stroke
@@ -5046,23 +5083,13 @@
 	)
 	(wire
 		(pts
-			(xy 254.508 171.196) (xy 254.508 176.276)
+			(xy 69.85 105.41) (xy 90.17 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "846edfbc-c9a8-440c-bd77-a2d6f3b65795")
-	)
-	(wire
-		(pts
-			(xy 224.028 168.91) (xy 224.028 168.656)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84bbabb9-5aeb-4262-a1e6-00bb39320bd9")
+		(uuid "8495d134-13ee-4e56-b919-710d042061c7")
 	)
 	(wire
 		(pts
@@ -5073,6 +5100,16 @@
 			(type default)
 		)
 		(uuid "84de152e-23a4-486f-aded-71a10fba5d79")
+	)
+	(wire
+		(pts
+			(xy 66.04 74.93) (xy 73.66 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84ec48da-eca3-4276-9b02-6dda1a7ea759")
 	)
 	(wire
 		(pts
@@ -5093,16 +5130,6 @@
 			(type default)
 		)
 		(uuid "861df881-c153-4d7d-8a8e-f1a4505d3141")
-	)
-	(wire
-		(pts
-			(xy 71.12 105.41) (xy 121.92 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86ccd97b-d384-42bd-a8a1-6677dda9f2df")
 	)
 	(wire
 		(pts
@@ -5146,13 +5173,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 74.93) (xy 101.6 74.93)
+			(xy 40.64 92.71) (xy 60.96 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8d4cbe0a-9cc0-4db2-88e6-1e712ab3cfe3")
+		(uuid "8b343e54-81e7-446f-aa64-c1d3dd2a9886")
 	)
 	(wire
 		(pts
@@ -5166,13 +5193,13 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 147.32) (xy 60.96 147.32)
+			(xy 73.66 78.74) (xy 73.66 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "901dad40-2379-4ed6-bf8a-a22f01ae1059")
+		(uuid "8ec1246b-d9c5-4783-abf2-cf63410d99d8")
 	)
 	(wire
 		(pts
@@ -5186,63 +5213,33 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 142.24) (xy 71.12 140.97)
+			(xy 90.17 105.41) (xy 90.17 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "91781b00-5d0e-4201-a4f5-f93bc9f6c36b")
+		(uuid "9119400b-6879-4e15-a81c-1bc5e99dd2b3")
 	)
 	(wire
 		(pts
-			(xy 237.998 176.276) (xy 237.998 182.626)
+			(xy 73.66 114.3) (xy 73.66 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "945ae890-2478-4f5a-a64c-a59279f04960")
+		(uuid "92f432a3-612f-40df-8132-264de7dab853")
 	)
 	(wire
 		(pts
-			(xy 66.04 110.49) (xy 71.12 110.49)
+			(xy 73.66 133.35) (xy 73.66 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "95039586-9c88-405a-813f-fe3e59b58b0d")
-	)
-	(wire
-		(pts
-			(xy 71.12 50.8) (xy 71.12 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "992d1ec0-2e40-45b3-8b5f-3f9b94e8c50b")
-	)
-	(wire
-		(pts
-			(xy 71.12 57.15) (xy 143.51 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b83766a-4982-4335-96b2-a924a7826e5e")
-	)
-	(wire
-		(pts
-			(xy 66.04 129.54) (xy 71.12 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bb09e96-1ab4-4406-af31-8d2bf054a036")
+		(uuid "97c5bfa1-df2e-47dd-82cf-f13c4a8287da")
 	)
 	(wire
 		(pts
@@ -5253,6 +5250,36 @@
 			(type default)
 		)
 		(uuid "9c3b44c1-8154-4ac8-ab7e-2b018392d206")
+	)
+	(wire
+		(pts
+			(xy 40.64 38.1) (xy 60.96 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c669966-2978-4482-9d15-42507fcc2aa6")
+	)
+	(wire
+		(pts
+			(xy 69.85 50.8) (xy 90.17 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c942928-088f-4012-88a3-117f9b3b86ed")
+	)
+	(wire
+		(pts
+			(xy 90.17 123.19) (xy 128.27 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d9cb0d3-a0b1-4b64-9a13-48f163833ffd")
 	)
 	(wire
 		(pts
@@ -5286,13 +5313,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 69.85) (xy 71.12 68.58)
+			(xy 90.17 105.41) (xy 121.92 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a22e3929-c708-4ea7-8547-ecc7f24daf6d")
+		(uuid "a0d45448-3745-447e-b7c0-84519a349d1c")
 	)
 	(wire
 		(pts
@@ -5316,6 +5343,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 38.1) (xy 73.66 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a609c9db-1c6b-4caf-997f-481ce6bbfbce")
+	)
+	(wire
+		(pts
 			(xy 114.3 67.31) (xy 114.3 92.71)
 		)
 		(stroke
@@ -5333,16 +5370,6 @@
 			(type default)
 		)
 		(uuid "a7226f2b-6a70-4ab9-a76b-309daff55f9e")
-	)
-	(wire
-		(pts
-			(xy 74.93 135.89) (xy 71.12 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aab17394-ded7-438f-8d4c-e8cb488ec5ff")
 	)
 	(wire
 		(pts
@@ -5366,6 +5393,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 151.13) (xy 73.66 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad63a494-6207-447b-9eb0-1b1fbcba1952")
+	)
+	(wire
+		(pts
 			(xy 29.21 19.05) (xy 40.64 19.05)
 		)
 		(stroke
@@ -5373,16 +5410,6 @@
 			(type default)
 		)
 		(uuid "ade1f461-d18e-4a3c-b1ba-48f9bab54801")
-	)
-	(wire
-		(pts
-			(xy 71.12 87.63) (xy 107.95 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae1376d8-1fe8-44e0-a80c-dcb9a7106b05")
 	)
 	(wire
 		(pts
@@ -5406,13 +5433,13 @@
 	)
 	(wire
 		(pts
-			(xy 254.508 181.356) (xy 254.508 182.626)
+			(xy 90.17 123.19) (xy 90.17 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b0e1e6c8-471f-408c-9bad-6bbcd3f9b39a")
+		(uuid "b1126e1e-8b84-4ee0-a587-c8f3b99a022d")
 	)
 	(wire
 		(pts
@@ -5436,6 +5463,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 92.71) (xy 90.17 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b388202c-86c2-4f81-b8b7-70f13272e5a4")
+	)
+	(wire
+		(pts
 			(xy 208.28 60.96) (xy 212.09 60.96)
 		)
 		(stroke
@@ -5456,13 +5493,23 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 123.19) (xy 128.27 123.19)
+			(xy 90.17 74.93) (xy 90.17 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4c7ece6-7a7d-4c5c-89d2-b3664897c513")
+		(uuid "b43e9c22-8efd-46fc-94d3-7012e52d2cc3")
+	)
+	(wire
+		(pts
+			(xy 80.01 41.91) (xy 78.74 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b441b155-4d3a-453d-ad03-1a4f4d619e82")
 	)
 	(wire
 		(pts
@@ -5486,13 +5533,23 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 57.15) (xy 71.12 58.42)
+			(xy 90.17 142.24) (xy 134.62 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9e10937-d296-44ef-85ce-49226375dc19")
+		(uuid "b9175866-8d91-49e6-b6c9-260280c21f1f")
+	)
+	(wire
+		(pts
+			(xy 90.17 129.54) (xy 132.08 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b968be97-5cbb-4ae4-8556-24391d6f9bb8")
 	)
 	(wire
 		(pts
@@ -5506,13 +5563,13 @@
 	)
 	(wire
 		(pts
-			(xy 237.998 149.606) (xy 237.998 152.146)
+			(xy 66.04 92.71) (xy 73.66 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bb5ef176-f23f-4509-a08d-5df7b05feeb2")
+		(uuid "babb7bea-f7a1-4574-813e-d6dc881f9741")
 	)
 	(wire
 		(pts
@@ -5523,26 +5580,6 @@
 			(type default)
 		)
 		(uuid "bc273e15-6043-4373-84e2-9367c8770957")
-	)
-	(wire
-		(pts
-			(xy 40.64 74.93) (xy 60.96 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc345a80-1e82-4193-8734-f757022c7b4f")
-	)
-	(wire
-		(pts
-			(xy 71.12 69.85) (xy 93.98 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcabc0ff-979c-43d1-a72f-7a8af44931ed")
 	)
 	(wire
 		(pts
@@ -5573,26 +5610,6 @@
 			(type default)
 		)
 		(uuid "be10b037-98ad-44c0-983e-8c7f13fcbf91")
-	)
-	(wire
-		(pts
-			(xy 93.98 226.06) (xy 97.79 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be54bf78-8951-4b41-a797-0ff05bd71bc8")
-	)
-	(wire
-		(pts
-			(xy 71.12 110.49) (xy 71.12 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c010e6fe-af0f-4df9-b6a2-0d82d8cd22a3")
 	)
 	(wire
 		(pts
@@ -5666,16 +5683,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 110.49) (xy 60.96 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3e9ebb6-4a45-4121-a30f-b77aad9022df")
-	)
-	(wire
-		(pts
 			(xy 36.83 205.74) (xy 36.83 208.28)
 		)
 		(stroke
@@ -5696,6 +5703,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 41.91) (xy 73.66 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7b35b5f-ac1e-4324-accb-e6ed645a0198")
+	)
+	(wire
+		(pts
 			(xy 29.21 87.63) (xy 40.64 87.63)
 		)
 		(stroke
@@ -5703,16 +5720,6 @@
 			(type default)
 		)
 		(uuid "c7c9e4ae-f5c9-4f8c-bc27-836191237f0d")
-	)
-	(wire
-		(pts
-			(xy 215.9 168.91) (xy 224.028 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7ea73fb-1474-49d0-8e18-2e445470e8ea")
 	)
 	(wire
 		(pts
@@ -5726,16 +5733,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 223.52) (xy 87.63 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8377973-2cfe-4046-9580-18cbd1f81e6b")
-	)
-	(wire
-		(pts
 			(xy 40.64 139.7) (xy 40.64 142.24)
 		)
 		(stroke
@@ -5746,33 +5743,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 63.5) (xy 71.12 63.5)
+			(xy 215.9 168.91) (xy 223.52 168.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c900c932-2123-4816-8438-f5149069cc69")
-	)
-	(wire
-		(pts
-			(xy 40.64 50.8) (xy 60.96 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c988a6a2-3c39-4470-af9e-cd31b9dc4c41")
-	)
-	(wire
-		(pts
-			(xy 40.64 160.02) (xy 60.96 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9ada0f2-a3f2-488c-a275-c56e67f0d54c")
+		(uuid "c94c3310-f9d5-4633-95fe-8bf593892299")
 	)
 	(wire
 		(pts
@@ -5796,16 +5773,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 105.41) (xy 60.96 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cce0545f-1732-4d6f-824a-7ae9722905b1")
-	)
-	(wire
-		(pts
 			(xy 105.41 49.53) (xy 143.51 49.53)
 		)
 		(stroke
@@ -5826,13 +5793,33 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 92.71) (xy 71.12 92.71)
+			(xy 90.17 19.05) (xy 90.17 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cfd2b756-e468-435e-87b6-33db741c20e6")
+		(uuid "ce9114bf-8cd5-44a1-94e4-76a40af91605")
+	)
+	(wire
+		(pts
+			(xy 73.66 129.54) (xy 90.17 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfab1a09-a3e7-43d3-9d22-670259b49c75")
+	)
+	(wire
+		(pts
+			(xy 90.17 50.8) (xy 90.17 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d073e29e-77f8-4989-84de-cca4c86f8795")
 	)
 	(wire
 		(pts
@@ -5856,6 +5843,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 57.15) (xy 60.96 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3066e7b-ab71-4d72-b2aa-ad1d185b795c")
+	)
+	(wire
+		(pts
 			(xy 73.66 200.66) (xy 86.36 200.66)
 		)
 		(stroke
@@ -5866,27 +5863,17 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 69.85) (xy 60.96 69.85)
+			(xy 66.04 147.32) (xy 73.66 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d3d8d44b-a1a8-45e4-9798-5a4db71c9188")
+		(uuid "d4259d73-c2dc-4aea-94ac-0d4567958131")
 	)
 	(wire
 		(pts
-			(xy 254.508 167.386) (xy 254.508 171.196)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3f86ec7-17a1-478f-88ea-7505c1c4a835")
-	)
-	(wire
-		(pts
-			(xy 71.12 31.75) (xy 71.12 30.48)
+			(xy 90.17 31.75) (xy 90.17 29.21)
 		)
 		(stroke
 			(width 0)
@@ -5896,23 +5883,23 @@
 	)
 	(wire
 		(pts
-			(xy 249.428 166.116) (xy 249.428 157.226)
+			(xy 90.17 110.49) (xy 125.73 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d519bbaa-4d46-45e2-b437-520020c950bc")
+		(uuid "d6dde020-87db-422b-b155-8e4dec40283f")
 	)
 	(wire
 		(pts
-			(xy 71.12 87.63) (xy 71.12 86.36)
+			(xy 66.04 19.05) (xy 74.93 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d68db150-b80a-40a9-9ab8-fa3089f98383")
+		(uuid "d7c7c360-7f51-4978-820b-95fad15de4ac")
 	)
 	(wire
 		(pts
@@ -5933,6 +5920,16 @@
 			(type default)
 		)
 		(uuid "d9564528-9f56-4d92-87e4-4fe1c137548e")
+	)
+	(wire
+		(pts
+			(xy 66.04 123.19) (xy 69.85 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9ba1ed7-fe11-469b-b4c4-0ce14391793b")
 	)
 	(wire
 		(pts
@@ -5966,23 +5963,33 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 92.71) (xy 60.96 92.71)
+			(xy 66.04 129.54) (xy 73.66 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dc610dfb-4c53-4b34-8ae4-fb28f002fadc")
+		(uuid "dc97c56f-71cd-44d5-84e0-8cbc7860bebf")
 	)
 	(wire
 		(pts
-			(xy 66.04 19.05) (xy 71.12 19.05)
+			(xy 90.17 69.85) (xy 93.98 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ddee40be-63c4-42b6-80d5-d5f1327e939a")
+		(uuid "de4af668-1581-4cd0-8992-fc51828f67fb")
+	)
+	(wire
+		(pts
+			(xy 69.85 160.02) (xy 90.17 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de65088f-e6dd-4483-8f17-762bb82482c6")
 	)
 	(wire
 		(pts
@@ -6006,6 +6013,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 57.15) (xy 90.17 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1ec9660-05f7-4e58-8ba5-a70eb5a2cd82")
+	)
+	(wire
+		(pts
 			(xy 99.06 213.36) (xy 113.03 213.36)
 		)
 		(stroke
@@ -6016,6 +6033,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 87.63) (xy 69.85 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2d17bd1-e93a-4f7f-b204-eaad8d7fa66c")
+	)
+	(wire
+		(pts
 			(xy 242.57 59.69) (xy 245.11 59.69)
 		)
 		(stroke
@@ -6023,6 +6050,16 @@
 			(type default)
 		)
 		(uuid "e2fa069a-e96e-4814-b707-2ccdd5dd7d8a")
+	)
+	(wire
+		(pts
+			(xy 66.04 105.41) (xy 69.85 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3126182-9346-41f4-816b-3fbcfc2cd5cb")
 	)
 	(wire
 		(pts
@@ -6046,6 +6083,26 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 74.93) (xy 60.96 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e433641a-60fd-4dc6-8a35-26a21155f078")
+	)
+	(wire
+		(pts
+			(xy 81.28 24.13) (xy 80.01 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6c3934d-2238-4176-b225-faa0acf60484")
+	)
+	(wire
+		(pts
 			(xy 73.66 190.5) (xy 86.36 190.5)
 		)
 		(stroke
@@ -6053,16 +6110,6 @@
 			(type default)
 		)
 		(uuid "e6d5cf85-6343-4a6e-b2b7-fe70a411f80a")
-	)
-	(wire
-		(pts
-			(xy 243.078 171.196) (xy 254.508 171.196)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7077b6e-55c4-4e74-858e-1e69afc1cb7f")
 	)
 	(wire
 		(pts
@@ -6076,13 +6123,13 @@
 	)
 	(wire
 		(pts
-			(xy 254.508 182.626) (xy 254.508 185.166)
+			(xy 69.85 135.89) (xy 69.85 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e84b2ee4-c811-4c77-901f-82ccd7121967")
+		(uuid "e8502bce-5203-4e2a-b11c-5a8425350c0c")
 	)
 	(wire
 		(pts
@@ -6096,13 +6143,13 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 226.06) (xy 82.55 223.52)
+			(xy 73.66 96.52) (xy 73.66 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eac0d83f-5ffe-4073-aadc-4cdc7a8ef0c1")
+		(uuid "ea971669-a01d-4fa6-82b8-52dac3d6e0cc")
 	)
 	(wire
 		(pts
@@ -6126,6 +6173,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 142.24) (xy 90.17 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed6e9058-2861-4ecf-8ef9-b5aa0c26c4f5")
+	)
+	(wire
+		(pts
 			(xy 99.06 208.28) (xy 111.76 208.28)
 		)
 		(stroke
@@ -6136,26 +6193,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 105.41) (xy 71.12 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed81b038-896f-48a8-b311-135641efe5e3")
-	)
-	(wire
-		(pts
-			(xy 224.028 157.226) (xy 224.028 168.656)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee01b27f-4de3-4bcf-9971-57214fca3d33")
-	)
-	(wire
-		(pts
 			(xy 101.6 62.23) (xy 101.6 74.93)
 		)
 		(stroke
@@ -6163,16 +6200,6 @@
 			(type default)
 		)
 		(uuid "eece004e-20bf-4f07-a0bc-f59d620bf445")
-	)
-	(wire
-		(pts
-			(xy 254.508 182.626) (xy 237.998 182.626)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efb80e2f-3a1f-4c79-82e2-62b0a92bc4b6")
 	)
 	(wire
 		(pts
@@ -6196,26 +6223,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 223.52) (xy 82.55 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f35056f8-260b-44e4-ab8f-4af3db54458b")
-	)
-	(wire
-		(pts
-			(xy 66.04 147.32) (xy 71.12 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f44c0908-f8a9-4f8c-824c-12fc3f16fbb7")
-	)
-	(wire
-		(pts
 			(xy 125.73 205.74) (xy 125.73 210.82)
 		)
 		(stroke
@@ -6223,26 +6230,6 @@
 			(type default)
 		)
 		(uuid "f4887f79-ee95-4a73-bdfd-79c2db6abe3f")
-	)
-	(wire
-		(pts
-			(xy 66.04 105.41) (xy 71.12 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4bcddbf-833d-4c60-8188-db2cca4b6f42")
-	)
-	(wire
-		(pts
-			(xy 237.998 152.146) (xy 254.508 152.146)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f614e691-2a85-4e2b-829b-926dc08837f6")
 	)
 	(wire
 		(pts
@@ -6256,33 +6243,13 @@
 	)
 	(wire
 		(pts
-			(xy 237.998 144.526) (xy 237.998 141.986)
+			(xy 69.85 123.19) (xy 90.17 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f999d7f6-a390-405e-9426-9951944e0cbc")
-	)
-	(wire
-		(pts
-			(xy 71.12 38.1) (xy 100.33 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9c06e57-ae9a-488b-b5e3-f87fceeae428")
-	)
-	(wire
-		(pts
-			(xy 74.93 208.28) (xy 86.36 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9ff918a-5ac8-403b-a0dc-9b01fe4de1f9")
+		(uuid "f777f0ac-efdc-477d-8eec-2e16d193f5d6")
 	)
 	(wire
 		(pts
@@ -6306,6 +6273,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 38.1) (xy 90.17 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc3e0015-4c70-477e-a5ff-340d0b0fe63a")
+	)
+	(wire
+		(pts
 			(xy 215.9 85.09) (xy 228.6 85.09)
 		)
 		(stroke
@@ -6313,6 +6290,16 @@
 			(type default)
 		)
 		(uuid "fcad76fb-84cf-4024-9a08-f1e7e6559b24")
+	)
+	(wire
+		(pts
+			(xy 90.17 92.71) (xy 90.17 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcdacdf0-e1ce-44a7-9331-d8f195daf314")
 	)
 	(wire
 		(pts
@@ -6326,13 +6313,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 142.24) (xy 71.12 142.24)
+			(xy 73.66 147.32) (xy 90.17 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fdc2b91d-ae94-4ee0-979e-070694e1b169")
+		(uuid "ff5bca8a-9f4b-4b2a-8a23-6550aaa52470")
 	)
 	(wire
 		(pts
@@ -6403,16 +6390,6 @@
 			(justify left bottom)
 		)
 		(uuid "10f9478e-3524-462d-bc23-1e4393fb1ad4")
-	)
-	(label "START_ESD"
-		(at 331.47 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "12e5b988-7cbb-4b86-bc7a-fc6b99c8a1f1")
 	)
 	(label "AIN4N"
 		(at 111.76 193.04 0)
@@ -6684,16 +6661,6 @@
 		)
 		(uuid "6d43486f-512b-49fa-b687-7bc2548ba186")
 	)
-	(label "BIAS_INV_ESD"
-		(at 331.47 135.89 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7100627e-6731-486a-b495-c720a1e64d5a")
-	)
 	(label "REF_ELEC_ESD"
 		(at 331.47 128.27 180)
 		(effects
@@ -6753,16 +6720,6 @@
 			(justify left bottom)
 		)
 		(uuid "7faa0bcb-2f18-488e-affc-3728f717e606")
-	)
-	(label "BIAS_INV_ESD"
-		(at 68.58 213.36 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7fd35003-a119-42b6-9aaf-32a5b60cef5f")
 	)
 	(label "AIN3NESD"
 		(at 331.47 57.15 180)
@@ -7074,16 +7031,6 @@
 		)
 		(uuid "ead0c9ee-9bf2-457c-81ef-18b3ab82a0c2")
 	)
-	(label "START_ESD"
-		(at 87.63 223.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ee672d3a-4a3f-40b3-af15-8f06544b55ae")
-	)
 	(label "AIN3P"
 		(at 29.21 57.15 180)
 		(effects
@@ -7113,30 +7060,6 @@
 			(justify right bottom)
 		)
 		(uuid "f7758236-3958-4859-bc54-120fb13a13f0")
-	)
-	(global_label "START"
-		(shape input)
-		(at 97.79 226.06 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0254c872-bb55-40bf-9ede-ea286561177b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.2785 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 	)
 	(global_label "AVSS"
 		(shape input)
@@ -7186,54 +7109,6 @@
 			)
 		)
 	)
-	(global_label "AVSS"
-		(shape input)
-		(at 254.508 147.066 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1b370dcd-90c5-419e-adce-d1de54859b49")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.508 139.4846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AVDD"
-		(shape input)
-		(at 254.508 185.166 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "227875f3-203f-4bc2-9eaa-59c02d59f8aa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.508 192.8684 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "AVDD"
 		(shape input)
 		(at 233.68 100.33 270)
@@ -7247,30 +7122,6 @@
 		(uuid "25cf4963-fdc4-49f0-a5b6-46dde19b5879")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.68 108.0324 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "BIAS_INV"
-		(shape input)
-		(at 72.39 208.28 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3277eb2b-2868-46e0-9a15-7963e83132af")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.2404 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7408,6 +7259,322 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDA")
+		(at 78.74 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0538edd8-6a62-4312-94bf-ce6022ef714e")
+		(property "Reference" "#PWR030"
+			(at 85.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 81.28 115.316 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 78.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94c4eeb9-0d5f-4509-9536-d720c2557947")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 69.85 81.28 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "054e2277-2ae6-4ef7-9816-720277189e73")
+		(property "Reference" "#PWR04"
+			(at 69.85 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 66.802 80.772 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 69.85 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e328ac7e-8af3-4faa-bd70-4be86f30d96f")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 90.17 26.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05a9f6c9-ff62-4c5f-9c83-466aff70941c")
+		(property "Reference" "C201"
+			(at 92.964 25.146 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7nF C0G"
+			(at 88.138 23.114 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 90.17 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c550894-9312-42c9-a153-3f8e86036316")
+		)
+		(pin "2"
+			(uuid "2d2b2b20-f431-4b92-b001-d4b2cab6314d")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 129.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06eed04e-abc7-40f3-a52a-67ab996326e4")
+		(property "Reference" "R213"
+			(at 63.5 128.016 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 131.318 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3050a1ce-e5c5-444f-a039-a12bb40b9fd7")
+		)
+		(pin "1"
+			(uuid "6c2f54fc-6153-47a3-8d7a-cfe5bacae291")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "R213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 63.5 160.02 90)
 		(unit 1)
@@ -7417,7 +7584,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "052b6a8d-fa54-4918-af80-1f073dfb5eb3")
+		(uuid "072cb175-8821-468c-b968-d4a55f0299d6")
 		(property "Reference" "R216"
 			(at 63.246 158.496 90)
 			(show_name no)
@@ -7472,10 +7639,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "73ac3fff-f257-4cdd-8edf-68d94ccc8bb1")
+			(uuid "43f7e0aa-00e0-40fa-8854-58c122ac07ea")
 		)
 		(pin "1"
-			(uuid "91bf7978-ec06-48d4-843c-68e3a2267611")
+			(uuid "80732e49-5417-45ec-bc82-4e8f2a40a98d")
 		)
 		(instances
 			(project "EEG-PCB"
@@ -7488,7 +7655,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 71.12 27.94 180)
+		(at 69.85 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7496,9 +7663,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "05a9f6c9-ff62-4c5f-9c83-466aff70941c")
-		(property "Reference" "C201"
-			(at 73.914 26.416 90)
+		(uuid "11aee914-d3e1-41f1-a4a4-8167e38237da")
+		(property "Reference" "C214"
+			(at 67.818 105.156 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7508,8 +7675,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
-			(at 68.58 26.416 90)
+		(property "Value" "470pF C0G"
+			(at 70.866 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7520,7 +7687,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 27.94 0)
+			(at 69.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7531,7 +7698,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 27.94 0)
+			(at 69.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7542,7 +7709,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 27.94 0)
+			(at 69.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7553,15 +7720,490 @@
 			)
 		)
 		(pin "1"
-			(uuid "5c550894-9312-42c9-a153-3f8e86036316")
+			(uuid "e50838f3-0469-499c-9d3a-a7a6c9ca1ea6")
 		)
 		(pin "2"
-			(uuid "2d2b2b20-f431-4b92-b001-d4b2cab6314d")
+			(uuid "cca8933e-14bd-4337-bb28-50ab6852bed2")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C201")
+					(reference "C214")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 110.49 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12efdab0-cc8c-41b5-bb75-229d238ee961")
+		(property "Reference" "R211"
+			(at 63.5 108.966 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 112.268 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6b185c86-a705-4f16-b7cf-78a1d581be09")
+		)
+		(pin "1"
+			(uuid "c2340cdc-08e4-4f59-b7d1-726787ac4560")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "R211")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13f85eac-0738-4644-af7b-40919948af5f")
+		(property "Reference" "R214"
+			(at 63.246 140.716 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 144.018 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9820acc9-0c39-4f72-9ebd-a369a755e262")
+		)
+		(pin "1"
+			(uuid "e39fbd5c-0f57-4ea8-b9cc-a0f1a6b271b1")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "R214")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 92.71 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1522f297-7c96-4daf-9b35-f9fa09b9a1ac")
+		(property "Reference" "R209"
+			(at 63.5 91.186 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 94.488 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2ffc45fe-3d13-4dac-a5dd-981c1b9001ea")
+		)
+		(pin "1"
+			(uuid "9b14481c-bbe3-4134-8b42-fdbb608a22f6")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "R209")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 69.85 116.84 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "173994b9-c0fb-4759-a96c-e04f37e89f12")
+		(property "Reference" "#PWR06"
+			(at 69.85 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 66.802 116.332 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 69.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "447759d7-b5d0-4601-a064-b970890293c8")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18cca678-714b-472b-b02d-596ad6e3af56")
+		(property "Reference" "R210"
+			(at 63.246 103.886 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 107.188 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5b130393-7233-4a41-967d-e707211a8e32")
+		)
+		(pin "1"
+			(uuid "9157cea9-70fd-4861-9111-9b667e72ac4b")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "R210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 69.85 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19d391dc-96d1-4076-8f3b-ca4434397a1f")
+		(property "Reference" "C202"
+			(at 67.818 31.496 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 72.39 32.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 69.85 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37e05e39-c76b-41c3-b90d-5c3d16ce9569")
+		)
+		(pin "2"
+			(uuid "8fbcedd3-2782-4f90-ab50-56feaef31f77")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C202")
 					(unit 1)
 				)
 			)
@@ -7641,6 +8283,168 @@
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
 					(reference "R202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 76.2 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21712a95-a317-47c2-b4a5-e10571c90c94")
+		(property "Reference" "C218"
+			(at 73.914 112.268 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 73.914 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 76.2 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 76.2 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06e66819-a319-46c3-be2e-6580378590fa")
+		)
+		(pin "2"
+			(uuid "f86ff412-204f-46af-a05f-4373865a7439")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C218")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 76.2 133.35 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "229d71fe-3719-4bb1-a47a-3cb8f6724e93")
+		(property "Reference" "C221"
+			(at 73.914 131.318 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 73.914 135.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 76.2 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 76.2 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c6e05cd-35bd-4c03-ba32-e0fad2db8bd1")
+		)
+		(pin "2"
+			(uuid "ddf63a89-06e3-42dd-8ad0-a6843b8ae1b7")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C221")
 					(unit 1)
 				)
 			)
@@ -7863,6 +8667,165 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
+		(at 69.85 63.5 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29cd1dd3-eab1-4bec-adcd-7ee94499f5e5")
+		(property "Reference" "#PWR03"
+			(at 69.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 71.374 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 69.85 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ab8a7e0-627a-4255-898b-5eba71c0d3a9")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 76.2 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29fb66f9-ff69-4c25-b16d-158beb70200a")
+		(property "Reference" "C215"
+			(at 73.914 94.488 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 73.914 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 76.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 76.2 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81f1d853-4ad4-46db-99c8-4fb589e3264d")
+		)
+		(pin "2"
+			(uuid "4bcd0ec3-e018-4254-b1ca-c6d1a0ae1a7f")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C215")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
 		(at 78.74 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -7940,8 +8903,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 237.998 147.066 180)
+		(lib_id "Device:R_Small")
+		(at 63.5 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7949,31 +8912,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "30999cd3-1a08-4143-b6ee-e921dbb58246")
-		(property "Reference" "C220"
-			(at 240.03 144.78 90)
+		(uuid "32f8fa3e-0644-4b30-8214-ac87f3188510")
+		(property "Reference" "R205"
+			(at 63.5 55.626 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1 uF"
-			(at 235.458 144.272 90)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 58.928 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 237.998 147.066 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7984,7 +8945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.998 147.066 0)
+			(at 63.5 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7994,8 +8955,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 237.998 147.066 0)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8004,17 +8965,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "ca874fe8-e1ce-4b03-866b-026d95c59031")
 		)
 		(pin "2"
-			(uuid "ae82a7d6-db50-4ba8-a693-69f6cda179c9")
+			(uuid "fb381e47-90d3-46c9-8b3b-4d9dbefd8510")
+		)
+		(pin "1"
+			(uuid "a2eb92f9-682e-4e1d-8e7b-7005713af0eb")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C220")
+					(reference "R205")
 					(unit 1)
 				)
 			)
@@ -8100,85 +9061,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "34225705-6bc0-45b5-b1cd-82c757dce6ec")
-		(property "Reference" "R211"
-			(at 63.5 108.966 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 112.268 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "76ba20ff-4a0f-4411-924f-38ca422c85cd")
-		)
-		(pin "1"
-			(uuid "f8ce3ea4-4d3b-4649-8f50-5301747fec89")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R211")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 105.41 210.82 90)
 		(unit 1)
@@ -8252,87 +9134,6 @@
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
 					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 138.43 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "35737d92-7367-4fe2-9242-53589ab3afc1")
-		(property "Reference" "C213"
-			(at 73.914 136.906 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 137.1538 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "125e653d-b207-4bbb-a890-a2665c9f1e70")
-		)
-		(pin "2"
-			(uuid "1b38b17b-7eb4-4401-ab66-0b89ae3b0d3f")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C213")
 					(unit 1)
 				)
 			)
@@ -8464,170 +9265,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 114.3 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "373b592d-1c1c-4df3-bb2f-14adc4d893d9")
-		(property "Reference" "C212"
-			(at 73.152 112.014 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 111.506 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9f85fab-92e6-411e-80cd-be8247d1edf6")
-		)
-		(pin "2"
-			(uuid "fee8a215-965f-400f-906b-ba363e685900")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C212")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 22.86 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3940152f-db7c-414d-be08-3fab0c980056")
-		(property "Reference" "C202"
-			(at 73.152 20.574 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 20.066 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8eabf6be-fbc0-4bbd-9089-eddda5cccfe2")
-		)
-		(pin "2"
-			(uuid "c43c2828-c5c7-4995-889e-09315d688cfa")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C202")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
-		(at 254.508 164.846 180)
+		(at 63.5 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8635,9 +9274,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3f312e44-9426-4047-913e-613c5d188096")
-		(property "Reference" "R219"
-			(at 252.984 164.846 90)
+		(uuid "38f6f5e7-8a8e-413e-a427-cac2ebd82302")
+		(property "Reference" "R212"
+			(at 63.246 121.666 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8646,8 +9285,8 @@
 				)
 			)
 		)
-		(property "Value" "2M"
-			(at 256.286 164.592 90)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 124.968 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8657,7 +9296,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 254.508 164.846 0)
+			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8668,7 +9307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254.508 164.846 0)
+			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8679,7 +9318,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 254.508 164.846 0)
+			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8690,15 +9329,174 @@
 			)
 		)
 		(pin "2"
-			(uuid "219c3836-cdb9-4e3a-b144-a8e08504e5a9")
+			(uuid "b04fb8da-3088-4a49-96d6-051c0ac2225e")
 		)
 		(pin "1"
-			(uuid "0f9417d6-a06c-4f7b-802f-ec85b64f64a7")
+			(uuid "93cda902-bbb5-4a83-9bbb-e7779eb52b85")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R219")
+					(reference "R212")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 77.47 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e0089f0-9830-4ba8-bef1-953f672311ca")
+		(property "Reference" "C209"
+			(at 75.184 58.928 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 75.692 63.246 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 77.47 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 77.47 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11bcdc1d-1f9f-4c48-872e-4ebae01560d9")
+		)
+		(pin "2"
+			(uuid "46adb1bf-9ae0-490f-a2e1-6d9270c7dbd8")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C209")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 81.28 24.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ef0ced4-e0fd-4050-9162-d903d5adf58e")
+		(property "Reference" "#PWR025"
+			(at 87.63 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 83.058 25.146 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 81.28 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bceb1d84-a480-4a08-9d1f-a87b2d0c0190")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -8830,8 +9628,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 69.85 90)
+		(lib_id "Device:C_Small")
+		(at 90.17 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8839,29 +9637,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "48fd9861-5094-4307-a8b6-57352791986c")
-		(property "Reference" "R206"
-			(at 63.246 68.326 90)
+		(uuid "5125d3b3-61bd-49a5-bad5-5b1eb710e921")
+		(property "Reference" "C207"
+			(at 92.964 61.976 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 71.628 90)
+		(property "Value" "4.7nF C0G"
+			(at 87.63 60.198 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 69.85 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8872,7 +9672,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 69.85 0)
+			(at 90.17 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8882,8 +9682,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 69.85 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 90.17 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8892,25 +9692,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "5db66168-e066-4822-b528-f1e62bb7d454")
 		)
 		(pin "1"
-			(uuid "d19eccad-5ac0-4918-acc8-3b6965dd2b21")
+			(uuid "4479afe6-3af1-4805-9d32-1b358cdaeaf6")
+		)
+		(pin "2"
+			(uuid "c805e06b-3a03-4244-8fe8-ab04a17cdf73")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R206")
+					(reference "C207")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 74.93 90)
+		(lib_id "Device:C_Small")
+		(at 90.17 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8918,29 +9718,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "50f7821f-0bc7-43ea-b00c-0c1d109ea4a0")
-		(property "Reference" "R207"
-			(at 63.5 73.406 90)
+		(uuid "52847dbf-5173-45d7-8c37-6d6a69c78f73")
+		(property "Reference" "C222"
+			(at 92.964 152.146 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 76.708 90)
+		(property "Value" "4.7nF C0G"
+			(at 87.63 150.114 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 74.93 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8951,7 +9753,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 74.93 0)
+			(at 90.17 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8961,8 +9763,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 74.93 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 90.17 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8971,25 +9773,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "7ac5bbe4-7580-4996-9a0f-d4e36e041c06")
 		)
 		(pin "1"
-			(uuid "a24d8927-4d07-432b-8535-2fd1fb764932")
+			(uuid "6c0014c8-f13a-4421-86fb-7e2edae5af8f")
+		)
+		(pin "2"
+			(uuid "28d5613f-4d19-42bc-9976-d9538bf27d05")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R207")
+					(reference "C222")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 50.8 90)
+		(lib_id "Device:C_Small")
+		(at 69.85 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8997,29 +9799,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "51f27a12-b0fb-4ab7-b6f0-2089504db40f")
-		(property "Reference" "R204"
-			(at 63.246 49.276 90)
+		(uuid "5604c993-69ac-41e0-8efa-4845602ba0f5")
+		(property "Reference" "C223"
+			(at 67.818 159.766 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 52.578 90)
+		(property "Value" "470pF C0G"
+			(at 70.866 159.004 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 50.8 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 69.85 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9030,7 +9834,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 50.8 0)
+			(at 69.85 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9040,8 +9844,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 50.8 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9050,17 +9854,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "cabd377d-74a9-4144-81a8-d6a576aba8d3")
 		)
 		(pin "1"
-			(uuid "5c4e8ef1-5a5b-4241-a596-82a71023f7e8")
+			(uuid "e11fbdfd-ce2a-4cf0-bb29-ce4495086e52")
+		)
+		(pin "2"
+			(uuid "be9ae544-64e2-4e70-8ae0-0f0f612c4797")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R204")
+					(reference "C223")
 					(unit 1)
 				)
 			)
@@ -9146,8 +9950,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 66.04 180)
+		(lib_id "power:GNDA")
+		(at 78.74 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9155,31 +9959,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "56d196e0-704f-4f03-9979-71054cac675b")
-		(property "Reference" "C205"
-			(at 73.914 64.516 90)
+		(uuid "57d7bde4-25fc-4d60-ad7d-11f5f175e803")
+		(property "Reference" "#PWR028"
+			(at 85.09 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
-			(at 68.58 64.7638 90)
+		(property "Value" "GNDA"
+			(at 81.026 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 0.762 0.762)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 66.04 0)
+		(property "Footprint" ""
+			(at 78.74 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9190,7 +9994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 66.04 0)
+			(at 78.74 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9200,8 +10004,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 66.04 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 78.74 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9212,15 +10016,90 @@
 			)
 		)
 		(pin "1"
-			(uuid "9ef57277-5c30-4511-96c7-7275c033d258")
-		)
-		(pin "2"
-			(uuid "cd227a0e-65e4-436c-971c-0ee20c22bc25")
+			(uuid "b2534bf2-f6c3-455a-8469-631565b778b9")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C205")
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 78.74 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5af14be3-9fa5-4142-81dc-c9b6b965214e")
+		(property "Reference" "#PWR029"
+			(at 85.09 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 80.518 97.028 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 78.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03bc0d48-1f6c-4842-963d-4d9e2bcc0279")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9335,8 +10214,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 92.71 90)
+		(lib_id "Device:C_Small")
+		(at 69.85 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9344,29 +10223,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5f460f5d-6206-4f46-93a6-6fd30e849bb7")
-		(property "Reference" "R209"
-			(at 63.5 91.186 90)
+		(uuid "61436429-bc3a-4676-90df-566ed4e50a45")
+		(property "Reference" "C205"
+			(at 67.818 50.546 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 94.488 90)
+		(property "Value" "470pF C0G"
+			(at 71.628 49.276 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 92.71 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 69.85 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9377,7 +10258,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 92.71 0)
+			(at 69.85 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9387,8 +10268,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 92.71 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9397,25 +10278,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "48c5e78e-4036-4e47-af5c-1c34f6cc95eb")
 		)
 		(pin "1"
-			(uuid "d46fc8d8-c352-42ec-8961-2ce83ed109c2")
+			(uuid "430e942a-3442-4819-989e-bd13fe318702")
+		)
+		(pin "2"
+			(uuid "8ff4b8a0-78ee-45de-bf64-4f8afc90cc88")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R209")
+					(reference "C205")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 123.19 90)
+		(lib_id "Device:C_Small")
+		(at 76.2 151.13 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9423,29 +10304,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "66fca1fb-4129-4396-955f-5ae751c7592e")
-		(property "Reference" "R212"
-			(at 63.246 121.666 90)
+		(uuid "6420d9b8-16cc-4146-a9c4-2d785b3c478c")
+		(property "Reference" "C224"
+			(at 73.914 149.098 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 124.968 90)
+		(property "Value" "470pF C0G"
+			(at 73.914 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 123.19 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 76.2 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9456,7 +10339,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 123.19 0)
+			(at 76.2 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9466,8 +10349,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 123.19 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 76.2 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9476,17 +10359,176 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "dca85bfd-3a75-41ec-9acc-d53a665e7707")
 		)
 		(pin "1"
-			(uuid "623ea904-20a6-4283-9e29-7d88a0012158")
+			(uuid "910a19ae-9418-49a9-9350-de9bbc1bc7c1")
+		)
+		(pin "2"
+			(uuid "8a0ca5d4-533f-4eed-8870-30ae0ed03d30")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R212")
+					(reference "C224")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 90.17 99.06 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "670cd7c7-51fe-4879-95f9-b6694d2cde57")
+		(property "Reference" "C213"
+			(at 92.964 97.536 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7nF C0G"
+			(at 87.63 95.758 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 90.17 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50b90476-140b-4628-848c-a67471aa85c0")
+		)
+		(pin "2"
+			(uuid "5bb37c7f-5a3f-4a64-9c82-297e14c0a516")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 78.74 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "67ed2775-b5d2-4791-b80f-d46c9c230a76")
+		(property "Reference" "#PWR031"
+			(at 85.09 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 80.772 134.112 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 78.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5b74abf-aedb-4a2c-8619-922d793683c4")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -9572,8 +10614,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 57.15 90)
+		(lib_id "power:GNDA")
+		(at 69.85 99.06 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9581,29 +10623,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6afe582e-ad34-4b66-94e5-0ad9024cab2a")
-		(property "Reference" "R205"
-			(at 63.5 55.626 90)
+		(uuid "698f3ba1-a7bb-46da-bdc7-7c28b7611132")
+		(property "Reference" "#PWR05"
+			(at 69.85 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 58.928 90)
+		(property "Value" "GNDA"
+			(at 66.802 98.552 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 0.762 0.762)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 57.15 0)
+		(property "Footprint" ""
+			(at 69.85 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9614,7 +10658,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 57.15 0)
+			(at 69.85 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9624,89 +10668,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "abfd11a4-8dc5-48e4-a7d9-89eb88e9f72b")
-		)
-		(pin "1"
-			(uuid "03d503b9-af5e-4b31-83fe-946b2b827d46")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R205")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 237.998 186.436 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6cae5173-8d96-4aad-8d4e-13b4df00a98c")
-		(property "Reference" "C221"
-			(at 235.966 188.722 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1 uF"
-			(at 240.538 189.23 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 237.998 186.436 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 237.998 186.436 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 237.998 186.436 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 69.85 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9717,15 +10680,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a8745632-2a3b-4f7c-95e9-6f0b671fb780")
-		)
-		(pin "2"
-			(uuid "ad8404a0-aa47-40df-8022-2091871b28c1")
+			(uuid "962052de-bb63-42a4-b7b9-d74fd136f368")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C221")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -9811,87 +10771,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 74.93 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "73d85079-71d6-464f-8b55-b90dc7e17a2c")
-		(property "Reference" "#PWR08"
-			(at 81.28 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 78.74 153.6701 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 74.93 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa54f68e-07d8-4f5f-bcc8-992d632df685")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
-		(at 71.12 151.13 180)
+		(at 69.85 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9899,9 +10780,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "77cff3d2-ddd0-4eff-9931-341a61149ba4")
-		(property "Reference" "C216"
-			(at 73.152 148.844 90)
+		(uuid "70885e37-07ab-452f-a25f-6cd7403a4cc8")
+		(property "Reference" "C217"
+			(at 67.818 122.936 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9911,8 +10792,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
-			(at 68.58 148.336 90)
+		(property "Value" "470pF C0G"
+			(at 70.866 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9923,7 +10804,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 151.13 0)
+			(at 69.85 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9934,7 +10815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 151.13 0)
+			(at 69.85 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9945,7 +10826,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 151.13 0)
+			(at 69.85 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9956,15 +10837,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "d5a819ec-9f75-4fe9-af73-5a5abaa61f43")
+			(uuid "e327b269-2f5f-446c-9ae6-8ef1e0051980")
 		)
 		(pin "2"
-			(uuid "325e4b49-99e9-453d-9c95-0fccc19bae82")
+			(uuid "adadce9b-17a6-4457-b78a-3a8cb84c94c2")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C216")
+					(reference "C217")
 					(unit 1)
 				)
 			)
@@ -9972,7 +10853,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 71.12 46.99 180)
+		(at 76.2 41.91 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9980,9 +10861,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "78c57e31-b882-43da-8971-c047d64aba80")
-		(property "Reference" "C203"
-			(at 73.914 45.466 90)
+		(uuid "716ac269-56a7-4301-ba15-df1e9b1c920a")
+		(property "Reference" "C206"
+			(at 73.914 39.878 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9992,8 +10873,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
-			(at 68.58 45.7138 90)
+		(property "Value" "470pF C0G"
+			(at 74.422 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10004,7 +10885,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 46.99 0)
+			(at 76.2 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10015,7 +10896,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 46.99 0)
+			(at 76.2 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10026,7 +10907,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 46.99 0)
+			(at 76.2 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10037,23 +10918,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "fadea925-edce-4321-a0ae-5c49306babd8")
+			(uuid "c42d21f2-1a78-4b40-9419-d9f526810980")
 		)
 		(pin "2"
-			(uuid "b2fd1b95-2911-4011-9b39-3694e42f6e09")
+			(uuid "96f9645c-57f2-4e52-bf61-c0d8a4df7e3b")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C203")
+					(reference "C206")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:OPA376xxDBV")
-		(at 235.458 168.656 180)
+		(lib_id "Device:R_Small")
+		(at 63.5 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10061,9 +10942,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7ebd39b1-9443-4382-b85b-8621c51cdabd")
-		(property "Reference" "U202"
-			(at 229.87 175.768 0)
+		(uuid "71b75927-4d89-41b3-b18f-3ba9878782d9")
+		(property "Reference" "R208"
+			(at 63.246 86.106 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10072,8 +10953,8 @@
 				)
 			)
 		)
-		(property "Value" "OPA376xxDBV"
-			(at 230.632 173.736 0)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 89.408 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10082,99 +10963,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 237.998 163.576 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa376.pdf"
-			(at 235.458 173.736 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SOT-23-5"
-			(at 235.458 168.656 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "319810d7-53ad-4320-8372-1f5ca8ca4542")
-		)
-		(pin "4"
-			(uuid "0120fca2-5da2-4d51-a183-6a60a94aabfd")
-		)
-		(pin "2"
-			(uuid "3ddba731-d90e-4c7b-803c-2554c33f17db")
-		)
-		(pin "1"
-			(uuid "4fb27320-8796-4c9c-b892-2358dca571b4")
-		)
-		(pin "3"
-			(uuid "5e3c529e-650c-47ce-b14d-444bf87aa3ee")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "U202")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 96.52 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "808fd72a-d1ef-487b-b38d-64ee769881de")
-		(property "Reference" "C210"
-			(at 73.152 94.234 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 93.726 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 96.52 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10185,7 +10975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 96.52 0)
+			(at 63.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10195,8 +10985,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 96.52 0)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10205,17 +10995,96 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "726f11fd-fad1-44a7-ac97-c2ddde16a3dd")
 		)
 		(pin "2"
-			(uuid "60069c0a-1bc1-406d-8bc7-8c0c5d4f5360")
+			(uuid "772949fd-6b5c-436a-97fa-b6c2665770d4")
+		)
+		(pin "1"
+			(uuid "a1ec4d84-0e13-4017-8cc6-f414944ca9ff")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C210")
+					(reference "R208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76b02b25-9292-4d57-8ea0-0eff8a81527a")
+		(property "Reference" "R207"
+			(at 63.5 73.406 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 76.708 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "24f68730-41d6-47ed-96d2-226781fe1c90")
+		)
+		(pin "1"
+			(uuid "e4039942-7196-4b2c-9680-2e091a981d5e")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "R207")
 					(unit 1)
 				)
 			)
@@ -10232,7 +11101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "833416ff-b5f0-450c-91c6-b16e9f55fd02")
-		(property "Reference" "C219"
+		(property "Reference" "C226"
 			(at 242.316 61.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10296,7 +11165,7 @@
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C219")
+					(reference "C226")
 					(unit 1)
 				)
 			)
@@ -10412,7 +11281,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 74.93 116.84 90)
+		(at 82.55 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10421,9 +11290,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8a1bd803-8db6-43fc-b576-fe59e4c17cd9")
-		(property "Reference" "#PWR06"
-			(at 81.28 116.84 0)
+		(uuid "8df3927f-4daf-463e-ad98-f3ff17575a49")
+		(property "Reference" "#PWR023"
+			(at 82.55 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10434,18 +11303,17 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 78.74 116.8401 90)
+			(at 82.55 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 116.84 0)
+			(at 82.55 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10456,7 +11324,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 116.84 0)
+			(at 82.55 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10467,7 +11335,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 74.93 116.84 0)
+			(at 82.55 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10478,91 +11346,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c616a537-3c9f-4d44-90b0-23ccfb88681c")
+			(uuid "804142bd-2e9e-49db-a711-3f66f1c2a7a0")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 142.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "928d2915-b5ac-4f92-a808-a4b892d644eb")
-		(property "Reference" "R214"
-			(at 63.246 140.716 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 144.018 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bc5c70ce-3449-4307-a4c6-dbb4f350a473")
-		)
-		(pin "1"
-			(uuid "37c98ed3-77f5-4c00-8430-ae932792c6fb")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R214")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -10570,7 +11359,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 74.93 99.06 90)
+		(at 69.85 25.4 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10578,168 +11367,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "94d235ce-e4f6-4cc4-a4b0-25962e3a37fd")
-		(property "Reference" "#PWR05"
-			(at 81.28 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 78.74 99.0601 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 74.93 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04d8ea6e-a362-405c-abe3-e795a5ec3798")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 91.44 226.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "955f27b5-2e85-45f8-98ec-7ec188ee6e06")
-		(property "Reference" "R221"
-			(at 91.44 224.536 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "1 kΩ"
-			(at 91.694 227.838 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 91.44 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 91.44 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0efc59dc-8f6e-44a1-9ba8-3bfc10416f06")
-		)
-		(pin "1"
-			(uuid "c1794ba8-964d-4c13-9337-dbec8ceecf5e")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R221")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 74.93 25.4 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9615e6fc-85b6-4f6a-95c4-a57a5f4af807")
 		(property "Reference" "#PWR01"
-			(at 81.28 25.4 0)
+			(at 69.85 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10750,18 +11380,18 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 78.74 25.4001 90)
+			(at 66.548 24.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 25.4 0)
+			(at 69.85 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10772,7 +11402,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 25.4 0)
+			(at 69.85 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10783,7 +11413,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 74.93 25.4 0)
+			(at 69.85 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10806,170 +11436,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 78.74 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9924f6b1-771c-4fff-bcf5-ccb6d78f6953")
-		(property "Reference" "C208"
-			(at 73.152 76.454 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 75.946 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ccaf6e83-b635-4165-90f3-c2aee6b72343")
-		)
-		(pin "2"
-			(uuid "e96a66ac-215e-4440-809d-1a33d1c69250")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C208")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 60.96 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a634cfb-b9a0-4dca-8af9-2e58b4bf5014")
-		(property "Reference" "C206"
-			(at 73.152 58.674 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 58.166 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8618fbe5-193b-468e-847e-bcd48ce722f2")
-		)
-		(pin "2"
-			(uuid "315d8c39-e0ae-491d-8df4-acdcb179c6ce")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C206")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
-		(at 63.5 87.63 90)
+		(at 63.5 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10977,9 +11445,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9aa3f3f6-dcc1-4de5-80a3-feffdf167f26")
-		(property "Reference" "R208"
-			(at 63.246 86.106 90)
+		(uuid "98bfca8d-057b-4584-9abe-ffbabcb2fded")
+		(property "Reference" "R215"
+			(at 63.5 145.796 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10989,7 +11457,7 @@
 			)
 		)
 		(property "Value" "4,99 kΩ"
-			(at 63.754 89.408 90)
+			(at 63.754 149.098 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10999,7 +11467,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 87.63 0)
+			(at 63.5 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11010,7 +11478,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 87.63 0)
+			(at 63.5 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11021,7 +11489,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 63.5 87.63 0)
+			(at 63.5 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11032,15 +11500,255 @@
 			)
 		)
 		(pin "2"
-			(uuid "4ec8ebe2-3897-4d45-9f36-1ae893a6d266")
+			(uuid "793a21e5-a0fd-4d36-bbc6-db608e877f77")
 		)
 		(pin "1"
-			(uuid "01bb2d19-8836-4373-8af8-f286cf4f1831")
+			(uuid "ad912e72-9980-4000-ae9c-03f2b6012cc0")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R208")
+					(reference "R215")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 81.28 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9da65041-eb40-4515-b682-6b3ef29710c4")
+		(property "Reference" "#PWR027"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 83.312 61.976 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 81.28 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a8a0153-f1f7-45da-ab5f-88a3f5a62f82")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 77.47 24.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9eba7260-7ad8-478d-927e-d3c0b39c24d1")
+		(property "Reference" "C203"
+			(at 75.184 22.098 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 75.184 26.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 77.47 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 77.47 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f02b9a1-efa2-4a54-84a9-68a7d50cbfc2")
+		)
+		(pin "2"
+			(uuid "0c32acf5-5083-43ca-8eed-09e3e6fd791d")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 69.85 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9fb39771-818d-47c7-a445-bbff73264dab")
+		(property "Reference" "C208"
+			(at 67.818 69.596 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 71.374 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 69.85 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2143a677-5063-4f35-bb44-a5aa1b31a98d")
+		)
+		(pin "2"
+			(uuid "61358198-145c-4b25-8ffe-619021641b08")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C208")
 					(unit 1)
 				)
 			)
@@ -11347,6 +12055,84 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
+		(at 69.85 135.89 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a200bcfd-6cf4-465e-9c80-07792597b0d2")
+		(property "Reference" "#PWR07"
+			(at 69.85 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 66.802 135.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 69.85 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd4b100b-481d-40e7-aa71-9464935dadc6")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
 		(at 372.11 57.15 90)
 		(unit 1)
 		(body_style 1)
@@ -11426,7 +12212,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 254.508 178.816 180)
+		(at 63.5 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11434,9 +12220,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a77e2800-ab2a-4a89-8922-10b5c53276f0")
-		(property "Reference" "R220"
-			(at 252.984 178.816 90)
+		(uuid "ab672908-e532-4817-b2ee-78f8f3d7e62f")
+		(property "Reference" "R204"
+			(at 63.246 49.276 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11445,8 +12231,8 @@
 				)
 			)
 		)
-		(property "Value" "2M"
-			(at 256.286 178.562 90)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 52.578 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11456,7 +12242,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 254.508 178.816 0)
+			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11467,7 +12253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254.508 178.816 0)
+			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11478,7 +12264,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 254.508 178.816 0)
+			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11489,94 +12275,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "cc3c2b55-ecf1-4b18-b392-624c9a82a036")
+			(uuid "0dc031eb-e6a9-4284-895d-6d8cb02e012a")
 		)
 		(pin "1"
-			(uuid "cf346989-cc52-4d1a-a8de-a9bc521e2d2c")
+			(uuid "1b5337d5-23a7-47b6-9c01-cff72604eba0")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R220")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 74.93 63.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a843561c-e7f2-489f-a165-61bc5a8473d4")
-		(property "Reference" "#PWR03"
-			(at 81.28 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 78.74 63.5001 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 74.93 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f716b1a-24df-4951-82ac-edf9bb806d10")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR03")
+					(reference "R204")
 					(unit 1)
 				)
 			)
@@ -11584,7 +12291,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 71.12 119.38 180)
+		(at 76.2 78.74 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11592,9 +12299,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "abf8e6e0-cf60-4116-9988-f3d246725956")
-		(property "Reference" "C211"
-			(at 73.914 117.856 90)
+		(uuid "ae4d8cec-b7b7-4f1f-806e-9e3c3bf1338c")
+		(property "Reference" "C212"
+			(at 73.914 76.708 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11604,8 +12311,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
-			(at 68.58 118.1038 90)
+		(property "Value" "470pF C0G"
+			(at 73.914 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11616,7 +12323,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 119.38 0)
+			(at 76.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11627,7 +12334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 119.38 0)
+			(at 76.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11638,7 +12345,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 119.38 0)
+			(at 76.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11649,15 +12356,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "646a93c3-025a-4097-bc92-8e78c6e45bc9")
+			(uuid "d67b74fd-f34d-4141-9cc1-1d2b24fe11c0")
 		)
 		(pin "2"
-			(uuid "2faee387-8765-4dda-a068-21a277f501c7")
+			(uuid "3737ff77-c027-4f5f-bdf1-cf4c7655b9b3")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C211")
+					(reference "C212")
 					(unit 1)
 				)
 			)
@@ -11811,7 +12518,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 76.2 44.45 90)
+		(at 78.74 151.13 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11819,10 +12526,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1865a23-d8e2-4828-98d1-c274d1700024")
-		(property "Reference" "#PWR02"
-			(at 82.55 44.45 0)
+		(uuid "afebfa09-9d6f-4c03-b9e3-94ca6073460c")
+		(property "Reference" "#PWR032"
+			(at 85.09 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11833,18 +12539,18 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 80.01 44.4501 90)
+			(at 81.026 151.638 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 44.45 0)
+			(at 78.74 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11855,7 +12561,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 44.45 0)
+			(at 78.74 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11866,7 +12572,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 76.2 44.45 0)
+			(at 78.74 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11877,20 +12583,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "9eafc4a1-0ddd-45d9-b43b-22568ab83189")
+			(uuid "13bfa90d-6bc8-4038-b179-258a50c1df95")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR02")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 38.1 90)
+		(lib_id "Device:C_Small")
+		(at 90.17 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11898,29 +12604,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b2d3d98b-7d1e-430d-8e0c-8d6eebce0871")
-		(property "Reference" "R203"
-			(at 63.5 36.576 90)
+		(uuid "b051f3ec-bdc8-4cec-9dc4-4676bfeaa385")
+		(property "Reference" "C210"
+			(at 92.964 79.756 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 39.878 90)
+		(property "Value" "4.7nF C0G"
+			(at 87.63 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 38.1 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11931,7 +12639,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 38.1 0)
+			(at 90.17 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 90.17 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02bbeb87-4ba5-49d1-a707-7edb773d9154")
+		)
+		(pin "2"
+			(uuid "bada5065-26b6-4eee-b252-627d478e9d80")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b31bb055-818e-4840-9cab-d0c63a229aee")
+		(property "Reference" "R206"
+			(at 63.246 68.326 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 71.628 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11942,7 +12729,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 63.5 38.1 0)
+			(at 63.5 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11953,23 +12740,23 @@
 			)
 		)
 		(pin "2"
-			(uuid "85b5771b-92ea-4afe-801a-9c899436cfc4")
+			(uuid "a4d542d2-5e3d-4f9e-a3e0-a62d08fde746")
 		)
 		(pin "1"
-			(uuid "cf4df917-284f-47ae-aba0-c6eacd019c2c")
+			(uuid "89ef6a98-fffc-4af3-83a0-8a5b2bdfaa13")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R203")
+					(reference "R206")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 74.93 81.28 90)
+		(lib_id "Device:C_Small")
+		(at 90.17 116.84 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11977,32 +12764,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b67611ef-41bf-4b49-852f-7b82ec55f32a")
-		(property "Reference" "#PWR04"
-			(at 81.28 81.28 0)
-			(hide yes)
+		(uuid "b63de749-844b-4a4d-a0c6-ed4c28cbd40e")
+		(property "Reference" "C216"
+			(at 92.964 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GNDA"
-			(at 78.74 81.2801 90)
+		(property "Value" "4.7nF C0G"
+			(at 87.63 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 74.93 81.28 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12013,7 +12799,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 81.28 0)
+			(at 90.17 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12023,8 +12809,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 74.93 81.28 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 90.17 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12035,12 +12821,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "0309677b-ea56-4b11-9f43-51ab33a7b93e")
+			(uuid "1e09717d-0fae-4d9c-8550-2e1e11d42848")
+		)
+		(pin "2"
+			(uuid "a4b8a5e5-6d84-4c0a-a612-af5071a070a9")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR04")
+					(reference "C216")
 					(unit 1)
 				)
 			)
@@ -12204,6 +12993,165 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 90.17 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bdfd5092-4b9a-4b16-be8b-2b968aaf18a0")
+		(property "Reference" "C204"
+			(at 92.964 44.196 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7nF C0G"
+			(at 88.138 42.164 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 90.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b742b93-89c8-4098-9805-f8966ab0835f")
+		)
+		(pin "2"
+			(uuid "b1579109-0148-4a76-93c3-a7f7a536c2df")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 69.85 153.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c65da150-d673-4b48-bab1-f6d024d616fa")
+		(property "Reference" "#PWR08"
+			(at 69.85 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 66.802 153.162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 69.85 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8bb8b19f-7a47-4014-9768-99ff8f565e63")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDA")
 		(at 372.11 81.28 90)
 		(unit 1)
@@ -12284,7 +13232,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 74.93 135.89 90)
+		(at 73.66 208.28 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12293,9 +13241,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c7f0fb49-f2a8-4f2a-b71d-5cd3e39c6e9c")
-		(property "Reference" "#PWR07"
-			(at 81.28 135.89 0)
+		(uuid "ca272f41-7dac-468b-80b8-a4faaa1b6b73")
+		(property "Reference" "#PWR019"
+			(at 67.31 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12306,7 +13254,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 78.74 135.8901 90)
+			(at 69.85 208.2799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12317,7 +13265,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 135.89 0)
+			(at 73.66 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12328,7 +13276,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 135.89 0)
+			(at 73.66 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12339,7 +13287,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 74.93 135.89 0)
+			(at 73.66 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12350,91 +13298,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b2681673-9606-4fcd-b8fd-3d569200859d")
+			(uuid "707b7fcd-ccbb-4eaf-a0c5-4d54c0346f4c")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 129.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cc8a9de3-6521-417f-9cbd-b1a8fa7836a8")
-		(property "Reference" "R213"
-			(at 63.5 128.016 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 131.318 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "44897e47-5ca8-48a2-90ab-6fa4e8616e76")
-		)
-		(pin "1"
-			(uuid "e26eec13-5a3f-49b6-a8a4-95df84f7cfe2")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R213")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -12451,7 +13320,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccf1c7c6-e646-4860-8872-b784c8bc157a")
-		(property "Reference" "C218"
+		(property "Reference" "C227"
 			(at 242.316 99.822 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12515,88 +13384,7 @@
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C218")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 83.82 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ce27333e-6936-426f-9671-1244b5f5bc06")
-		(property "Reference" "C207"
-			(at 73.914 82.296 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 82.5438 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "caafc564-4512-445e-931d-eb9b86ca29dd")
-		)
-		(pin "2"
-			(uuid "39576a13-29ee-4fc1-8934-f0fd09e2e4b6")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C207")
+					(reference "C227")
 					(unit 1)
 				)
 			)
@@ -12729,7 +13517,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 71.12 133.35 180)
+		(at 90.17 135.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12737,9 +13525,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d2280a18-10d0-4db8-bf8f-7e28d9f6d467")
-		(property "Reference" "C214"
-			(at 73.152 131.064 90)
+		(uuid "d10926a8-1aa8-405d-b0b1-74be779cab44")
+		(property "Reference" "C219"
+			(at 92.964 134.366 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12749,8 +13537,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
-			(at 68.58 130.556 90)
+		(property "Value" "4.7nF C0G"
+			(at 87.63 132.334 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12760,8 +13548,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 133.35 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 90.17 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12772,7 +13560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 133.35 0)
+			(at 90.17 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12783,7 +13571,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 133.35 0)
+			(at 90.17 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12794,175 +13582,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9ff88cc7-f090-4b68-872c-6292934da578")
+			(uuid "46fd2e3f-54e4-4993-b13a-e0e9669193e9")
 		)
 		(pin "2"
-			(uuid "ff205aca-31e7-42cd-b530-e6816110e198")
+			(uuid "0af166cc-c419-4ad8-b16d-40fc8f75dd31")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C214")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 156.21 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d8689df6-4772-4d7a-a4e5-a9b361c61d99")
-		(property "Reference" "C215"
-			(at 73.914 154.686 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 154.9338 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a2098367-25f5-4059-b625-ae2fa49d81bd")
-		)
-		(pin "2"
-			(uuid "84665440-a276-49ef-a339-e3594f10701b")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C215")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 147.32 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "da57f717-a390-4cb1-8874-13f3911aa5ae")
-		(property "Reference" "R215"
-			(at 63.5 145.796 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 149.098 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7514024d-88db-46bb-81d4-884ec56414dd")
-		)
-		(pin "1"
-			(uuid "55596d02-b524-44b5-b3de-3be62b411dcd")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R215")
+					(reference "C219")
 					(unit 1)
 				)
 			)
@@ -12970,7 +13598,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 237.998 191.516 0)
+		(at 223.52 168.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12979,9 +13607,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dc1e8412-fd28-4ab2-acc7-76ef910980b1")
-		(property "Reference" "#PWR019"
-			(at 237.998 197.866 0)
+		(uuid "d7d22e91-2b49-4d5f-a16a-848f832c15c5")
+		(property "Reference" "#PWR018"
+			(at 229.87 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12992,7 +13620,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 237.9981 195.326 90)
+			(at 227.33 168.9099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13003,7 +13631,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.998 191.516 0)
+			(at 223.52 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13014,7 +13642,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.998 191.516 0)
+			(at 223.52 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13025,7 +13653,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 237.998 191.516 0)
+			(at 223.52 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13036,12 +13664,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a020b5d-cd31-4167-aab3-8b34001568a2")
+			(uuid "582a9f54-7e3b-48ad-8527-b8ae8162f160")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR019")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -13206,245 +13834,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 237.998 141.986 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e0b757d0-3af0-458b-89ac-8595af8961b0")
-		(property "Reference" "#PWR018"
-			(at 237.998 135.636 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 237.9979 138.176 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 237.998 141.986 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 237.998 141.986 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 237.998 141.986 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c666ee6-9982-43d2-89a7-6d792f468177")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 41.91 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1c64908-b650-41f4-a7c0-d703a89f0328")
-		(property "Reference" "C204"
-			(at 73.152 39.624 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4,7 nF"
-			(at 68.58 39.116 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b89174b2-610c-467d-a923-8279aa033621")
-		)
-		(pin "2"
-			(uuid "c97432f1-b4df-46ea-87a8-15a42fb2398c")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 63.5 105.41 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e216cca9-4879-4485-8d8b-e3e4c508fd60")
-		(property "Reference" "R210"
-			(at 63.246 103.886 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "4,99 kΩ"
-			(at 63.754 107.188 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 63.5 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 63.5 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f28ae42a-13e4-4568-b094-9091097384fa")
-		)
-		(pin "1"
-			(uuid "5733dcc3-1df2-4916-ad1e-e87cd544da66")
-		)
-		(instances
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "R210")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Jumper:Jumper_3_Open")
 		(at 212.09 85.09 90)
 		(unit 1)
@@ -13552,6 +13941,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 63.5 38.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb9b3423-7da7-41e6-9f26-6573722cc671")
+		(property "Reference" "R203"
+			(at 63.5 36.576 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4,99 kΩ"
+			(at 63.754 39.878 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 63.5 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "772c7fc0-65dc-4efb-92d0-09b18bd97b30")
+		)
+		(pin "1"
+			(uuid "23fef52f-5458-46ac-b498-258694dcb224")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "R203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDA")
 		(at 372.11 106.68 90)
 		(unit 1)
@@ -13625,6 +14093,87 @@
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 69.85 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eff9bcfc-d5e9-48df-82ae-3bb4ebb6246b")
+		(property "Reference" "C220"
+			(at 67.818 141.986 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 70.866 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 69.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04088bbb-8db6-4e93-9dd7-96f138b64318")
+		)
+		(pin "2"
+			(uuid "804233bb-cb38-4670-886a-336e5edcb8b9")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C220")
 					(unit 1)
 				)
 			)
@@ -13756,8 +14305,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 71.12 101.6 180)
+		(lib_id "power:GNDA")
+		(at 69.85 44.45 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13765,31 +14314,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f760c004-ec1d-4ff8-a7f1-5859ccb54e77")
-		(property "Reference" "C209"
-			(at 73.914 100.076 90)
+		(uuid "f136ebdc-ee52-46f5-ad87-8afdbd7588ee")
+		(property "Reference" "#PWR02"
+			(at 69.85 38.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
-			(at 68.58 100.3238 90)
+		(property "Value" "GNDA"
+			(at 71.374 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 0.762 0.762)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 101.6 0)
+		(property "Footprint" ""
+			(at 69.85 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13800,7 +14349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 101.6 0)
+			(at 69.85 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13810,8 +14359,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 71.12 101.6 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 69.85 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13822,15 +14371,90 @@
 			)
 		)
 		(pin "1"
-			(uuid "c85b1eb4-888e-4dd5-90b5-01bc751a7a18")
-		)
-		(pin "2"
-			(uuid "afc9ba25-16f0-46e4-b387-222ab3eba0b0")
+			(uuid "9d37d4cf-4652-49c4-a380-b3e9128238c2")
 		)
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C209")
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 80.01 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb22eb99-8c2e-4751-9767-b5432a7cba90")
+		(property "Reference" "#PWR026"
+			(at 86.36 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 81.534 42.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 80.01 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4640586f-b796-43ee-bf67-06e5b050792a")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -13917,6 +14541,87 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
+		(at 69.85 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fde9242b-b37b-4838-81ef-1935ecea17c7")
+		(property "Reference" "C211"
+			(at 67.818 87.376 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470pF C0G"
+			(at 71.374 86.614 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 69.85 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3b05016-1a64-4d9d-9284-066928634114")
+		)
+		(pin "2"
+			(uuid "1eb264a0-bd9a-4c5d-9935-51347c93ebfd")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
+					(reference "C211")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
 		(at 36.83 210.82 180)
 		(unit 1)
 		(body_style 1)
@@ -13926,7 +14631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff7d7d9b-7b04-4bb9-aaba-9bade7b7622b")
-		(property "Reference" "C217"
+		(property "Reference" "C225"
 			(at 39.624 209.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13937,7 +14642,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4,7 nF"
+		(property "Value" "1nF C0G"
 			(at 34.29 209.5438 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13990,7 +14695,7 @@
 		(instances
 			(project "EEG-PCB"
 				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/ce452689-da01-4aba-b737-5c99a8e698ad"
-					(reference "C217")
+					(reference "C225")
 					(unit 1)
 				)
 			)
@@ -13998,28 +14703,10 @@
 	)
 	(group ""
 		(uuid "3acbdb35-8925-4dff-b0eb-50fb9f2ed380")
-		(members "0b551337-ee23-417b-9d86-a6e4b8daf703" "0bfe60c8-6bed-4f1d-900f-0523de880567"
-			"12074c38-aff9-4d77-aaf3-835dbfc55eed" "121db189-1ab2-4115-a7ee-8a43ca98f4ff"
-			"1b370dcd-90c5-419e-adce-d1de54859b49" "20f4e9e7-2626-440b-a101-5bc5a192c2d1"
-			"227875f3-203f-4bc2-9eaa-59c02d59f8aa" "2cdfd240-8fee-4ba8-b80a-b729b8af4cce"
-			"30999cd3-1a08-4143-b6ee-e921dbb58246" "3f312e44-9426-4047-913e-613c5d188096"
+		(members "0bfe60c8-6bed-4f1d-900f-0523de880567" "2fe2173f-6b19-47b7-aca2-6829de1bf4dc"
 			"4950436e-53e5-4735-8c5f-a59ca63f35d8" "5742378b-3e7c-4597-8bab-67be62d7c627"
-			"57e0f2a0-f382-4bec-bb13-17e72f3f0e05" "5d870544-b03d-4082-9cb5-c3766ec4f262"
-			"6cae5173-8d96-4aad-8d4e-13b4df00a98c" "70530c0e-aee4-43ab-8202-51291aaf1204"
-			"75e1a577-19f9-45eb-b78b-f092c76dd601" "7c15fbd0-a83a-4c05-a8d5-0c4407f45933"
-			"8038fff0-2af1-46f4-b4ad-df106e8dcada" "846edfbc-c9a8-440c-bd77-a2d6f3b65795"
-			"84bbabb9-5aeb-4262-a1e6-00bb39320bd9" "945ae890-2478-4f5a-a64c-a59279f04960"
-			"a6729d99-93c3-42d7-b96f-ef5bd560581c" "a77e2800-ab2a-4a89-8922-10b5c53276f0"
-			"a8a77788-6117-4bbb-8835-bf68d0fcd700" "b0e1e6c8-471f-408c-9bad-6bbcd3f9b39a"
-			"bb5ef176-f23f-4509-a08d-5df7b05feeb2" "bc273e15-6043-4373-84e2-9367c8770957"
-			"c7ea73fb-1474-49d0-8e18-2e445470e8ea" "d1201749-6ddb-4b41-8393-c8b5389c38d0"
-			"d3f86ec7-17a1-478f-88ea-7505c1c4a835" "d519bbaa-4d46-45e2-b437-520020c950bc"
-			"d5f3746d-0402-4e3e-9057-3fb9a04f6161" "d81c6e06-392d-4b67-a012-89173db9c1d7"
-			"dc1e8412-fd28-4ab2-acc7-76ef910980b1" "e0b757d0-3af0-458b-89ac-8595af8961b0"
-			"e7077b6e-55c4-4e74-858e-1e69afc1cb7f" "e84b2ee4-c811-4c77-901f-82ccd7121967"
-			"ee01b27f-4de3-4bcf-9971-57214fca3d33" "efb80e2f-3a1f-4c79-82e2-62b0a92bc4b6"
-			"efc87987-5f32-408e-909f-b96c7ae1b9d4" "f614e691-2a85-4e2b-829b-926dc08837f6"
-			"f999d7f6-a390-405e-9426-9951944e0cbc"
+			"5d870544-b03d-4082-9cb5-c3766ec4f262" "bc273e15-6043-4373-84e2-9367c8770957"
+			"d1201749-6ddb-4b41-8393-c8b5389c38d0" "d5f3746d-0402-4e3e-9057-3fb9a04f6161"
 		)
 	)
 	(group ""
@@ -14043,10 +14730,6 @@
 	(group ""
 		(uuid "a9f24141-42da-4a2b-8abf-b08ec1a9de1f")
 		(members "265f9dc2-a368-4743-8e1a-2d2915cc25a7" "7293c517-bc7f-486a-8e27-bd5f64a51263")
-	)
-	(group ""
-		(uuid "b55037f2-f400-4bbf-b8fb-0faf7e71cbe5")
-		(members "2cdc52e5-6ff1-44bc-9c88-11546ed9e5b5" "7ebd39b1-9443-4382-b85b-8621c51cdabd")
 	)
 	(group ""
 		(uuid "d5ef7b6c-5345-47da-afc4-9ec41b195e29")

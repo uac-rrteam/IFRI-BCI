@@ -5,214 +5,6 @@
 	(uuid "bf21cc76-996d-4246-9b4f-d6fd669cd2a9")
 	(paper "A2")
 	(lib_symbols
-		(symbol "Power_Management:MIC94093YC6"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MIC94093YC6"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-				(at 0 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC94090-1-2-3-4-5-High-Side-Load-Switches-for-Consumer-Applications-DS20006706.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "High Side Load Switches for Consumer Applications, 1.7..5.5V, 1.2A, 130mΩ, 790 µs Soft-Start, Load Discharge, SC-70-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "load-switch Microchip D7D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*SC?70*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MIC94093YC6_0_1"
-				(rectangle
-					(start -5.08 5.08)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "MIC94093YC6_1_1"
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Battery_Management:MCP73831-2-OT"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3023,6 +2815,214 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Management:MIC94093YC6"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MIC94093YC6"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC94090-1-2-3-4-5-High-Side-Load-Switches-for-Consumer-Applications-DS20006706.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "High Side Load Switches for Consumer Applications, 1.7..5.5V, 1.2A, 130mΩ, 790 µs Soft-Start, Load Discharge, SC-70-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "load-switch Microchip D7D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SC?70*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MIC94093YC6_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MIC94093YC6_1_1"
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -5545,10 +5545,22 @@
 		(uuid "0580f324-449f-449c-a340-0349f0905b30")
 	)
 	(junction
+		(at 350.52 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09d4e280-2e68-4269-9884-b2b2ecf5691e")
+	)
+	(junction
 		(at 78.74 264.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a6af4ec-b42b-424f-b062-84e3de3d929c")
+	)
+	(junction
+		(at 426.72 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c3e9e6d-21e6-4e68-a0aa-3bcd09794ec4")
 	)
 	(junction
 		(at 80.01 44.45)
@@ -5563,6 +5575,12 @@
 		(uuid "1561c108-2d95-472b-abb4-d94ca038f442")
 	)
 	(junction
+		(at 401.32 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ee6105f-5e37-4be4-a6c0-fa3cf4f5434b")
+	)
+	(junction
 		(at 424.18 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5573,6 +5591,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3fb9739e-8903-41f8-bb5f-5b0c4ab32bd3")
+	)
+	(junction
+		(at 373.38 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "440b44db-59f8-4480-a37f-f98b2827269b")
 	)
 	(junction
 		(at 88.9 243.84)
@@ -5603,6 +5627,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73fe47e4-1097-4f12-a20d-14cc2e5e059b")
+	)
+	(junction
+		(at 322.58 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74baef0c-ff65-46ab-b9a2-43f4b7c965d4")
 	)
 	(junction
 		(at 441.96 66.04)
@@ -5639,6 +5669,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88222a8d-cd14-43c2-99a8-9f3966c5e0f3")
+	)
+	(junction
+		(at 322.58 217.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8dc13363-ee74-4205-a711-4002f7dfff78")
+	)
+	(junction
+		(at 363.22 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "918390cd-5cd6-4f70-8ee9-77999eb5d2c2")
+	)
+	(junction
+		(at 52.07 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f330fc3-5108-4536-9b01-2f7ada064001")
 	)
 	(junction
 		(at 107.95 44.45)
@@ -5785,12 +5833,26 @@
 		(uuid "f117ebb3-fbc6-444b-96a2-251bfa9b52e2")
 	)
 	(no_connect
+		(at 378.46 105.41)
+		(uuid "304be53d-0221-4d6d-ab51-6615cf81d7b8")
+	)
+	(no_connect
 		(at 67.31 83.82)
 		(uuid "3fc0adfe-f64c-4b5b-aa69-488772808926")
 	)
 	(no_connect
 		(at 67.31 81.28)
 		(uuid "722a294e-0e06-46ce-a662-80f681e49e30")
+	)
+	(wire
+		(pts
+			(xy 441.96 116.84) (xy 447.04 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01030f67-e324-4055-ac6e-722e84a010b2")
 	)
 	(wire
 		(pts
@@ -5894,6 +5956,16 @@
 	)
 	(wire
 		(pts
+			(xy 434.34 127) (xy 434.34 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1326ca42-13c3-4699-97a1-f2de595c8ad6")
+	)
+	(wire
+		(pts
 			(xy 44.45 165.1) (xy 59.69 165.1)
 		)
 		(stroke
@@ -5974,6 +6046,16 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 100.33) (xy 383.54 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f779f6e-849b-49c1-abc2-6e46e3726cea")
+	)
+	(wire
+		(pts
 			(xy 78.74 63.5) (xy 74.93 63.5)
 		)
 		(stroke
@@ -5981,6 +6063,16 @@
 			(type default)
 		)
 		(uuid "1f7c8713-3fd2-4d35-bd7d-56becf29170b")
+	)
+	(wire
+		(pts
+			(xy 373.38 87.63) (xy 373.38 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bbae81-cc4b-4b79-8b81-9883d1056efe")
 	)
 	(wire
 		(pts
@@ -6054,6 +6146,26 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 90.17) (xy 370.84 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b0643dd-2a8f-442e-8885-e808c9806df2")
+	)
+	(wire
+		(pts
+			(xy 370.84 87.63) (xy 373.38 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b0c67ec-0366-48a0-a87b-0eacc7cb9ae1")
+	)
+	(wire
+		(pts
 			(xy 71.12 71.12) (xy 71.12 73.66)
 		)
 		(stroke
@@ -6071,6 +6183,16 @@
 			(type default)
 		)
 		(uuid "32128d18-82d2-4819-9950-f4029291237b")
+	)
+	(wire
+		(pts
+			(xy 373.38 87.63) (xy 383.54 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32e3f43a-90bf-4453-b1b0-01510462f9c7")
 	)
 	(wire
 		(pts
@@ -6104,6 +6226,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 91.44) (xy 44.45 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d400f21-6717-419f-bcde-256ac5d14b03")
+	)
+	(wire
+		(pts
 			(xy 223.52 43.18) (xy 223.52 60.96)
 		)
 		(stroke
@@ -6111,6 +6243,26 @@
 			(type default)
 		)
 		(uuid "4da9c2c1-485f-4a4c-b5d8-0242c5079f8a")
+	)
+	(wire
+		(pts
+			(xy 401.32 114.3) (xy 401.32 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5f894c-b362-4a64-8251-a88f279f0422")
+	)
+	(wire
+		(pts
+			(xy 426.72 116.84) (xy 421.64 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e69c107-4de9-4b15-bcea-8217fa45eaa5")
 	)
 	(wire
 		(pts
@@ -6234,6 +6386,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 217.17) (xy 327.66 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63b37978-1f19-4205-be69-5831350b93bd")
+	)
+	(wire
+		(pts
 			(xy 429.26 87.63) (xy 417.83 87.63)
 		)
 		(stroke
@@ -6251,6 +6413,16 @@
 			(type default)
 		)
 		(uuid "6494cacc-f201-4fe3-90a1-0d00987866f8")
+	)
+	(wire
+		(pts
+			(xy 363.22 97.79) (xy 363.22 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "662aea63-aa4d-46cc-98ce-f1be6c98273b")
 	)
 	(wire
 		(pts
@@ -6274,6 +6446,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 90.17) (xy 370.84 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7066c012-ba44-469f-9d30-dec2df91bd78")
+	)
+	(wire
+		(pts
 			(xy 441.96 74.93) (xy 441.96 66.04)
 		)
 		(stroke
@@ -6291,6 +6473,16 @@
 			(type default)
 		)
 		(uuid "779cfe57-aca5-42fe-ac95-f3e3a35d3df1")
+	)
+	(wire
+		(pts
+			(xy 383.54 87.63) (xy 389.89 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7833a2b8-9222-4d6d-96ef-1f97587f4869")
 	)
 	(wire
 		(pts
@@ -6334,6 +6526,16 @@
 	)
 	(wire
 		(pts
+			(xy 313.69 168.91) (xy 322.58 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "816a6fce-2479-466d-9b23-46c33b8e9660")
+	)
+	(wire
+		(pts
 			(xy 88.9 243.84) (xy 86.36 243.84)
 		)
 		(stroke
@@ -6364,6 +6566,16 @@
 	)
 	(wire
 		(pts
+			(xy 401.32 132.08) (xy 401.32 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89b45380-9017-44a4-a857-4ed6fbe83877")
+	)
+	(wire
+		(pts
 			(xy 90.17 55.88) (xy 86.36 55.88)
 		)
 		(stroke
@@ -6391,6 +6603,16 @@
 			(type default)
 		)
 		(uuid "8bce4ae1-ea23-463e-8dd2-d5ea9812705d")
+	)
+	(wire
+		(pts
+			(xy 350.52 90.17) (xy 350.52 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bfdbec5-5bae-485d-b2d3-d37ec1312bc0")
 	)
 	(wire
 		(pts
@@ -6464,6 +6686,36 @@
 	)
 	(wire
 		(pts
+			(xy 401.32 121.92) (xy 401.32 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ed8694a-0924-489b-b0c6-5dcb6b3053cb")
+	)
+	(wire
+		(pts
+			(xy 350.52 90.17) (xy 358.14 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2c20925-db20-429b-8b54-d5558360c4f4")
+	)
+	(wire
+		(pts
+			(xy 363.22 102.87) (xy 368.3 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3bfd539-0738-4d45-bfb3-925cbb4300e3")
+	)
+	(wire
+		(pts
 			(xy 45.72 246.38) (xy 71.12 246.38)
 		)
 		(stroke
@@ -6471,6 +6723,16 @@
 			(type default)
 		)
 		(uuid "a3dab900-ab1b-43f3-bfef-fe7de0dff4c8")
+	)
+	(wire
+		(pts
+			(xy 313.69 217.17) (xy 322.58 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a77199cd-cd5a-45bb-9152-cd95b4256928")
 	)
 	(wire
 		(pts
@@ -7264,6 +7526,26 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 93.98) (xy 52.07 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7a339e8-65d0-4566-bf45-e9a54a02f661")
+	)
+	(wire
+		(pts
+			(xy 350.52 100.33) (xy 350.52 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba88a6b7-5c84-40a2-89d9-38026657dfa4")
+	)
+	(wire
+		(pts
 			(xy 78.74 172.72) (xy 78.74 175.26)
 		)
 		(stroke
@@ -7284,6 +7566,16 @@
 	)
 	(wire
 		(pts
+			(xy 401.32 124.46) (xy 393.7 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc661e68-ecfd-474e-b5ad-3ac5956b4b2d")
+	)
+	(wire
+		(pts
 			(xy 93.98 151.13) (xy 93.98 148.59)
 		)
 		(stroke
@@ -7301,6 +7593,16 @@
 			(type default)
 		)
 		(uuid "c2e61484-44b3-4700-9c38-ffe432a9bee4")
+	)
+	(wire
+		(pts
+			(xy 350.52 102.87) (xy 363.22 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4804b46-ff5d-477c-85f1-beb960db744b")
 	)
 	(wire
 		(pts
@@ -7454,6 +7756,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 168.91) (xy 327.66 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de7b579d-1e29-4005-b1f6-a3e43cc6001c")
+	)
+	(wire
+		(pts
 			(xy 45.72 243.84) (xy 71.12 243.84)
 		)
 		(stroke
@@ -7481,6 +7793,16 @@
 			(type default)
 		)
 		(uuid "e39f62a8-02de-4706-8e60-6de6f642724a")
+	)
+	(wire
+		(pts
+			(xy 426.72 116.84) (xy 426.72 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eef82f93-f094-4aa7-b2d9-6f1b6d3d77c1")
 	)
 	(wire
 		(pts
@@ -7564,6 +7886,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 90.17) (xy 350.52 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fee8387c-a127-49e1-812f-f50b42a53572")
+	)
+	(wire
+		(pts
 			(xy 336.55 72.39) (xy 336.55 74.93)
 		)
 		(stroke
@@ -7581,6 +7913,16 @@
 			(type default)
 		)
 		(uuid "ff525376-33ef-41d6-a812-ca17386ebc58")
+	)
+	(label "VBAT_CELL"
+		(at 223.52 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0111058f-ca2c-4f41-aa1b-fbc8b9016e35")
 	)
 	(label "V_SYS"
 		(at 38.1 165.1 180)
@@ -7602,6 +7944,16 @@
 		)
 		(uuid "0b095225-8940-429c-ac15-5d834be865b3")
 	)
+	(label "VBUS_SW"
+		(at 447.04 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1731852d-4b9d-4058-a431-fb44bc86bd87")
+	)
 	(label "VBUS_FILT"
 		(at 116.84 44.45 0)
 		(effects
@@ -7611,6 +7963,16 @@
 			(justify left bottom)
 		)
 		(uuid "1751db84-d195-4120-9123-c8e9cc672a4f")
+	)
+	(label "VBUS_FILT"
+		(at 421.64 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c9c0ed9-e847-4ddd-b018-ea5f20ed4e6f")
 	)
 	(label "VBUS_FILT"
 		(at 212.09 48.26 180)
@@ -7652,6 +8014,16 @@
 		)
 		(uuid "429a9db5-f780-4f1c-bd85-58bcea3416b4")
 	)
+	(label "VBUS_FILT"
+		(at 401.32 111.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56849ba1-a1b7-447e-a7df-a344022d76f9")
+	)
 	(label "V_SYS"
 		(at 35.56 243.84 0)
 		(effects
@@ -7671,6 +8043,16 @@
 			(justify left bottom)
 		)
 		(uuid "b1aab03c-4c56-47f4-94f9-5a42ece288b8")
+	)
+	(label "VBAT_CELL"
+		(at 341.63 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c27695b5-48aa-46e4-887c-38d4ad8b5915")
 	)
 	(label "V_SYS"
 		(at 52.07 175.26 270)
@@ -7836,6 +8218,29 @@
 			)
 		)
 	)
+	(global_label "VBAT"
+		(shape output)
+		(at 373.38 80.01 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "992f17c6-f14d-4c1d-89f8-7b19e386ab7e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 373.38 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "AVDD"
 		(shape output)
 		(at 307.34 252.73 0)
@@ -7881,6 +8286,29 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "VBUS_DET"
+		(shape output)
+		(at 393.7 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dc6d4a89-46fa-446e-87e6-ee324c90a6d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 393.7 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9024,6 +9452,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:AO3401A")
+		(at 363.22 92.71 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2df18067-48bd-480f-8457-97a825a7c868")
+		(property "Reference" "Q103"
+			(at 363.22 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 363.22 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 363.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+			(at 363.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Interrupteur de puissance batterie (commande SW101)"
+			(at 363.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3401A"
+			(at 363.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Alpha & Omega Semiconductor"
+			(at 363.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f246ba7c-7fb8-4f36-96fa-12d1155f01e6")
+		)
+		(pin "2"
+			(uuid "a9d6a589-2ca8-43dc-8821-0f38c0f6e590")
+		)
+		(pin "3"
+			(uuid "aaf6c1ca-3f67-4281-b582-3ed6ae298e02")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "Q103")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "Q103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 52.07 68.58 0)
 		(unit 1)
@@ -9290,6 +9829,115 @@
 			(project "alim"
 				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
 					(reference "U102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 401.32 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a00d538-4642-4fe3-a606-58bbea00caa2")
+		(property "Reference" "R115"
+			(at 398.78 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 398.78 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 401.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 401.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pont detection VBUS (haut)"
+			(at 401.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07100KL"
+			(at 401.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 401.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22ec4687-65e9-4163-b486-2ac70b3731cf")
+		)
+		(pin "2"
+			(uuid "f820c7f6-5b39-4203-889a-105be24e9b8c")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "R115")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -10590,6 +11238,89 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
+		(at 322.58 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6a38b356-4252-48c4-b104-0384a872c5c2")
+		(property "Reference" "#FLG0106"
+			(at 322.58 167.005 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 322.58 165.608 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 322.58 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e330468d-73b1-441f-9dd4-f42d9ac867ef")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#FLG0106")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#FLG0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
 		(at 59.69 193.04 0)
 		(unit 1)
 		(body_style 1)
@@ -11131,6 +11862,126 @@
 		)
 	)
 	(symbol
+		(lib_id "Power_Management:MIC94093YC6")
+		(at 434.34 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "886b6ceb-3d22-4648-a44a-21bfe5a93f86")
+		(property "Reference" "U106"
+			(at 434.34 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MIC94093YC6"
+			(at 447.04 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 434.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC94090-1-2-3-4-5-High-Side-Load-Switches-for-Consumer-Applications-DS20006706.pdf"
+			(at 434.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Interrupteur de charge 1,2 A, demarrage progressif 790 us, decharge de sortie : limite l appel de courant USB"
+			(at 434.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MIC94093YC6-TR"
+			(at 434.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 434.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bde5b344-62d0-4d3f-9e19-cdf49c7d19cd")
+		)
+		(pin "2"
+			(uuid "aabf769e-ec4d-4c29-b73a-0ec555529f77")
+		)
+		(pin "3"
+			(uuid "fc31088a-48be-4830-8b05-d42b66301e1b")
+		)
+		(pin "4"
+			(uuid "67fceacc-c544-4851-ad0a-adaa0cabccf5")
+		)
+		(pin "5"
+			(uuid "f258f073-8293-44e6-9625-27f21f0579f6")
+		)
+		(pin "6"
+			(uuid "bdf26b52-232f-4bce-b687-e2b3495f8caf")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "U106")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "U106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 100.33 250.19 0)
 		(unit 1)
@@ -11235,6 +12086,89 @@
 			(project "alim"
 				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
 					(reference "C110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 401.32 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "98092915-3bc5-4b36-84bf-27f55545b9db")
+		(property "Reference" "#PWR0130"
+			(at 401.32 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 401.32 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 401.32 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 401.32 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 401.32 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b898ac09-679a-4af2-9749-2079305459bd")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#PWR0130")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -11409,6 +12343,115 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 401.32 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9bab9678-f7e3-4725-87c9-6842b6e968e7")
+		(property "Reference" "R116"
+			(at 398.78 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "150k"
+			(at 398.78 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 401.32 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 401.32 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pont detection VBUS (bas)"
+			(at 401.32 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07150KL"
+			(at 401.32 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 401.32 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "308958ea-9639-4899-b76c-488435e963c4")
+		)
+		(pin "2"
+			(uuid "43f23a78-d04d-4f57-809c-500e1f3131ca")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "R116")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "R116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 107.95 44.45 180)
 		(unit 1)
@@ -11486,6 +12529,115 @@
 			(project "alim"
 				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
 					(reference "#FLG0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 350.52 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ec8c052-8d07-4352-8188-4f29286762f1")
+		(property "Reference" "R114"
+			(at 353.06 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 353.06 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 350.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Rappel grille Q103 vers la source (Q103 bloque si SW101 ouvert)"
+			(at 350.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07100KL"
+			(at 350.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 350.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f83b8fe-52ce-45c8-af06-c664af7bdab5")
+		)
+		(pin "2"
+			(uuid "f0835de4-5a41-4e6a-bd43-7570fae84e5a")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "R114")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -14805,6 +15957,172 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
+		(at 322.58 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c4e77e0b-5160-4452-a29a-b0652f2a71ad")
+		(property "Reference" "#FLG0107"
+			(at 322.58 215.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 322.58 213.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 322.58 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e436fad-564e-47b4-898b-9efedd4778fd")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#FLG0107")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#FLG0107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 383.54 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c69164d2-8081-4b5f-93d5-aafb81608e96")
+		(property "Reference" "#PWR0128"
+			(at 383.54 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 383.54 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 383.54 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 383.54 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50e53956-5f08-4ef5-8396-617c1c4c8a4a")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
 		(at 44.45 160.02 0)
 		(unit 1)
 		(body_style 1)
@@ -15022,6 +16340,89 @@
 			(project "alim"
 				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
 					(reference "U105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 434.34 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d6333775-bf2f-4c07-8ddb-ee26a596a51c")
+		(property "Reference" "#PWR0129"
+			(at 434.34 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 434.34 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 434.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 434.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 434.34 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "703b4f2d-9cbe-4a6d-8014-77f0f9bb3e78")
+		)
+		(instances
+			(project "EEG-PCB"
+				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#PWR0129")
+					(unit 1)
+				)
+			)
+			(project "alim"
+				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -15868,38 +17269,34 @@
 		(members "01001659-aaf6-4bb6-a351-2a0b063a04fc" "02cc1b82-97fe-4777-b208-84e894c7a8ca"
 			"052a56d9-4097-4774-b9a8-28cccdee426d" "0d9120c5-73d7-408d-91fc-c830f700234c"
 			"10683faa-aac3-41f8-8152-a7e6e0a8bc71" "11598e7e-3831-4aa8-b920-fea212be0d44"
-			"116a3bfe-5d03-4253-ba31-17808e058773" "1542983f-5043-4376-bd6f-7ed28d9a65e5"
-			"15e0ba90-c7f7-4187-832b-d0f9d7432dad" "162d6e75-1c98-48bf-ac0a-4a4f776fa71f"
-			"197a77de-dc00-42db-ae7c-6b508da12d20" "1c87ccdc-a994-445d-82d7-30b3c17d9f73"
-			"1e4f8e84-5bfe-47f6-b151-82917b4e8724" "21a4c68f-1b58-464d-89d3-ff7d8551fc7d"
-			"23cf4953-3e4d-49c9-9f39-b38e5676edb0" "2849acbb-1305-49e0-b07c-97f9cbb9f74b"
-			"2965010f-d73c-402d-9562-399dc20e66cb" "2a921117-4971-474f-afb8-fb8efb108911"
-			"32b7cead-b51f-401f-9bf8-b2e1815106a1" "34d4d600-f3f0-4fcc-a1cb-af3c4229bf12"
-			"38bd402e-2281-4686-9eb3-e951be35ee77" "39284047-7e2e-4bf4-be2e-1480220e232d"
+			"116a3bfe-5d03-4253-ba31-17808e058773" "15e0ba90-c7f7-4187-832b-d0f9d7432dad"
+			"162d6e75-1c98-48bf-ac0a-4a4f776fa71f" "197a77de-dc00-42db-ae7c-6b508da12d20"
+			"1c87ccdc-a994-445d-82d7-30b3c17d9f73" "1e4f8e84-5bfe-47f6-b151-82917b4e8724"
+			"21a4c68f-1b58-464d-89d3-ff7d8551fc7d" "23cf4953-3e4d-49c9-9f39-b38e5676edb0"
+			"2849acbb-1305-49e0-b07c-97f9cbb9f74b" "2965010f-d73c-402d-9562-399dc20e66cb"
+			"2a921117-4971-474f-afb8-fb8efb108911" "32b7cead-b51f-401f-9bf8-b2e1815106a1"
+			"34d4d600-f3f0-4fcc-a1cb-af3c4229bf12" "38bd402e-2281-4686-9eb3-e951be35ee77"
 			"3a6a890d-8568-499b-b520-ba82e28c4a07" "3d6823ae-4bfc-4f98-a380-46b4df1a464d"
-			"3f608841-d851-496e-bf21-d6cda40e2ea4" "461ecb2b-aa10-42cc-bb19-fe267be76565"
-			"4da9c2c1-485f-4a4c-b5d8-0242c5079f8a" "561c4b5b-ccca-4dca-8c0b-2e64fae1c04b"
-			"57ae9796-97a3-44d4-80f5-f4b04e0d1a2b" "5a3e19a9-ae72-44dc-a83d-8522da5b78a0"
-			"5b5755fc-ce11-45d1-8f98-b7a393f995db" "610fde8b-0c49-44fd-aa96-2be35fab3e6b"
-			"646f449b-b375-4895-a346-e89c5dd79df3" "647850d2-b5a5-48e1-939d-9fa9b1aeaf4a"
-			"6494cacc-f201-4fe3-90a1-0d00987866f8" "6b76e301-96da-42f5-9240-d0beb2772c33"
-			"6b94a5bc-b31b-482f-847e-38dae55c010d" "7159f8cd-5242-4e8f-8a33-8214fe9eb654"
-			"775fdf84-f392-4706-9bd5-50000af92fb8" "7f72a490-2cb8-45b6-a224-75df850ff7bc"
-			"7ff9d99f-5730-4be3-b12f-5c8553d3f651" "8602aa28-9dde-4e22-98d8-b0ba5a0952ba"
+			"3f608841-d851-496e-bf21-d6cda40e2ea4" "4da9c2c1-485f-4a4c-b5d8-0242c5079f8a"
+			"561c4b5b-ccca-4dca-8c0b-2e64fae1c04b" "57ae9796-97a3-44d4-80f5-f4b04e0d1a2b"
+			"5a3e19a9-ae72-44dc-a83d-8522da5b78a0" "5b5755fc-ce11-45d1-8f98-b7a393f995db"
+			"610fde8b-0c49-44fd-aa96-2be35fab3e6b" "646f449b-b375-4895-a346-e89c5dd79df3"
+			"647850d2-b5a5-48e1-939d-9fa9b1aeaf4a" "6494cacc-f201-4fe3-90a1-0d00987866f8"
+			"6b76e301-96da-42f5-9240-d0beb2772c33" "6b94a5bc-b31b-482f-847e-38dae55c010d"
+			"7159f8cd-5242-4e8f-8a33-8214fe9eb654" "775fdf84-f392-4706-9bd5-50000af92fb8"
+			"7f72a490-2cb8-45b6-a224-75df850ff7bc" "8602aa28-9dde-4e22-98d8-b0ba5a0952ba"
 			"874b7b0e-9fcc-42a7-ba7b-c1d467621c5c" "91bf9612-f5f3-4660-9831-3dbd4c431027"
 			"930b8ac9-1071-48b9-b9b1-3832aa72788a" "973cf801-116b-4820-a95d-7e7a79a1a6e8"
-			"9867aef1-1c86-4ada-b382-f863e97d5354" "a776a1fc-3fe4-4b38-8b17-69547193092c"
-			"aacff6b8-6fa7-46f8-a28e-0a597ca6b51d" "ab962c04-8096-44f4-b3e5-5c4ede400fb2"
-			"acecbae2-1d70-4461-b69f-be0be1b7414b" "b1aab03c-4c56-47f4-94f9-5a42ece288b8"
-			"b24ff614-4232-4abf-bc68-605f6d250675" "b4eb190e-7af0-422f-b5fc-f24acc2630b7"
-			"b7f56f25-20bd-4120-adfe-40812288e9f2" "bb668fd0-530c-4621-92c8-9ef68f69a40b"
-			"bf8fb0a1-eea9-4bea-96fc-808cd88bbea7" "c41a4001-554d-4d96-9c01-eeab845cc6d7"
+			"9867aef1-1c86-4ada-b382-f863e97d5354" "aacff6b8-6fa7-46f8-a28e-0a597ca6b51d"
+			"ab962c04-8096-44f4-b3e5-5c4ede400fb2" "acecbae2-1d70-4461-b69f-be0be1b7414b"
+			"b1aab03c-4c56-47f4-94f9-5a42ece288b8" "b24ff614-4232-4abf-bc68-605f6d250675"
+			"b4eb190e-7af0-422f-b5fc-f24acc2630b7" "b7f56f25-20bd-4120-adfe-40812288e9f2"
+			"bb668fd0-530c-4621-92c8-9ef68f69a40b" "bf8fb0a1-eea9-4bea-96fc-808cd88bbea7"
 			"c7676f31-2904-46c8-8215-5ac6f52351d7" "c8f5e7a4-337d-4151-bc2f-1d442c91af9d"
 			"cd976ca0-a8cd-4917-9116-93c95f9a31cc" "cea7b417-de64-43f1-adc7-a8ea81847302"
-			"d0d9453b-1c5d-417b-be3b-8a8d32ea8c77" "d0fd86ac-f348-412f-b1c9-75f678866ef3"
-			"d8b8e009-65e2-4185-9305-49951d44267b" "da45ba16-b332-4be4-924d-86f1547f63b4"
-			"dc4ccdc5-38a6-46e1-bcb7-f4461cb4dd1e" "dc6aebbd-a01d-48bd-9f7a-00e0c41eb64d"
-			"dd4d5616-2bd8-4b5a-8ce9-af2eb6fcf9d9" "efa38167-76ad-4616-ac56-5c843ce98555"
+			"d0fd86ac-f348-412f-b1c9-75f678866ef3" "d8b8e009-65e2-4185-9305-49951d44267b"
+			"da45ba16-b332-4be4-924d-86f1547f63b4" "dc4ccdc5-38a6-46e1-bcb7-f4461cb4dd1e"
+			"dc6aebbd-a01d-48bd-9f7a-00e0c41eb64d" "efa38167-76ad-4616-ac56-5c843ce98555"
 			"f117ebb3-fbc6-444b-96a2-251bfa9b52e2" "f1486a5d-418c-42ff-b84d-52c648ff7ac6"
 			"f8e46a75-7cf6-455f-ae51-7a640f1b8135" "f9503e48-47f6-4a97-bf44-cb21e9e31ff5"
 			"fa817153-422f-4f32-bac7-a7412fd72461" "ff1b81af-b57d-4575-97d6-b7115ba9b13b"
@@ -15923,17 +17320,16 @@
 			"b4000000-0000-4000-8000-000000000020" "b4000000-0000-4000-8000-000000000021"
 			"b4000000-0000-4000-8000-000000000022" "b4000000-0000-4000-8000-000000000023"
 			"b4000000-0000-4000-8000-000000000024" "b4000000-0000-4000-8000-000000000025"
-			"b4000000-0000-4000-8000-000000000026" "b4000000-0000-4000-8000-000000000027"
-			"b4000000-0000-4000-8000-000000000028" "b4000000-0000-4000-8000-000000000029"
-			"b4000000-0000-4000-8000-000000000030" "b4000000-0000-4000-8000-000000000031"
-			"b4000000-0000-4000-8000-000000000032" "b4000000-0000-4000-8000-000000000033"
-			"b4000000-0000-4000-8000-000000000034" "b4000000-0000-4000-8000-000000000035"
-			"b4000000-0000-4000-8000-000000000036" "b4000000-0000-4000-8000-000000000037"
-			"b4000000-0000-4000-8000-000000000038" "b4000000-0000-4000-8000-000000000039"
-			"b4000000-0000-4000-8000-000000000040" "b4000000-0000-4000-8000-000000000041"
-			"b4000000-0000-4000-8000-000000000042" "b4000000-0000-4000-8000-000000000043"
-			"b4000000-0000-4000-8000-000000000044" "b4000000-0000-4000-8000-000000000045"
-			"b4000000-0000-4000-8000-000000000046" "b4000000-0000-4000-8000-000000000047"
+			"b4000000-0000-4000-8000-000000000026" "b4000000-0000-4000-8000-000000000028"
+			"b4000000-0000-4000-8000-000000000029" "b4000000-0000-4000-8000-000000000030"
+			"b4000000-0000-4000-8000-000000000031" "b4000000-0000-4000-8000-000000000032"
+			"b4000000-0000-4000-8000-000000000033" "b4000000-0000-4000-8000-000000000034"
+			"b4000000-0000-4000-8000-000000000035" "b4000000-0000-4000-8000-000000000036"
+			"b4000000-0000-4000-8000-000000000037" "b4000000-0000-4000-8000-000000000038"
+			"b4000000-0000-4000-8000-000000000039" "b4000000-0000-4000-8000-000000000040"
+			"b4000000-0000-4000-8000-000000000041" "b4000000-0000-4000-8000-000000000042"
+			"b4000000-0000-4000-8000-000000000043" "b4000000-0000-4000-8000-000000000044"
+			"b4000000-0000-4000-8000-000000000045" "b4000000-0000-4000-8000-000000000047"
 			"b4000000-0000-4000-8000-000000000048" "b4000000-0000-4000-8000-000000000049"
 			"b4000000-0000-4000-8000-000000000050" "b4000000-0000-4000-8000-000000000051"
 			"b4000000-0000-4000-8000-000000000052" "b4000000-0000-4000-8000-000000000053"
@@ -15957,1410 +17353,10 @@
 			"d011d2e1-a2c8-4ee5-9d5f-898ef9f3e682" "d62d303d-d8ee-4304-b800-1abc36e7e5a8"
 		)
 	)
-	(label "VBAT_CELL"
-		(at 341.63 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c27695b5-48aa-46e4-887c-38d4ad8b5915")
-	)
-	(label "VBAT_CELL"
-		(at 223.52 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0111058f-ca2c-4f41-aa1b-fbc8b9016e35")
-	)
-	(symbol
-		(lib_id "Transistor_FET:AO3401A")
-		(at 363.22 92.71 90)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2df18067-48bd-480f-8457-97a825a7c868")
-		(property "Reference" "Q103"
-			(at 363.22 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AO3401A"
-			(at 363.22 85.09 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 363.22 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
-			(at 363.22 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Interrupteur de puissance batterie (commande SW101)"
-			(at 363.22 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AO3401A"
-			(at 363.22 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Alpha & Omega Semiconductor"
-			(at 363.22 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f246ba7c-7fb8-4f36-96fa-12d1155f01e6")
-		)
-		(pin "2"
-			(uuid "a9d6a589-2ca8-43dc-8821-0f38c0f6e590")
-		)
-		(pin "3"
-			(uuid "aaf6c1ca-3f67-4281-b582-3ed6ae298e02")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "Q103")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "Q103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 350.52 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ec8c052-8d07-4352-8188-4f29286762f1")
-		(property "Reference" "R114"
-			(at 353.06 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 353.06 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 350.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 350.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rappel grille Q103 vers la source (Q103 bloque si SW101 ouvert)"
-			(at 350.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-07100KL"
-			(at 350.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 350.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f83b8fe-52ce-45c8-af06-c664af7bdab5")
-		)
-		(pin "2"
-			(uuid "f0835de4-5a41-4e6a-bd43-7570fae84e5a")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "R114")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "R114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 383.54 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "c69164d2-8081-4b5f-93d5-aafb81608e96")
-		(property "Reference" "#PWR0128"
-			(at 383.54 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 383.54 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 383.54 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 383.54 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 383.54 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "50e53956-5f08-4ef5-8396-617c1c4c8a4a")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#PWR0128")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#PWR0128")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 346.71 90.17) (xy 350.52 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fee8387c-a127-49e1-812f-f50b42a53572")
-	)
-	(wire
-		(pts
-			(xy 350.52 90.17) (xy 358.14 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2c20925-db20-429b-8b54-d5558360c4f4")
-	)
-	(junction
-		(at 350.52 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "09d4e280-2e68-4269-9884-b2b2ecf5691e")
-	)
-	(wire
-		(pts
-			(xy 350.52 90.17) (xy 350.52 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bfdbec5-5bae-485d-b2d3-d37ec1312bc0")
-	)
-	(wire
-		(pts
-			(xy 350.52 100.33) (xy 350.52 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba88a6b7-5c84-40a2-89d9-38026657dfa4")
-	)
-	(wire
-		(pts
-			(xy 350.52 102.87) (xy 363.22 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4804b46-ff5d-477c-85f1-beb960db744b")
-	)
-	(wire
-		(pts
-			(xy 363.22 97.79) (xy 363.22 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "662aea63-aa4d-46cc-98ce-f1be6c98273b")
-	)
-	(wire
-		(pts
-			(xy 363.22 102.87) (xy 368.3 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3bfd539-0738-4d45-bfb3-925cbb4300e3")
-	)
-	(junction
-		(at 363.22 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "918390cd-5cd6-4f70-8ee9-77999eb5d2c2")
-	)
-	(wire
-		(pts
-			(xy 378.46 100.33) (xy 383.54 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f779f6e-849b-49c1-abc2-6e46e3726cea")
-	)
-	(no_connect
-		(at 378.46 105.41)
-		(uuid "304be53d-0221-4d6d-ab51-6615cf81d7b8")
-	)
-	(wire
-		(pts
-			(xy 368.3 90.17) (xy 370.84 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7066c012-ba44-469f-9d30-dec2df91bd78")
-	)
-	(wire
-		(pts
-			(xy 370.84 90.17) (xy 370.84 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b0643dd-2a8f-442e-8885-e808c9806df2")
-	)
-	(wire
-		(pts
-			(xy 370.84 87.63) (xy 373.38 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b0c67ec-0366-48a0-a87b-0eacc7cb9ae1")
-	)
-	(wire
-		(pts
-			(xy 373.38 87.63) (xy 383.54 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32e3f43a-90bf-4453-b1b0-01510462f9c7")
-	)
-	(wire
-		(pts
-			(xy 383.54 87.63) (xy 389.89 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7833a2b8-9222-4d6d-96ef-1f97587f4869")
-	)
-	(junction
-		(at 373.38 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "440b44db-59f8-4480-a37f-f98b2827269b")
-	)
-	(wire
-		(pts
-			(xy 373.38 87.63) (xy 373.38 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20bbae81-cc4b-4b79-8b81-9883d1056efe")
-	)
-	(global_label "VBAT"
-		(shape output)
-		(at 373.38 80.01 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "992f17c6-f14d-4c1d-89f8-7b19e386ab7e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 373.38 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Management:MIC94093YC6")
-		(at 434.34 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "886b6ceb-3d22-4648-a44a-21bfe5a93f86")
-		(property "Reference" "U106"
-			(at 434.34 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MIC94093YC6"
-			(at 447.04 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 434.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC94090-1-2-3-4-5-High-Side-Load-Switches-for-Consumer-Applications-DS20006706.pdf"
-			(at 434.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Interrupteur de charge 1,2 A, demarrage progressif 790 us, decharge de sortie : limite l appel de courant USB"
-			(at 434.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MIC94093YC6-TR"
-			(at 434.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Microchip"
-			(at 434.34 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bde5b344-62d0-4d3f-9e19-cdf49c7d19cd")
-		)
-		(pin "2"
-			(uuid "aabf769e-ec4d-4c29-b73a-0ec555529f77")
-		)
-		(pin "3"
-			(uuid "fc31088a-48be-4830-8b05-d42b66301e1b")
-		)
-		(pin "4"
-			(uuid "67fceacc-c544-4851-ad0a-adaa0cabccf5")
-		)
-		(pin "5"
-			(uuid "f258f073-8293-44e6-9625-27f21f0579f6")
-		)
-		(pin "6"
-			(uuid "bdf26b52-232f-4bce-b687-e2b3495f8caf")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "U106")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "U106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 434.34 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "d6333775-bf2f-4c07-8ddb-ee26a596a51c")
-		(property "Reference" "#PWR0129"
-			(at 434.34 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 434.34 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 434.34 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 434.34 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 434.34 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "703b4f2d-9cbe-4a6d-8014-77f0f9bb3e78")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#PWR0129")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#PWR0129")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 426.72 116.84) (xy 421.64 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e69c107-4de9-4b15-bcea-8217fa45eaa5")
-	)
-	(label "VBUS_FILT"
-		(at 421.64 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1c9c0ed9-e847-4ddd-b018-ea5f20ed4e6f")
-	)
-	(wire
-		(pts
-			(xy 426.72 116.84) (xy 426.72 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eef82f93-f094-4aa7-b2d9-6f1b6d3d77c1")
-	)
-	(junction
-		(at 426.72 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0c3e9e6d-21e6-4e68-a0aa-3bcd09794ec4")
-	)
-	(wire
-		(pts
-			(xy 441.96 116.84) (xy 447.04 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01030f67-e324-4055-ac6e-722e84a010b2")
-	)
-	(label "VBUS_SW"
-		(at 447.04 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1731852d-4b9d-4058-a431-fb44bc86bd87")
-	)
-	(wire
-		(pts
-			(xy 434.34 127) (xy 434.34 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1326ca42-13c3-4699-97a1-f2de595c8ad6")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 401.32 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3a00d538-4642-4fe3-a606-58bbea00caa2")
-		(property "Reference" "R115"
-			(at 398.78 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100k"
-			(at 398.78 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 401.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 401.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Pont detection VBUS (haut)"
-			(at 401.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-07100KL"
-			(at 401.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 401.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22ec4687-65e9-4163-b486-2ac70b3731cf")
-		)
-		(pin "2"
-			(uuid "f820c7f6-5b39-4203-889a-105be24e9b8c")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "R115")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "R115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 401.32 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9bab9678-f7e3-4725-87c9-6842b6e968e7")
-		(property "Reference" "R116"
-			(at 398.78 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "150k"
-			(at 398.78 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 401.32 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 401.32 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Pont detection VBUS (bas)"
-			(at 401.32 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-07150KL"
-			(at 401.32 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 401.32 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "308958ea-9639-4899-b76c-488435e963c4")
-		)
-		(pin "2"
-			(uuid "43f23a78-d04d-4f57-809c-500e1f3131ca")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "R116")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "R116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 401.32 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "98092915-3bc5-4b36-84bf-27f55545b9db")
-		(property "Reference" "#PWR0130"
-			(at 401.32 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 401.32 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 401.32 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 401.32 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 401.32 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b898ac09-679a-4af2-9749-2079305459bd")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#PWR0130")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#PWR0130")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 401.32 114.3) (xy 401.32 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e5f894c-b362-4a64-8251-a88f279f0422")
-	)
-	(label "VBUS_FILT"
-		(at 401.32 111.76 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "56849ba1-a1b7-447e-a7df-a344022d76f9")
-	)
-	(wire
-		(pts
-			(xy 401.32 121.92) (xy 401.32 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ed8694a-0924-489b-b0c6-5dcb6b3053cb")
-	)
-	(junction
-		(at 401.32 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1ee6105f-5e37-4be4-a6c0-fa3cf4f5434b")
-	)
-	(wire
-		(pts
-			(xy 401.32 124.46) (xy 393.7 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc661e68-ecfd-474e-b5ad-3ac5956b4b2d")
-	)
-	(global_label "VBUS_DET"
-		(shape output)
-		(at 393.7 124.46 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "dc6d4a89-46fa-446e-87e6-ee324c90a6d1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 393.7 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 401.32 132.08) (xy 401.32 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89b45380-9017-44a4-a857-4ed6fbe83877")
-	)
-	(wire
-		(pts
-			(xy 313.69 168.91) (xy 322.58 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "816a6fce-2479-466d-9b23-46c33b8e9660")
-	)
-	(wire
-		(pts
-			(xy 322.58 168.91) (xy 327.66 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de7b579d-1e29-4005-b1f6-a3e43cc6001c")
-	)
-	(junction
-		(at 322.58 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "74baef0c-ff65-46ab-b9a2-43f4b7c965d4")
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 322.58 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "6a38b356-4252-48c4-b104-0384a872c5c2")
-		(property "Reference" "#FLG0106"
-			(at 322.58 167.005 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 322.58 165.608 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 322.58 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 322.58 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 322.58 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e330468d-73b1-441f-9dd4-f42d9ac867ef")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#FLG0106")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#FLG0106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 313.69 217.17) (xy 322.58 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a77199cd-cd5a-45bb-9152-cd95b4256928")
-	)
-	(wire
-		(pts
-			(xy 322.58 217.17) (xy 327.66 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63b37978-1f19-4205-be69-5831350b93bd")
-	)
-	(junction
-		(at 322.58 217.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8dc13363-ee74-4205-a711-4002f7dfff78")
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 322.58 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "c4e77e0b-5160-4452-a29a-b0652f2a71ad")
-		(property "Reference" "#FLG0107"
-			(at 322.58 215.265 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 322.58 213.868 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 322.58 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 322.58 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 322.58 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3e436fad-564e-47b4-898b-9efedd4778fd")
-		)
-		(instances
-			(project "alim"
-				(path "/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#FLG0107")
-					(unit 1)
-				)
-			)
-			(project "EEG-PCB"
-				(path "/7c73b86d-eff7-46fd-8c01-902fa8e45e3b/bf21cc76-996d-4246-9b4f-d6fd669cd2a9"
-					(reference "#FLG0107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 44.45 91.44) (xy 44.45 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d400f21-6717-419f-bcde-256ac5d14b03")
-	)
-	(wire
-		(pts
-			(xy 44.45 93.98) (xy 52.07 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7a339e8-65d0-4566-bf45-e9a54a02f661")
-	)
-	(junction
-		(at 52.07 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f330fc3-5108-4536-9b01-2f7ada064001")
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
