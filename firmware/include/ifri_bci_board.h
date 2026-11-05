@@ -2,7 +2,7 @@
  * ifri_bci_board.h
  * Definition materielle de la carte IFRI-BCI (ADS1299 + ESP32-S3-WROOM-1-N16R8).
  *
- * Source de verite : esp32.kicad_sch v2.9 et alim.kicad_sch (20/10/2026).
+ * Source de verite : esp32.kicad_sch v3.1 et alim.kicad_sch v11.4 (28/10/2026).
  * Toute modification du schema qui touche une broche doit etre reportee ici
  * dans le meme commit. Voir firmware/README.md.
  *
